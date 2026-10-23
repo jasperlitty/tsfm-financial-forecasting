@@ -1,0 +1,24 @@
+
+>>> /Library/Frameworks/Python.framework/Versions/3.14/bin/uv sync
+Resolved 105 packages in 5ms
+Checked 41 packages in 10ms
+
+>>> /Library/Frameworks/Python.framework/Versions/3.14/bin/uv run python -u timesfm_full_lr1e-5.py
+Device: mps   Learning rate: 1e-05
+TimesFM dtype: float32
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 272/272 [00:00<00:00, 8804.08it/s]
+Trainable parameters: 231,289,280
+Epoch 1/3  train_loss=1.175657  (24s)
+Epoch 2/3  train_loss=1.140228  (38s)
+Epoch 3/3  train_loss=1.108491  (52s)
+  BNB: predictions saved
+  Bitcoin: predictions saved
+  Solana: predictions saved
+  Tether: predictions saved
+  XRP: predictions saved
+DONE in 65s on mps
+
+ALL DONE

@@ -1,0 +1,2212 @@
+sundial: device=mps
+The cache for model files in Transformers v4.22.0 has been updated. Migrating your old cache. This is a one-time only operation. You can interrupt this and resume the migration later on by calling `transformers.utils.move_cache()`.
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Local cache not found, starting download from Hugging Face
+A new version of the following files was downloaded from https://huggingface.co/thuml/sundial-base-128m:
+- configuration_sundial.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+A new version of the following files was downloaded from https://huggingface.co/thuml/sundial-base-128m:
+- flow_loss.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+A new version of the following files was downloaded from https://huggingface.co/thuml/sundial-base-128m:
+- ts_generation_mixin.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+A new version of the following files was downloaded from https://huggingface.co/thuml/sundial-base-128m:
+- modeling_sundial.py
+- flow_loss.py
+- ts_generation_mixin.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+已完成预测: 60/60
+[1/365] Crypto/BNB Historical Data  zero_shot: ok (34.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[2/365] Crypto/BNB Historical Data  lora_5pct: ok (9.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[3/365] Crypto/BNB Historical Data  full_5pct: ok (10.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[4/365] Crypto/BNB Historical Data  lora_10pct: ok (11.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[5/365] Crypto/BNB Historical Data  full_10pct: ok (15.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[6/365] Crypto/Bitcoin Historical Data  zero_shot: ok (5.0s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[7/365] Crypto/Bitcoin Historical Data  lora_5pct: ok (10.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[8/365] Crypto/Bitcoin Historical Data  full_5pct: ok (13.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[9/365] Crypto/Bitcoin Historical Data  lora_10pct: ok (15.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[10/365] Crypto/Bitcoin Historical Data  full_10pct: ok (21.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[11/365] Crypto/Ethereum Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[12/365] Crypto/Ethereum Historical Data  lora_5pct: ok (9.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[13/365] Crypto/Ethereum Historical Data  full_5pct: ok (11.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[14/365] Crypto/Ethereum Historical Data  lora_10pct: ok (12.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[15/365] Crypto/Ethereum Historical Data  full_10pct: ok (16.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[16/365] Crypto/Solana Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[17/365] Crypto/Solana Historical Data  lora_5pct: ok (8.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[18/365] Crypto/Solana Historical Data  full_5pct: ok (9.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[19/365] Crypto/Solana Historical Data  lora_10pct: ok (10.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[20/365] Crypto/Solana Historical Data  full_10pct: ok (13.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[21/365] Crypto/Tether Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[22/365] Crypto/Tether Historical Data  lora_5pct: ok (9.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[23/365] Crypto/Tether Historical Data  full_5pct: ok (14.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[24/365] Crypto/Tether Historical Data  lora_10pct: ok (15.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[25/365] Crypto/Tether Historical Data  full_10pct: ok (18.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[26/365] Crypto/XRP Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[27/365] Crypto/XRP Historical Data  lora_5pct: ok (11.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[28/365] Crypto/XRP Historical Data  full_5pct: ok (14.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[29/365] Crypto/XRP Historical Data  lora_10pct: ok (16.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[30/365] Crypto/XRP Historical Data  full_10pct: ok (23.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[31/365] EM/USD_AED Historical Data  zero_shot: ok (6.4s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[32/365] EM/USD_AED Historical Data  lora_5pct: ok (10.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[33/365] EM/USD_AED Historical Data  full_5pct: ok (12.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[34/365] EM/USD_AED Historical Data  lora_10pct: ok (13.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[35/365] EM/USD_AED Historical Data  full_10pct: ok (18.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[36/365] EM/USD_BRL Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[37/365] EM/USD_BRL Historical Data  lora_5pct: ok (10.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[38/365] EM/USD_BRL Historical Data  full_5pct: ok (11.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[39/365] EM/USD_BRL Historical Data  lora_10pct: ok (13.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[40/365] EM/USD_BRL Historical Data  full_10pct: ok (17.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[41/365] EM/USD_CNH Historical Data  zero_shot: ok (5.6s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[42/365] EM/USD_CNH Historical Data  lora_5pct: ok (9.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[43/365] EM/USD_CNH Historical Data  full_5pct: ok (11.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[44/365] EM/USD_CNH Historical Data  lora_10pct: ok (13.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[45/365] EM/USD_CNH Historical Data  full_10pct: ok (17.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[46/365] EM/USD_IDR Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[47/365] EM/USD_IDR Historical Data  lora_5pct: ok (9.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[48/365] EM/USD_IDR Historical Data  full_5pct: ok (11.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[49/365] EM/USD_IDR Historical Data  lora_10pct: ok (12.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[50/365] EM/USD_IDR Historical Data  full_10pct: ok (17.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[51/365] EM/USD_INR Historical Data  zero_shot: ok (6.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[52/365] EM/USD_INR Historical Data  lora_5pct: ok (9.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[53/365] EM/USD_INR Historical Data  full_5pct: ok (11.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[54/365] EM/USD_INR Historical Data  lora_10pct: ok (12.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[55/365] EM/USD_INR Historical Data  full_10pct: ok (16.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[56/365] EM/USD_KRW Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[57/365] EM/USD_KRW Historical Data  lora_5pct: ok (9.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[58/365] EM/USD_KRW Historical Data  full_5pct: ok (11.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[59/365] EM/USD_KRW Historical Data  lora_10pct: ok (12.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[60/365] EM/USD_KRW Historical Data  full_10pct: ok (16.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[61/365] EM/USD_MXN Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[62/365] EM/USD_MXN Historical Data  lora_5pct: ok (9.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[63/365] EM/USD_MXN Historical Data  full_5pct: ok (11.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[64/365] EM/USD_MXN Historical Data  lora_10pct: ok (12.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[65/365] EM/USD_MXN Historical Data  full_10pct: ok (16.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[66/365] EM/USD_MYR Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[67/365] EM/USD_MYR Historical Data  lora_5pct: ok (9.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[68/365] EM/USD_MYR Historical Data  full_5pct: ok (11.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[69/365] EM/USD_MYR Historical Data  lora_10pct: ok (12.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[70/365] EM/USD_MYR Historical Data  full_10pct: ok (16.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[71/365] EM/USD_QAR Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[72/365] EM/USD_QAR Historical Data  lora_5pct: ok (10.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[73/365] EM/USD_QAR Historical Data  full_5pct: ok (13.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[74/365] EM/USD_QAR Historical Data  lora_10pct: ok (14.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[75/365] EM/USD_QAR Historical Data  full_10pct: ok (19.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[76/365] EM/USD_SAR Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[77/365] EM/USD_SAR Historical Data  lora_5pct: ok (10.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[78/365] EM/USD_SAR Historical Data  full_5pct: ok (13.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[79/365] EM/USD_SAR Historical Data  lora_10pct: ok (15.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[80/365] EM/USD_SAR Historical Data  full_10pct: ok (21.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[81/365] EM/USD_SGD Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[82/365] EM/USD_SGD Historical Data  lora_5pct: ok (9.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[83/365] EM/USD_SGD Historical Data  full_5pct: ok (11.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[84/365] EM/USD_SGD Historical Data  lora_10pct: ok (12.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[85/365] EM/USD_SGD Historical Data  full_10pct: ok (16.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[86/365] EM/USD_THB Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[87/365] EM/USD_THB Historical Data  lora_5pct: ok (9.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[88/365] EM/USD_THB Historical Data  full_5pct: ok (11.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[89/365] EM/USD_THB Historical Data  lora_10pct: ok (12.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[90/365] EM/USD_THB Historical Data  full_10pct: ok (20.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[91/365] EM/USD_VND Historical Data  zero_shot: ok (6.4s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[92/365] EM/USD_VND Historical Data  lora_5pct: ok (10.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[93/365] EM/USD_VND Historical Data  full_5pct: ok (12.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[94/365] EM/USD_VND Historical Data  lora_10pct: ok (13.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[95/365] EM/USD_VND Historical Data  full_10pct: ok (20.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[96/365] EM/USD_ZAR Historical Data  zero_shot: ok (6.0s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[97/365] EM/USD_ZAR Historical Data  lora_5pct: ok (11.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[98/365] EM/USD_ZAR Historical Data  full_5pct: ok (12.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[99/365] EM/USD_ZAR Historical Data  lora_10pct: ok (13.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[100/365] EM/USD_ZAR Historical Data  full_10pct: ok (17.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[101/365] ETF/EWM ETF Stock Price History  zero_shot: ok (5.9s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[102/365] ETF/EWM ETF Stock Price History  lora_5pct: ok (9.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[103/365] ETF/EWM ETF Stock Price History  full_5pct: ok (12.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[104/365] ETF/EWM ETF Stock Price History  lora_10pct: ok (13.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[105/365] ETF/EWM ETF Stock Price History  full_10pct: ok (17.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[106/365] ETF/HUN ETF Stock Price History  zero_shot: ok (5.8s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[107/365] ETF/HUN ETF Stock Price History  lora_5pct: ok (9.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[108/365] ETF/HUN ETF Stock Price History  full_5pct: ok (12.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[109/365] ETF/HUN ETF Stock Price History  lora_10pct: ok (12.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[110/365] ETF/HUN ETF Stock Price History  full_10pct: ok (14.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[111/365] ETF/REET ETF Stock Price History  zero_shot: ok (6.1s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[112/365] ETF/REET ETF Stock Price History  lora_5pct: ok (9.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[113/365] ETF/REET ETF Stock Price History  full_5pct: ok (12.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[114/365] ETF/REET ETF Stock Price History  lora_10pct: ok (12.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[115/365] ETF/REET ETF Stock Price History  full_10pct: ok (17.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[116/365] ETF/VEU ETF Stock Price History  zero_shot: ok (6.6s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[117/365] ETF/VEU ETF Stock Price History  lora_5pct: ok (10.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[118/365] ETF/VEU ETF Stock Price History  full_5pct: ok (12.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[119/365] ETF/VEU ETF Stock Price History  lora_10pct: ok (13.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[120/365] ETF/VEU ETF Stock Price History  full_10pct: ok (17.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[121/365] ETF/VWO ETF Stock Price History  zero_shot: ok (6.0s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[122/365] ETF/VWO ETF Stock Price History  lora_5pct: ok (10.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[123/365] ETF/VWO ETF Stock Price History  full_5pct: ok (12.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[124/365] ETF/VWO ETF Stock Price History  lora_10pct: ok (14.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[125/365] ETF/VWO ETF Stock Price History  full_10pct: ok (17.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[126/365] Equities/BNY Kazakhstan Historical Data  zero_shot: ok (5.6s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[127/365] Equities/BNY Kazakhstan Historical Data  lora_5pct: ok (9.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[128/365] Equities/BNY Kazakhstan Historical Data  full_5pct: ok (11.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[129/365] Equities/BNY Kazakhstan Historical Data  lora_10pct: ok (13.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[130/365] Equities/BNY Kazakhstan Historical Data  full_10pct: ok (16.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[131/365] Equities/DJI Historical Data  zero_shot: ok (5.6s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[132/365] Equities/DJI Historical Data  lora_5pct: ok (9.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[133/365] Equities/DJI Historical Data  full_5pct: ok (11.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[134/365] Equities/DJI Historical Data  lora_10pct: ok (13.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[135/365] Equities/DJI Historical Data  full_10pct: ok (17.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[136/365] Equities/Euro Historical Data  zero_shot: ok (5.6s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[137/365] Equities/Euro Historical Data  lora_5pct: ok (9.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[138/365] Equities/Euro Historical Data  full_5pct: ok (12.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[139/365] Equities/Euro Historical Data  lora_10pct: ok (14.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[140/365] Equities/Euro Historical Data  full_10pct: ok (17.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[141/365] Equities/NASDAQ Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[142/365] Equities/NASDAQ Historical Data  lora_5pct: ok (9.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[143/365] Equities/NASDAQ Historical Data  full_5pct: ok (11.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[144/365] Equities/NASDAQ Historical Data  lora_10pct: ok (12.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[145/365] Equities/NASDAQ Historical Data  full_10pct: ok (17.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[146/365] Equities/S&P500 Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[147/365] Equities/S&P500 Historical Data  lora_5pct: ok (9.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[148/365] Equities/S&P500 Historical Data  full_5pct: ok (11.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[149/365] Equities/S&P500 Historical Data  lora_10pct: ok (12.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[150/365] Equities/S&P500 Historical Data  full_10pct: ok (16.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[151/365] Equities/SGX Price History  zero_shot: ok (5.6s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[152/365] Equities/SGX Price History  lora_5pct: ok (9.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[153/365] Equities/SGX Price History  full_5pct: ok (12.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[154/365] Equities/SGX Price History  lora_10pct: ok (13.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[155/365] Equities/SGX Price History  full_10pct: ok (17.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[156/365] G7/AUD_USD Historical Data  zero_shot: ok (5.8s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[157/365] G7/AUD_USD Historical Data  lora_5pct: ok (9.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[158/365] G7/AUD_USD Historical Data  full_5pct: ok (12.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[159/365] G7/AUD_USD Historical Data  lora_10pct: ok (13.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[160/365] G7/AUD_USD Historical Data  full_10pct: ok (17.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[161/365] G7/DXY Historical Data  zero_shot: ok (6.0s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[162/365] G7/DXY Historical Data  lora_5pct: ok (9.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[163/365] G7/DXY Historical Data  full_5pct: ok (12.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[164/365] G7/DXY Historical Data  lora_10pct: ok (12.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[165/365] G7/DXY Historical Data  full_10pct: ok (16.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[166/365] G7/EUR_USD Historical Data  zero_shot: ok (5.7s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[167/365] G7/EUR_USD Historical Data  lora_5pct: ok (9.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[168/365] G7/EUR_USD Historical Data  full_5pct: ok (11.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[169/365] G7/EUR_USD Historical Data  lora_10pct: ok (13.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[170/365] G7/EUR_USD Historical Data  full_10pct: ok (16.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[171/365] G7/GBP_USD Historical Data  zero_shot: ok (5.9s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[172/365] G7/GBP_USD Historical Data  lora_5pct: ok (9.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[173/365] G7/GBP_USD Historical Data  full_5pct: ok (11.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[174/365] G7/GBP_USD Historical Data  lora_10pct: ok (13.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[175/365] G7/GBP_USD Historical Data  full_10pct: ok (17.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[176/365] G7/NZD_USD Historical Data  zero_shot: ok (5.7s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[177/365] G7/NZD_USD Historical Data  lora_5pct: ok (9.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[178/365] G7/NZD_USD Historical Data  full_5pct: ok (11.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[179/365] G7/NZD_USD Historical Data  lora_10pct: ok (13.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[180/365] G7/NZD_USD Historical Data  full_10pct: ok (17.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[181/365] G7/USD_CAD Historical Data  zero_shot: ok (5.6s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[182/365] G7/USD_CAD Historical Data  lora_5pct: ok (9.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[183/365] G7/USD_CAD Historical Data  full_5pct: ok (11.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[184/365] G7/USD_CAD Historical Data  lora_10pct: ok (13.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[185/365] G7/USD_CAD Historical Data  full_10pct: ok (17.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[186/365] G7/USD_CHF Historical Data  zero_shot: ok (5.8s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[187/365] G7/USD_CHF Historical Data  lora_5pct: ok (9.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[188/365] G7/USD_CHF Historical Data  full_5pct: ok (12.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[189/365] G7/USD_CHF Historical Data  lora_10pct: ok (13.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[190/365] G7/USD_CHF Historical Data  full_10pct: ok (19.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[191/365] G7/USD_JPY Historical Data  zero_shot: ok (7.2s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[192/365] G7/USD_JPY Historical Data  lora_5pct: ok (10.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[193/365] G7/USD_JPY Historical Data  full_5pct: ok (12.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[194/365] G7/USD_JPY Historical Data  lora_10pct: ok (14.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[195/365] G7/USD_JPY Historical Data  full_10pct: ok (17.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[196/365] MSCI/MSCI Argentina Historical Data  zero_shot: ok (5.9s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[197/365] MSCI/MSCI Argentina Historical Data  lora_5pct: ok (9.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[198/365] MSCI/MSCI Argentina Historical Data  full_5pct: ok (11.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[199/365] MSCI/MSCI Argentina Historical Data  lora_10pct: ok (13.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[200/365] MSCI/MSCI Argentina Historical Data  full_10pct: ok (17.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[201/365] MSCI/MSCI Brazil Price USD Historical Data  zero_shot: ok (5.6s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[202/365] MSCI/MSCI Brazil Price USD Historical Data  lora_5pct: ok (9.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[203/365] MSCI/MSCI Brazil Price USD Historical Data  full_5pct: ok (11.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[204/365] MSCI/MSCI Brazil Price USD Historical Data  lora_10pct: ok (13.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[205/365] MSCI/MSCI Brazil Price USD Historical Data  full_10pct: ok (17.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[206/365] MSCI/MSCI China Net USD Historical Data  zero_shot: ok (5.6s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[207/365] MSCI/MSCI China Net USD Historical Data  lora_5pct: ok (9.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[208/365] MSCI/MSCI China Net USD Historical Data  full_5pct: ok (11.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[209/365] MSCI/MSCI China Net USD Historical Data  lora_10pct: ok (13.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[210/365] MSCI/MSCI China Net USD Historical Data  full_10pct: ok (17.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[211/365] MSCI/MSCI Colombia Historical Data  zero_shot: ok (5.6s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[212/365] MSCI/MSCI Colombia Historical Data  lora_5pct: ok (9.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[213/365] MSCI/MSCI Colombia Historical Data  full_5pct: ok (12.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[214/365] MSCI/MSCI Colombia Historical Data  lora_10pct: ok (13.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[215/365] MSCI/MSCI Colombia Historical Data  full_10pct: ok (17.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[216/365] MSCI/MSCI Denmark Historical Data  zero_shot: ok (6.1s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[217/365] MSCI/MSCI Denmark Historical Data  lora_5pct: ok (9.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[218/365] MSCI/MSCI Denmark Historical Data  full_5pct: ok (11.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[219/365] MSCI/MSCI Denmark Historical Data  lora_10pct: ok (12.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[220/365] MSCI/MSCI Denmark Historical Data  full_10pct: ok (16.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[221/365] MSCI/MSCI EM Eastern Europe Historical Data  zero_shot: ok (5.6s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[222/365] MSCI/MSCI EM Eastern Europe Historical Data  lora_5pct: ok (9.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[223/365] MSCI/MSCI EM Eastern Europe Historical Data  full_5pct: ok (12.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[224/365] MSCI/MSCI EM Eastern Europe Historical Data  lora_10pct: ok (13.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[225/365] MSCI/MSCI EM Eastern Europe Historical Data  full_10pct: ok (18.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[226/365] MSCI/MSCI Egypt Historical Data  zero_shot: ok (5.7s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[227/365] MSCI/MSCI Egypt Historical Data  lora_5pct: ok (8.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[228/365] MSCI/MSCI Egypt Historical Data  full_5pct: ok (10.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[229/365] MSCI/MSCI Egypt Historical Data  lora_10pct: ok (12.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[230/365] MSCI/MSCI Egypt Historical Data  full_10pct: ok (14.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[231/365] MSCI/MSCI France Historical Data  zero_shot: ok (5.8s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[232/365] MSCI/MSCI France Historical Data  lora_5pct: ok (10.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[233/365] MSCI/MSCI France Historical Data  full_5pct: ok (12.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[234/365] MSCI/MSCI France Historical Data  lora_10pct: ok (13.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[235/365] MSCI/MSCI France Historical Data  full_10pct: ok (17.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[236/365] MSCI/MSCI Germany Historical Data  zero_shot: ok (5.7s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[237/365] MSCI/MSCI Germany Historical Data  lora_5pct: ok (9.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[238/365] MSCI/MSCI Germany Historical Data  full_5pct: ok (13.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[239/365] MSCI/MSCI Germany Historical Data  lora_10pct: ok (14.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[240/365] MSCI/MSCI Germany Historical Data  full_10pct: ok (17.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[241/365] MSCI/MSCI India Historical Data  zero_shot: ok (5.9s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[242/365] MSCI/MSCI India Historical Data  lora_5pct: ok (9.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[243/365] MSCI/MSCI India Historical Data  full_5pct: ok (11.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[244/365] MSCI/MSCI India Historical Data  lora_10pct: ok (12.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[245/365] MSCI/MSCI India Historical Data  full_10pct: ok (16.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[246/365] MSCI/MSCI Indonesia Historical Data  zero_shot: ok (5.6s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[247/365] MSCI/MSCI Indonesia Historical Data  lora_5pct: ok (9.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[248/365] MSCI/MSCI Indonesia Historical Data  full_5pct: ok (11.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[249/365] MSCI/MSCI Indonesia Historical Data  lora_10pct: ok (14.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[250/365] MSCI/MSCI Indonesia Historical Data  full_10pct: ok (18.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[251/365] MSCI/MSCI Japan Net JPY Historical Data  zero_shot: ok (5.8s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[252/365] MSCI/MSCI Japan Net JPY Historical Data  lora_5pct: ok (9.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[253/365] MSCI/MSCI Japan Net JPY Historical Data  full_5pct: ok (11.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[254/365] MSCI/MSCI Japan Net JPY Historical Data  lora_10pct: ok (12.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[255/365] MSCI/MSCI Japan Net JPY Historical Data  full_10pct: ok (17.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[256/365] MSCI/MSCI Malaysia Historical Data  zero_shot: ok (6.1s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[257/365] MSCI/MSCI Malaysia Historical Data  lora_5pct: ok (9.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[258/365] MSCI/MSCI Malaysia Historical Data  full_5pct: ok (11.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[259/365] MSCI/MSCI Malaysia Historical Data  lora_10pct: ok (12.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[260/365] MSCI/MSCI Malaysia Historical Data  full_10pct: ok (16.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[261/365] MSCI/MSCI Philippines Historical Data  zero_shot: ok (5.6s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[262/365] MSCI/MSCI Philippines Historical Data  lora_5pct: ok (9.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[263/365] MSCI/MSCI Philippines Historical Data  full_5pct: ok (11.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[264/365] MSCI/MSCI Philippines Historical Data  lora_10pct: ok (12.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[265/365] MSCI/MSCI Philippines Historical Data  full_10pct: ok (16.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[266/365] MSCI/MSCI Singapore Historical Data  zero_shot: ok (5.7s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[267/365] MSCI/MSCI Singapore Historical Data  lora_5pct: ok (9.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[268/365] MSCI/MSCI Singapore Historical Data  full_5pct: ok (12.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[269/365] MSCI/MSCI Singapore Historical Data  lora_10pct: ok (13.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[270/365] MSCI/MSCI Singapore Historical Data  full_10pct: ok (18.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[271/365] MSCI/MSCI Sweden Historical Data  zero_shot: ok (6.0s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[272/365] MSCI/MSCI Sweden Historical Data  lora_5pct: ok (9.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[273/365] MSCI/MSCI Sweden Historical Data  full_5pct: ok (11.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[274/365] MSCI/MSCI Sweden Historical Data  lora_10pct: ok (13.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[275/365] MSCI/MSCI Sweden Historical Data  full_10pct: ok (17.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[276/365] MSCI/MSCI Thailand Historical Data  zero_shot: ok (6.0s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[277/365] MSCI/MSCI Thailand Historical Data  lora_5pct: ok (9.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[278/365] MSCI/MSCI Thailand Historical Data  full_5pct: ok (11.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[279/365] MSCI/MSCI Thailand Historical Data  lora_10pct: ok (12.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[280/365] MSCI/MSCI Thailand Historical Data  full_10pct: ok (16.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[281/365] MSCI/MSCI USA Historical Data  zero_shot: ok (5.7s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[282/365] MSCI/MSCI USA Historical Data  lora_5pct: ok (9.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[283/365] MSCI/MSCI USA Historical Data  full_5pct: ok (11.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[284/365] MSCI/MSCI USA Historical Data  lora_10pct: ok (13.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[285/365] MSCI/MSCI USA Historical Data  full_10pct: ok (17.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[286/365] MSCI/MSCI United Kingdom Historical Data  zero_shot: ok (6.1s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[287/365] MSCI/MSCI United Kingdom Historical Data  lora_5pct: ok (10.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[288/365] MSCI/MSCI United Kingdom Historical Data  full_5pct: ok (12.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[289/365] MSCI/MSCI United Kingdom Historical Data  lora_10pct: ok (13.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[290/365] MSCI/MSCI United Kingdom Historical Data  full_10pct: ok (17.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[291/365] REIT/Dow Jones Equity All REIT Historical Data  zero_shot: ok (6.8s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[292/365] REIT/Dow Jones Equity All REIT Historical Data  lora_5pct: ok (11.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[293/365] REIT/Dow Jones Equity All REIT Historical Data  full_5pct: ok (13.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[294/365] REIT/Dow Jones Equity All REIT Historical Data  lora_10pct: ok (13.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[295/365] REIT/Dow Jones Equity All REIT Historical Data  full_10pct: ok (17.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[296/365] REIT/FTSE RAFI US 100 Real Estate Historical Data  zero_shot: ok (5.7s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[297/365] REIT/FTSE RAFI US 100 Real Estate Historical Data  lora_5pct: ok (9.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[298/365] REIT/FTSE RAFI US 100 Real Estate Historical Data  full_5pct: ok (11.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[299/365] REIT/FTSE RAFI US 100 Real Estate Historical Data  lora_10pct: ok (13.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[300/365] REIT/FTSE RAFI US 100 Real Estate Historical Data  full_10pct: ok (17.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[301/365] REIT/Hui Xian Real Estate Stock Price History  zero_shot: ok (5.7s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[302/365] REIT/Hui Xian Real Estate Stock Price History  lora_5pct: ok (9.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[303/365] REIT/Hui Xian Real Estate Stock Price History  full_5pct: ok (11.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[304/365] REIT/Hui Xian Real Estate Stock Price History  lora_10pct: ok (12.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[305/365] REIT/Hui Xian Real Estate Stock Price History  full_10pct: ok (16.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[306/365] REIT/Wheeler Real Estate Invest Pref Stock Price History  zero_shot: ok (5.6s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[307/365] REIT/Wheeler Real Estate Invest Pref Stock Price History  lora_5pct: ok (9.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[308/365] REIT/Wheeler Real Estate Invest Pref Stock Price History  full_5pct: ok (11.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[309/365] REIT/Wheeler Real Estate Invest Pref Stock Price History  lora_10pct: ok (12.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[310/365] REIT/Wheeler Real Estate Invest Pref Stock Price History  full_10pct: ok (16.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[311/365] REIT/Yuexiu Real Estate Stock Price History  zero_shot: ok (5.7s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[312/365] REIT/Yuexiu Real Estate Stock Price History  lora_5pct: ok (9.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[313/365] REIT/Yuexiu Real Estate Stock Price History  full_5pct: ok (12.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[314/365] REIT/Yuexiu Real Estate Stock Price History  lora_10pct: ok (13.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[315/365] REIT/Yuexiu Real Estate Stock Price History  full_10pct: ok (17.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[316/365] Rates/Euro Bund Futures Historical Data  zero_shot: ok (5.7s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[317/365] Rates/Euro Bund Futures Historical Data  lora_5pct: ok (9.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[318/365] Rates/Euro Bund Futures Historical Data  full_5pct: ok (11.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[319/365] Rates/Euro Bund Futures Historical Data  lora_10pct: ok (13.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[320/365] Rates/Euro Bund Futures Historical Data  full_10pct: ok (17.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[321/365] Rates/Japan Gov. Bond Futures Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[322/365] Rates/Japan Gov. Bond Futures Historical Data  lora_5pct: ok (9.6s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[323/365] Rates/Japan Gov. Bond Futures Historical Data  full_5pct: ok (11.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[324/365] Rates/Japan Gov. Bond Futures Historical Data  lora_10pct: ok (13.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[325/365] Rates/Japan Gov. Bond Futures Historical Data  full_10pct: ok (17.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[326/365] Rates/Malaysia 5Y Bond Yield Historical Data  zero_shot: ok (5.5s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[327/365] Rates/Malaysia 5Y Bond Yield Historical Data  lora_5pct: ok (10.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[328/365] Rates/Malaysia 5Y Bond Yield Historical Data  full_5pct: ok (12.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[329/365] Rates/Malaysia 5Y Bond Yield Historical Data  lora_10pct: ok (14.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[330/365] Rates/Malaysia 5Y Bond Yield Historical Data  full_10pct: ok (19.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[331/365] Rates/Singapore 2Y Bond Yield Historical Data  zero_shot: ok (7.4s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[332/365] Rates/Singapore 2Y Bond Yield Historical Data  lora_5pct: ok (11.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[333/365] Rates/Singapore 2Y Bond Yield Historical Data  full_5pct: ok (13.5s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[334/365] Rates/Singapore 2Y Bond Yield Historical Data  lora_10pct: ok (14.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[335/365] Rates/Singapore 2Y Bond Yield Historical Data  full_10pct: ok (20.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[336/365] Rates/Singapore 5Y Bond Yield Historical Data  zero_shot: ok (5.8s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[337/365] Rates/Singapore 5Y Bond Yield Historical Data  lora_5pct: ok (10.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[338/365] Rates/Singapore 5Y Bond Yield Historical Data  full_5pct: ok (13.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[339/365] Rates/Singapore 5Y Bond Yield Historical Data  lora_10pct: ok (14.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[340/365] Rates/Singapore 5Y Bond Yield Historical Data  full_10pct: ok (19.4s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[341/365] Rates/UK Gilt Futures Historical Data  zero_shot: ok (5.9s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[342/365] Rates/UK Gilt Futures Historical Data  lora_5pct: ok (9.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[343/365] Rates/UK Gilt Futures Historical Data  full_5pct: ok (11.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[344/365] Rates/UK Gilt Futures Historical Data  lora_10pct: ok (13.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[345/365] Rates/UK Gilt Futures Historical Data  full_10pct: ok (16.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[346/365] Rates/United States 10Y Bond Yield Historical Data  zero_shot: ok (5.9s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[347/365] Rates/United States 10Y Bond Yield Historical Data  lora_5pct: ok (9.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[348/365] Rates/United States 10Y Bond Yield Historical Data  full_5pct: ok (11.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[349/365] Rates/United States 10Y Bond Yield Historical Data  lora_10pct: ok (13.3s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[350/365] Rates/United States 10Y Bond Yield Historical Data  full_10pct: ok (17.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[351/365] Rates/United States 1Y Bond Yield Historical Data  zero_shot: ok (5.8s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[352/365] Rates/United States 1Y Bond Yield Historical Data  lora_5pct: ok (9.8s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[353/365] Rates/United States 1Y Bond Yield Historical Data  full_5pct: ok (11.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[354/365] Rates/United States 1Y Bond Yield Historical Data  lora_10pct: ok (13.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[355/365] Rates/United States 1Y Bond Yield Historical Data  full_10pct: ok (17.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[356/365] Rates/United States 2Y Bond Yield Historical Data  zero_shot: ok (5.6s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[357/365] Rates/United States 2Y Bond Yield Historical Data  lora_5pct: ok (10.0s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[358/365] Rates/United States 2Y Bond Yield Historical Data  full_5pct: ok (11.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[359/365] Rates/United States 2Y Bond Yield Historical Data  lora_10pct: ok (13.9s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[360/365] Rates/United States 2Y Bond Yield Historical Data  full_10pct: ok (17.2s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[361/365] Rates/United States 5Y Bond Yield Historical Data  zero_shot: ok (5.6s)
+Sundial dtype: float32
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[362/365] Rates/United States 5Y Bond Yield Historical Data  lora_5pct: ok (9.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[363/365] Rates/United States 5Y Bond Yield Historical Data  full_5pct: ok (12.1s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+trainable params: 1,695,744 || all params: 130,025,424 || trainable%: 1.3041634073040977
+已完成预测: 60/60
+[364/365] Rates/United States 5Y Bond Yield Historical Data  lora_10pct: ok (13.7s)
+Sundial dtype: float32
+/Users/jasperlin/Downloads/model_experiment/sundial/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Using Hugging Face cache to load Sundial model
+已完成预测: 60/60
+[365/365] Rates/United States 5Y Bond Yield Historical Data  full_10pct: ok (17.1s)
+SUNDIAL ALL DONE

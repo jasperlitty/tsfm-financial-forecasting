@@ -1,0 +1,27 @@
+# Python environments and caches
+.venv/
+.venv-mac/
+__pycache__/
+*.egg-info/
+.cache/
+.vscode/
+.DS_Store
+
+# Model weights (download separately)
+*.ckpt
+*.safetensors
+*.bin
+*.pt
+
+# Raw market data is not published, nor are outputs that contain copies of it
+datasets/
+outputs/all_datasets/test_slices/
+outputs/all_datasets/_old_lag-llama_buggy_predictions/
+outputs/ethereum_only/
+outputs/ethereum_swap_experiment/
+outputs/previous_experiments/
+
+# Personal presentation notes
+slide_guide.html
+slide_notes.pdf
+weekly_update_slides.pptx

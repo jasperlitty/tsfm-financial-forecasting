@@ -1,0 +1,17 @@
+series,category,stationary,mixed,non-stationary
+log_price,Crypto,1,0,5
+log_price,EM,1,5,8
+log_price,ETF,0,1,4
+log_price,Equities,0,0,6
+log_price,G7,0,2,6
+log_price,MSCI,0,3,16
+log_price,REIT,1,0,4
+log_price,Rates,0,0,10
+returns,Crypto,6,0,0
+returns,EM,14,0,0
+returns,ETF,5,0,0
+returns,Equities,6,0,0
+returns,G7,8,0,0
+returns,MSCI,19,0,0
+returns,REIT,4,1,0
+returns,Rates,10,0,0

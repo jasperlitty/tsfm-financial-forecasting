@@ -1,0 +1,5 @@
+torch==2.13.0
+toto-models==1.0.0
+peft==0.19.1
+pandas==2.3.3
+numpy==2.4.6

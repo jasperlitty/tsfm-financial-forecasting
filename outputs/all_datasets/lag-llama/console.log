@@ -1,0 +1,1535 @@
+lag-llama: device=cpu
+[1/365] Crypto/BNB Historical Data  zero_shot: ok (31.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[2/365] Crypto/BNB Historical Data  lora_5pct: ok (36.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[3/365] Crypto/BNB Historical Data  full_5pct: ok (35.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[4/365] Crypto/BNB Historical Data  lora_10pct: ok (44.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[5/365] Crypto/BNB Historical Data  full_10pct: ok (37.2s)
+[6/365] Crypto/Bitcoin Historical Data  zero_shot: ok (32.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[7/365] Crypto/Bitcoin Historical Data  lora_5pct: ok (39.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[8/365] Crypto/Bitcoin Historical Data  full_5pct: ok (35.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[9/365] Crypto/Bitcoin Historical Data  lora_10pct: ok (46.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[10/365] Crypto/Bitcoin Historical Data  full_10pct: ok (41.6s)
+[11/365] Crypto/Ethereum Historical Data  zero_shot: ok (27.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[12/365] Crypto/Ethereum Historical Data  lora_5pct: ok (41.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[13/365] Crypto/Ethereum Historical Data  full_5pct: ok (33.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[14/365] Crypto/Ethereum Historical Data  lora_10pct: ok (45.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[15/365] Crypto/Ethereum Historical Data  full_10pct: ok (32.8s)
+[16/365] Crypto/Solana Historical Data  zero_shot: ok (32.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[17/365] Crypto/Solana Historical Data  lora_5pct: ok (41.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[18/365] Crypto/Solana Historical Data  full_5pct: ok (34.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[19/365] Crypto/Solana Historical Data  lora_10pct: ok (38.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[20/365] Crypto/Solana Historical Data  full_10pct: ok (36.8s)
+[21/365] Crypto/Tether Historical Data  zero_shot: ok (31.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[22/365] Crypto/Tether Historical Data  lora_5pct: ok (42.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[23/365] Crypto/Tether Historical Data  full_5pct: ok (33.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[24/365] Crypto/Tether Historical Data  lora_10pct: ok (46.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[25/365] Crypto/Tether Historical Data  full_10pct: ok (39.7s)
+[26/365] Crypto/XRP Historical Data  zero_shot: ok (27.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[27/365] Crypto/XRP Historical Data  lora_5pct: ok (43.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[28/365] Crypto/XRP Historical Data  full_5pct: ok (36.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[29/365] Crypto/XRP Historical Data  lora_10pct: ok (44.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[30/365] Crypto/XRP Historical Data  full_10pct: ok (40.8s)
+[31/365] EM/USD_AED Historical Data  zero_shot: ok (27.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[32/365] EM/USD_AED Historical Data  lora_5pct: ok (44.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[33/365] EM/USD_AED Historical Data  full_5pct: ok (33.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[34/365] EM/USD_AED Historical Data  lora_10pct: ok (46.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[35/365] EM/USD_AED Historical Data  full_10pct: ok (35.1s)
+[36/365] EM/USD_BRL Historical Data  zero_shot: ok (33.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[37/365] EM/USD_BRL Historical Data  lora_5pct: ok (41.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[38/365] EM/USD_BRL Historical Data  full_5pct: ok (36.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[39/365] EM/USD_BRL Historical Data  lora_10pct: ok (39.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[40/365] EM/USD_BRL Historical Data  full_10pct: ok (39.6s)
+[41/365] EM/USD_CNH Historical Data  zero_shot: ok (31.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[42/365] EM/USD_CNH Historical Data  lora_5pct: ok (42.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[43/365] EM/USD_CNH Historical Data  full_5pct: ok (31.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[44/365] EM/USD_CNH Historical Data  lora_10pct: ok (45.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[45/365] EM/USD_CNH Historical Data  full_10pct: ok (38.7s)
+[46/365] EM/USD_IDR Historical Data  zero_shot: ok (28.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[47/365] EM/USD_IDR Historical Data  lora_5pct: ok (43.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[48/365] EM/USD_IDR Historical Data  full_5pct: ok (33.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[49/365] EM/USD_IDR Historical Data  lora_10pct: ok (44.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[50/365] EM/USD_IDR Historical Data  full_10pct: ok (36.3s)
+[51/365] EM/USD_INR Historical Data  zero_shot: ok (33.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[52/365] EM/USD_INR Historical Data  lora_5pct: ok (43.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[53/365] EM/USD_INR Historical Data  full_5pct: ok (33.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[54/365] EM/USD_INR Historical Data  lora_10pct: ok (44.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[55/365] EM/USD_INR Historical Data  full_10pct: ok (33.8s)
+[56/365] EM/USD_KRW Historical Data  zero_shot: ok (34.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[57/365] EM/USD_KRW Historical Data  lora_5pct: ok (41.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[58/365] EM/USD_KRW Historical Data  full_5pct: ok (36.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[59/365] EM/USD_KRW Historical Data  lora_10pct: ok (38.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[60/365] EM/USD_KRW Historical Data  full_10pct: ok (39.3s)
+[61/365] EM/USD_MXN Historical Data  zero_shot: ok (30.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[62/365] EM/USD_MXN Historical Data  lora_5pct: ok (42.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[63/365] EM/USD_MXN Historical Data  full_5pct: ok (29.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[64/365] EM/USD_MXN Historical Data  lora_10pct: ok (45.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[65/365] EM/USD_MXN Historical Data  full_10pct: ok (36.4s)
+[66/365] EM/USD_MYR Historical Data  zero_shot: ok (33.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[67/365] EM/USD_MYR Historical Data  lora_5pct: ok (36.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[68/365] EM/USD_MYR Historical Data  full_5pct: ok (36.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[69/365] EM/USD_MYR Historical Data  lora_10pct: ok (43.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[70/365] EM/USD_MYR Historical Data  full_10pct: ok (34.3s)
+[71/365] EM/USD_QAR Historical Data  zero_shot: ok (32.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[72/365] EM/USD_QAR Historical Data  lora_5pct: ok (42.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[73/365] EM/USD_QAR Historical Data  full_5pct: ok (37.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[74/365] EM/USD_QAR Historical Data  lora_10pct: ok (41.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[75/365] EM/USD_QAR Historical Data  full_10pct: ok (39.8s)
+[76/365] EM/USD_SAR Historical Data  zero_shot: ok (32.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[77/365] EM/USD_SAR Historical Data  lora_5pct: ok (40.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[78/365] EM/USD_SAR Historical Data  full_5pct: ok (37.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[79/365] EM/USD_SAR Historical Data  lora_10pct: ok (42.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[80/365] EM/USD_SAR Historical Data  full_10pct: ok (42.0s)
+[81/365] EM/USD_SGD Historical Data  zero_shot: ok (30.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[82/365] EM/USD_SGD Historical Data  lora_5pct: ok (42.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[83/365] EM/USD_SGD Historical Data  full_5pct: ok (30.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[84/365] EM/USD_SGD Historical Data  lora_10pct: ok (45.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[85/365] EM/USD_SGD Historical Data  full_10pct: ok (34.6s)
+[86/365] EM/USD_THB Historical Data  zero_shot: ok (33.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[87/365] EM/USD_THB Historical Data  lora_5pct: ok (36.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[88/365] EM/USD_THB Historical Data  full_5pct: ok (35.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[89/365] EM/USD_THB Historical Data  lora_10pct: ok (44.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[90/365] EM/USD_THB Historical Data  full_10pct: ok (37.4s)
+[91/365] EM/USD_VND Historical Data  zero_shot: ok (29.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[92/365] EM/USD_VND Historical Data  lora_5pct: ok (41.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[93/365] EM/USD_VND Historical Data  full_5pct: ok (34.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[94/365] EM/USD_VND Historical Data  lora_10pct: ok (40.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[95/365] EM/USD_VND Historical Data  full_10pct: ok (37.0s)
+[96/365] EM/USD_ZAR Historical Data  zero_shot: ok (30.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[97/365] EM/USD_ZAR Historical Data  lora_5pct: ok (41.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[98/365] EM/USD_ZAR Historical Data  full_5pct: ok (30.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[99/365] EM/USD_ZAR Historical Data  lora_10pct: ok (44.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[100/365] EM/USD_ZAR Historical Data  full_10pct: ok (36.8s)
+[101/365] ETF/EWM ETF Stock Price History  zero_shot: ok (29.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[102/365] ETF/EWM ETF Stock Price History  lora_5pct: ok (41.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[103/365] ETF/EWM ETF Stock Price History  full_5pct: ok (28.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[104/365] ETF/EWM ETF Stock Price History  lora_10pct: ok (43.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[105/365] ETF/EWM ETF Stock Price History  full_10pct: ok (40.9s)
+[106/365] ETF/HUN ETF Stock Price History  zero_shot: ok (32.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[107/365] ETF/HUN ETF Stock Price History  lora_5pct: ok (36.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[108/365] ETF/HUN ETF Stock Price History  full_5pct: ok (35.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[109/365] ETF/HUN ETF Stock Price History  lora_10pct: ok (42.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[110/365] ETF/HUN ETF Stock Price History  full_10pct: ok (37.1s)
+[111/365] ETF/REET ETF Stock Price History  zero_shot: ok (28.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[112/365] ETF/REET ETF Stock Price History  lora_5pct: ok (41.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[113/365] ETF/REET ETF Stock Price History  full_5pct: ok (35.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[114/365] ETF/REET ETF Stock Price History  lora_10pct: ok (46.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[115/365] ETF/REET ETF Stock Price History  full_10pct: ok (32.4s)
+[116/365] ETF/VEU ETF Stock Price History  zero_shot: ok (32.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[117/365] ETF/VEU ETF Stock Price History  lora_5pct: ok (40.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[118/365] ETF/VEU ETF Stock Price History  full_5pct: ok (34.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[119/365] ETF/VEU ETF Stock Price History  lora_10pct: ok (42.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[120/365] ETF/VEU ETF Stock Price History  full_10pct: ok (37.0s)
+[121/365] ETF/VWO ETF Stock Price History  zero_shot: ok (32.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[122/365] ETF/VWO ETF Stock Price History  lora_5pct: ok (36.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[123/365] ETF/VWO ETF Stock Price History  full_5pct: ok (36.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[124/365] ETF/VWO ETF Stock Price History  lora_10pct: ok (44.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[125/365] ETF/VWO ETF Stock Price History  full_10pct: ok (36.1s)
+[126/365] Equities/BNY Kazakhstan Historical Data  zero_shot: ok (32.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[127/365] Equities/BNY Kazakhstan Historical Data  lora_5pct: ok (37.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[128/365] Equities/BNY Kazakhstan Historical Data  full_5pct: ok (34.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[129/365] Equities/BNY Kazakhstan Historical Data  lora_10pct: ok (44.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[130/365] Equities/BNY Kazakhstan Historical Data  full_10pct: ok (38.4s)
+[131/365] Equities/DJI Historical Data  zero_shot: ok (30.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[132/365] Equities/DJI Historical Data  lora_5pct: ok (41.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[133/365] Equities/DJI Historical Data  full_5pct: ok (36.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[134/365] Equities/DJI Historical Data  lora_10pct: ok (45.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[135/365] Equities/DJI Historical Data  full_10pct: ok (34.9s)
+[136/365] Equities/Euro Historical Data  zero_shot: ok (32.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[137/365] Equities/Euro Historical Data  lora_5pct: ok (43.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[138/365] Equities/Euro Historical Data  full_5pct: ok (35.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[139/365] Equities/Euro Historical Data  lora_10pct: ok (41.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[140/365] Equities/Euro Historical Data  full_10pct: ok (38.8s)
+[141/365] Equities/NASDAQ Historical Data  zero_shot: ok (31.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[142/365] Equities/NASDAQ Historical Data  lora_5pct: ok (42.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[143/365] Equities/NASDAQ Historical Data  full_5pct: ok (32.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[144/365] Equities/NASDAQ Historical Data  lora_10pct: ok (45.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[145/365] Equities/NASDAQ Historical Data  full_10pct: ok (38.4s)
+[146/365] Equities/S&P500 Historical Data  zero_shot: ok (28.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[147/365] Equities/S&P500 Historical Data  lora_5pct: ok (43.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[148/365] Equities/S&P500 Historical Data  full_5pct: ok (34.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[149/365] Equities/S&P500 Historical Data  lora_10pct: ok (44.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[150/365] Equities/S&P500 Historical Data  full_10pct: ok (38.3s)
+[151/365] Equities/SGX Price History  zero_shot: ok (28.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[152/365] Equities/SGX Price History  lora_5pct: ok (42.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[153/365] Equities/SGX Price History  full_5pct: ok (35.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[154/365] Equities/SGX Price History  lora_10pct: ok (46.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[155/365] Equities/SGX Price History  full_10pct: ok (33.8s)
+[156/365] G7/AUD_USD Historical Data  zero_shot: ok (31.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[157/365] G7/AUD_USD Historical Data  lora_5pct: ok (42.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[158/365] G7/AUD_USD Historical Data  full_5pct: ok (34.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[159/365] G7/AUD_USD Historical Data  lora_10pct: ok (41.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[160/365] G7/AUD_USD Historical Data  full_10pct: ok (38.5s)
+[161/365] G7/DXY Historical Data  zero_shot: ok (33.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[162/365] G7/DXY Historical Data  lora_5pct: ok (42.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[163/365] G7/DXY Historical Data  full_5pct: ok (31.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[164/365] G7/DXY Historical Data  lora_10pct: ok (46.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[165/365] G7/DXY Historical Data  full_10pct: ok (35.2s)
+[166/365] G7/EUR_USD Historical Data  zero_shot: ok (32.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[167/365] G7/EUR_USD Historical Data  lora_5pct: ok (39.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[168/365] G7/EUR_USD Historical Data  full_5pct: ok (34.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[169/365] G7/EUR_USD Historical Data  lora_10pct: ok (43.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[170/365] G7/EUR_USD Historical Data  full_10pct: ok (29.8s)
+[171/365] G7/GBP_USD Historical Data  zero_shot: ok (29.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[172/365] G7/GBP_USD Historical Data  lora_5pct: ok (37.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[173/365] G7/GBP_USD Historical Data  full_5pct: ok (31.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[174/365] G7/GBP_USD Historical Data  lora_10pct: ok (41.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[175/365] G7/GBP_USD Historical Data  full_10pct: ok (29.6s)
+[176/365] G7/NZD_USD Historical Data  zero_shot: ok (29.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[177/365] G7/NZD_USD Historical Data  lora_5pct: ok (38.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[178/365] G7/NZD_USD Historical Data  full_5pct: ok (31.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[179/365] G7/NZD_USD Historical Data  lora_10pct: ok (36.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[180/365] G7/NZD_USD Historical Data  full_10pct: ok (34.4s)
+[181/365] G7/USD_CAD Historical Data  zero_shot: ok (29.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[182/365] G7/USD_CAD Historical Data  lora_5pct: ok (38.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[183/365] G7/USD_CAD Historical Data  full_5pct: ok (29.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[184/365] G7/USD_CAD Historical Data  lora_10pct: ok (40.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[185/365] G7/USD_CAD Historical Data  full_10pct: ok (34.2s)
+[186/365] G7/USD_CHF Historical Data  zero_shot: ok (29.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[187/365] G7/USD_CHF Historical Data  lora_5pct: ok (34.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[188/365] G7/USD_CHF Historical Data  full_5pct: ok (32.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[189/365] G7/USD_CHF Historical Data  lora_10pct: ok (39.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[190/365] G7/USD_CHF Historical Data  full_10pct: ok (32.7s)
+[191/365] G7/USD_JPY Historical Data  zero_shot: ok (28.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[192/365] G7/USD_JPY Historical Data  lora_5pct: ok (37.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[193/365] G7/USD_JPY Historical Data  full_5pct: ok (32.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[194/365] G7/USD_JPY Historical Data  lora_10pct: ok (36.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[195/365] G7/USD_JPY Historical Data  full_10pct: ok (35.9s)
+[196/365] MSCI/MSCI Argentina Historical Data  zero_shot: ok (28.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[197/365] MSCI/MSCI Argentina Historical Data  lora_5pct: ok (37.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[198/365] MSCI/MSCI Argentina Historical Data  full_5pct: ok (33.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[199/365] MSCI/MSCI Argentina Historical Data  lora_10pct: ok (36.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[200/365] MSCI/MSCI Argentina Historical Data  full_10pct: ok (34.4s)
+[201/365] MSCI/MSCI Brazil Price USD Historical Data  zero_shot: ok (29.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[202/365] MSCI/MSCI Brazil Price USD Historical Data  lora_5pct: ok (38.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[203/365] MSCI/MSCI Brazil Price USD Historical Data  full_5pct: ok (29.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[204/365] MSCI/MSCI Brazil Price USD Historical Data  lora_10pct: ok (41.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[205/365] MSCI/MSCI Brazil Price USD Historical Data  full_10pct: ok (33.9s)
+[206/365] MSCI/MSCI China Net USD Historical Data  zero_shot: ok (29.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[207/365] MSCI/MSCI China Net USD Historical Data  lora_5pct: ok (35.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[208/365] MSCI/MSCI China Net USD Historical Data  full_5pct: ok (31.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[209/365] MSCI/MSCI China Net USD Historical Data  lora_10pct: ok (40.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[210/365] MSCI/MSCI China Net USD Historical Data  full_10pct: ok (35.3s)
+[211/365] MSCI/MSCI Colombia Historical Data  zero_shot: ok (25.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[212/365] MSCI/MSCI Colombia Historical Data  lora_5pct: ok (39.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[213/365] MSCI/MSCI Colombia Historical Data  full_5pct: ok (29.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[214/365] MSCI/MSCI Colombia Historical Data  lora_10pct: ok (38.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[215/365] MSCI/MSCI Colombia Historical Data  full_10pct: ok (33.4s)
+[216/365] MSCI/MSCI Denmark Historical Data  zero_shot: ok (29.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[217/365] MSCI/MSCI Denmark Historical Data  lora_5pct: ok (38.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[218/365] MSCI/MSCI Denmark Historical Data  full_5pct: ok (27.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[219/365] MSCI/MSCI Denmark Historical Data  lora_10pct: ok (41.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[220/365] MSCI/MSCI Denmark Historical Data  full_10pct: ok (34.2s)
+[221/365] MSCI/MSCI EM Eastern Europe Historical Data  zero_shot: ok (29.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[222/365] MSCI/MSCI EM Eastern Europe Historical Data  lora_5pct: ok (38.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[223/365] MSCI/MSCI EM Eastern Europe Historical Data  full_5pct: ok (28.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[224/365] MSCI/MSCI EM Eastern Europe Historical Data  lora_10pct: ok (41.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[225/365] MSCI/MSCI EM Eastern Europe Historical Data  full_10pct: ok (32.7s)
+[226/365] MSCI/MSCI Egypt Historical Data  zero_shot: ok (29.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[227/365] MSCI/MSCI Egypt Historical Data  lora_5pct: ok (33.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[228/365] MSCI/MSCI Egypt Historical Data  full_5pct: ok (31.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[229/365] MSCI/MSCI Egypt Historical Data  lora_10pct: ok (38.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[230/365] MSCI/MSCI Egypt Historical Data  full_10pct: ok (33.9s)
+[231/365] MSCI/MSCI France Historical Data  zero_shot: ok (27.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[232/365] MSCI/MSCI France Historical Data  lora_5pct: ok (36.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[233/365] MSCI/MSCI France Historical Data  full_5pct: ok (32.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[234/365] MSCI/MSCI France Historical Data  lora_10pct: ok (41.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[235/365] MSCI/MSCI France Historical Data  full_10pct: ok (30.4s)
+[236/365] MSCI/MSCI Germany Historical Data  zero_shot: ok (29.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[237/365] MSCI/MSCI Germany Historical Data  lora_5pct: ok (36.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[238/365] MSCI/MSCI Germany Historical Data  full_5pct: ok (32.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[239/365] MSCI/MSCI Germany Historical Data  lora_10pct: ok (37.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[240/365] MSCI/MSCI Germany Historical Data  full_10pct: ok (34.5s)
+[241/365] MSCI/MSCI India Historical Data  zero_shot: ok (29.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[242/365] MSCI/MSCI India Historical Data  lora_5pct: ok (34.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[243/365] MSCI/MSCI India Historical Data  full_5pct: ok (31.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[244/365] MSCI/MSCI India Historical Data  lora_10pct: ok (39.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[245/365] MSCI/MSCI India Historical Data  full_10pct: ok (33.3s)
+[246/365] MSCI/MSCI Indonesia Historical Data  zero_shot: ok (30.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[247/365] MSCI/MSCI Indonesia Historical Data  lora_5pct: ok (34.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[248/365] MSCI/MSCI Indonesia Historical Data  full_5pct: ok (31.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[249/365] MSCI/MSCI Indonesia Historical Data  lora_10pct: ok (40.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[250/365] MSCI/MSCI Indonesia Historical Data  full_10pct: ok (34.6s)
+[251/365] MSCI/MSCI Japan Net JPY Historical Data  zero_shot: ok (28.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[252/365] MSCI/MSCI Japan Net JPY Historical Data  lora_5pct: ok (37.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[253/365] MSCI/MSCI Japan Net JPY Historical Data  full_5pct: ok (32.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[254/365] MSCI/MSCI Japan Net JPY Historical Data  lora_10pct: ok (41.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[255/365] MSCI/MSCI Japan Net JPY Historical Data  full_10pct: ok (30.9s)
+[256/365] MSCI/MSCI Malaysia Historical Data  zero_shot: ok (28.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[257/365] MSCI/MSCI Malaysia Historical Data  lora_5pct: ok (38.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[258/365] MSCI/MSCI Malaysia Historical Data  full_5pct: ok (31.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[259/365] MSCI/MSCI Malaysia Historical Data  lora_10pct: ok (37.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[260/365] MSCI/MSCI Malaysia Historical Data  full_10pct: ok (34.5s)
+[261/365] MSCI/MSCI Philippines Historical Data  zero_shot: ok (28.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[262/365] MSCI/MSCI Philippines Historical Data  lora_5pct: ok (37.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[263/365] MSCI/MSCI Philippines Historical Data  full_5pct: ok (28.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[264/365] MSCI/MSCI Philippines Historical Data  lora_10pct: ok (40.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[265/365] MSCI/MSCI Philippines Historical Data  full_10pct: ok (35.4s)
+[266/365] MSCI/MSCI Singapore Historical Data  zero_shot: ok (26.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[267/365] MSCI/MSCI Singapore Historical Data  lora_5pct: ok (39.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[268/365] MSCI/MSCI Singapore Historical Data  full_5pct: ok (31.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[269/365] MSCI/MSCI Singapore Historical Data  lora_10pct: ok (40.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[270/365] MSCI/MSCI Singapore Historical Data  full_10pct: ok (35.6s)
+[271/365] MSCI/MSCI Sweden Historical Data  zero_shot: ok (26.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[272/365] MSCI/MSCI Sweden Historical Data  lora_5pct: ok (38.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[273/365] MSCI/MSCI Sweden Historical Data  full_5pct: ok (31.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[274/365] MSCI/MSCI Sweden Historical Data  lora_10pct: ok (41.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[275/365] MSCI/MSCI Sweden Historical Data  full_10pct: ok (30.7s)
+[276/365] MSCI/MSCI Thailand Historical Data  zero_shot: ok (29.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[277/365] MSCI/MSCI Thailand Historical Data  lora_5pct: ok (37.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[278/365] MSCI/MSCI Thailand Historical Data  full_5pct: ok (31.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[279/365] MSCI/MSCI Thailand Historical Data  lora_10pct: ok (37.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[280/365] MSCI/MSCI Thailand Historical Data  full_10pct: ok (33.7s)
+[281/365] MSCI/MSCI USA Historical Data  zero_shot: ok (30.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[282/365] MSCI/MSCI USA Historical Data  lora_5pct: ok (37.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[283/365] MSCI/MSCI USA Historical Data  full_5pct: ok (29.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[284/365] MSCI/MSCI USA Historical Data  lora_10pct: ok (41.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[285/365] MSCI/MSCI USA Historical Data  full_10pct: ok (31.8s)
+[286/365] MSCI/MSCI United Kingdom Historical Data  zero_shot: ok (29.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[287/365] MSCI/MSCI United Kingdom Historical Data  lora_5pct: ok (34.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[288/365] MSCI/MSCI United Kingdom Historical Data  full_5pct: ok (32.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[289/365] MSCI/MSCI United Kingdom Historical Data  lora_10pct: ok (40.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[290/365] MSCI/MSCI United Kingdom Historical Data  full_10pct: ok (29.1s)
+[291/365] REIT/Dow Jones Equity All REIT Historical Data  zero_shot: ok (29.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[292/365] REIT/Dow Jones Equity All REIT Historical Data  lora_5pct: ok (37.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[293/365] REIT/Dow Jones Equity All REIT Historical Data  full_5pct: ok (31.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[294/365] REIT/Dow Jones Equity All REIT Historical Data  lora_10pct: ok (41.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[295/365] REIT/Dow Jones Equity All REIT Historical Data  full_10pct: ok (30.8s)
+[296/365] REIT/FTSE RAFI US 100 Real Estate Historical Data  zero_shot: ok (28.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[297/365] REIT/FTSE RAFI US 100 Real Estate Historical Data  lora_5pct: ok (37.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[298/365] REIT/FTSE RAFI US 100 Real Estate Historical Data  full_5pct: ok (31.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[299/365] REIT/FTSE RAFI US 100 Real Estate Historical Data  lora_10pct: ok (37.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[300/365] REIT/FTSE RAFI US 100 Real Estate Historical Data  full_10pct: ok (34.3s)
+[301/365] REIT/Hui Xian Real Estate Stock Price History  zero_shot: ok (30.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[302/365] REIT/Hui Xian Real Estate Stock Price History  lora_5pct: ok (38.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[303/365] REIT/Hui Xian Real Estate Stock Price History  full_5pct: ok (30.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[304/365] REIT/Hui Xian Real Estate Stock Price History  lora_10pct: ok (38.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[305/365] REIT/Hui Xian Real Estate Stock Price History  full_10pct: ok (34.4s)
+[306/365] REIT/Wheeler Real Estate Invest Pref Stock Price History  zero_shot: ok (28.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[307/365] REIT/Wheeler Real Estate Invest Pref Stock Price History  lora_5pct: ok (35.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[308/365] REIT/Wheeler Real Estate Invest Pref Stock Price History  full_5pct: ok (31.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[309/365] REIT/Wheeler Real Estate Invest Pref Stock Price History  lora_10pct: ok (39.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[310/365] REIT/Wheeler Real Estate Invest Pref Stock Price History  full_10pct: ok (34.2s)
+[311/365] REIT/Yuexiu Real Estate Stock Price History  zero_shot: ok (26.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[312/365] REIT/Yuexiu Real Estate Stock Price History  lora_5pct: ok (37.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[313/365] REIT/Yuexiu Real Estate Stock Price History  full_5pct: ok (31.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[314/365] REIT/Yuexiu Real Estate Stock Price History  lora_10pct: ok (37.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[315/365] REIT/Yuexiu Real Estate Stock Price History  full_10pct: ok (34.4s)
+[316/365] Rates/Euro Bund Futures Historical Data  zero_shot: ok (29.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[317/365] Rates/Euro Bund Futures Historical Data  lora_5pct: ok (37.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[318/365] Rates/Euro Bund Futures Historical Data  full_5pct: ok (31.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[319/365] Rates/Euro Bund Futures Historical Data  lora_10pct: ok (37.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[320/365] Rates/Euro Bund Futures Historical Data  full_10pct: ok (34.0s)
+[321/365] Rates/Japan Gov. Bond Futures Historical Data  zero_shot: ok (29.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[322/365] Rates/Japan Gov. Bond Futures Historical Data  lora_5pct: ok (37.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[323/365] Rates/Japan Gov. Bond Futures Historical Data  full_5pct: ok (30.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[324/365] Rates/Japan Gov. Bond Futures Historical Data  lora_10pct: ok (37.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[325/365] Rates/Japan Gov. Bond Futures Historical Data  full_10pct: ok (34.5s)
+[326/365] Rates/Malaysia 5Y Bond Yield Historical Data  zero_shot: ok (28.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[327/365] Rates/Malaysia 5Y Bond Yield Historical Data  lora_5pct: ok (38.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[328/365] Rates/Malaysia 5Y Bond Yield Historical Data  full_5pct: ok (30.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[329/365] Rates/Malaysia 5Y Bond Yield Historical Data  lora_10pct: ok (42.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[330/365] Rates/Malaysia 5Y Bond Yield Historical Data  full_10pct: ok (35.8s)
+[331/365] Rates/Singapore 2Y Bond Yield Historical Data  zero_shot: ok (26.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[332/365] Rates/Singapore 2Y Bond Yield Historical Data  lora_5pct: ok (39.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[333/365] Rates/Singapore 2Y Bond Yield Historical Data  full_5pct: ok (30.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[334/365] Rates/Singapore 2Y Bond Yield Historical Data  lora_10pct: ok (39.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[335/365] Rates/Singapore 2Y Bond Yield Historical Data  full_10pct: ok (34.8s)
+[336/365] Rates/Singapore 5Y Bond Yield Historical Data  zero_shot: ok (29.1s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[337/365] Rates/Singapore 5Y Bond Yield Historical Data  lora_5pct: ok (40.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[338/365] Rates/Singapore 5Y Bond Yield Historical Data  full_5pct: ok (28.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[339/365] Rates/Singapore 5Y Bond Yield Historical Data  lora_10pct: ok (42.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[340/365] Rates/Singapore 5Y Bond Yield Historical Data  full_10pct: ok (36.6s)
+[341/365] Rates/UK Gilt Futures Historical Data  zero_shot: ok (28.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[342/365] Rates/UK Gilt Futures Historical Data  lora_5pct: ok (39.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[343/365] Rates/UK Gilt Futures Historical Data  full_5pct: ok (28.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[344/365] Rates/UK Gilt Futures Historical Data  lora_10pct: ok (42.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[345/365] Rates/UK Gilt Futures Historical Data  full_10pct: ok (32.9s)
+[346/365] Rates/United States 10Y Bond Yield Historical Data  zero_shot: ok (30.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[347/365] Rates/United States 10Y Bond Yield Historical Data  lora_5pct: ok (34.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[348/365] Rates/United States 10Y Bond Yield Historical Data  full_5pct: ok (33.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[349/365] Rates/United States 10Y Bond Yield Historical Data  lora_10pct: ok (39.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[350/365] Rates/United States 10Y Bond Yield Historical Data  full_10pct: ok (32.7s)
+[351/365] Rates/United States 1Y Bond Yield Historical Data  zero_shot: ok (28.7s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[352/365] Rates/United States 1Y Bond Yield Historical Data  lora_5pct: ok (38.8s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[353/365] Rates/United States 1Y Bond Yield Historical Data  full_5pct: ok (31.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[354/365] Rates/United States 1Y Bond Yield Historical Data  lora_10pct: ok (38.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[355/365] Rates/United States 1Y Bond Yield Historical Data  full_10pct: ok (35.0s)
+[356/365] Rates/United States 2Y Bond Yield Historical Data  zero_shot: ok (28.5s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[357/365] Rates/United States 2Y Bond Yield Historical Data  lora_5pct: ok (36.6s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[358/365] Rates/United States 2Y Bond Yield Historical Data  full_5pct: ok (31.9s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[359/365] Rates/United States 2Y Bond Yield Historical Data  lora_10pct: ok (39.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[360/365] Rates/United States 2Y Bond Yield Historical Data  full_10pct: ok (33.4s)
+[361/365] Rates/United States 5Y Bond Yield Historical Data  zero_shot: ok (28.2s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[362/365] Rates/United States 5Y Bond Yield Historical Data  lora_5pct: ok (39.0s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[363/365] Rates/United States 5Y Bond Yield Historical Data  full_5pct: ok (32.3s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[364/365] Rates/United States 5Y Bond Yield Historical Data  lora_10pct: ok (38.4s)
+GPU available: True (mps), used: False
+TPU available: False, using: 0 TPU cores
+HPU available: False, using: 0 HPUs
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[365/365] Rates/United States 5Y Bond Yield Historical Data  full_10pct: ok (34.5s)
+LAG-LLAMA ALL DONE

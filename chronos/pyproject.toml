@@ -1,0 +1,14 @@
+[project]
+name = "chronos-zero-shot"
+version = "0.1.0"
+description = "Chronos zero-shot forecasting scripts"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "chronos-forecasting==2.3.1",
+    "torch==2.13.0",
+    "pandas==3.0.3",
+    "numpy==2.5.1",
+]
+
+[tool.uv]
+package = false

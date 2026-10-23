@@ -1,0 +1,74 @@
+category,name,source_csv,test_csv,total_rows,train_rows_5pct,train_rows_10pct,test_start_row,test_rows
+Crypto,BNB Historical Data,datasets/Crypto/BNB Historical Data.csv,outputs/all_datasets/test_slices/Crypto/BNB Historical Data.csv,2521,127,253,273,60
+Crypto,Bitcoin Historical Data,datasets/Crypto/Bitcoin Historical Data.csv,outputs/all_datasets/test_slices/Crypto/Bitcoin Historical Data.csv,3564,179,357,377,60
+Crypto,Ethereum Historical Data,datasets/Crypto/Ethereum Historical Data.csv,outputs/all_datasets/test_slices/Crypto/Ethereum Historical Data.csv,2446,123,245,265,60
+Crypto,Solana Historical Data,datasets/Crypto/Solana Historical Data.csv,outputs/all_datasets/test_slices/Crypto/Solana Historical Data.csv,1537,77,154,174,60
+Crypto,Tether Historical Data,datasets/Crypto/Tether Historical Data.csv,outputs/all_datasets/test_slices/Crypto/Tether Historical Data.csv,2728,137,273,293,60
+Crypto,XRP Historical Data,datasets/Crypto/XRP Historical Data.csv,outputs/all_datasets/test_slices/Crypto/XRP Historical Data.csv,3542,178,355,375,60
+EM,USD_AED Historical Data,datasets/EM/USD_AED Historical Data.csv,outputs/all_datasets/test_slices/EM/USD_AED Historical Data.csv,2763,139,277,297,60
+EM,USD_BRL Historical Data,datasets/EM/USD_BRL Historical Data.csv,outputs/all_datasets/test_slices/EM/USD_BRL Historical Data.csv,2474,124,248,268,60
+EM,USD_CNH Historical Data,datasets/EM/USD_CNH Historical Data.csv,outputs/all_datasets/test_slices/EM/USD_CNH Historical Data.csv,2474,124,248,268,60
+EM,USD_IDR Historical Data,datasets/EM/USD_IDR Historical Data.csv,outputs/all_datasets/test_slices/EM/USD_IDR Historical Data.csv,2403,121,241,261,60
+EM,USD_INR Historical Data,datasets/EM/USD_INR Historical Data.csv,outputs/all_datasets/test_slices/EM/USD_INR Historical Data.csv,2457,123,246,266,60
+EM,USD_KRW Historical Data,datasets/EM/USD_KRW Historical Data.csv,outputs/all_datasets/test_slices/EM/USD_KRW Historical Data.csv,2458,123,246,266,60
+EM,USD_MXN Historical Data,datasets/EM/USD_MXN Historical Data.csv,outputs/all_datasets/test_slices/EM/USD_MXN Historical Data.csv,2475,124,248,268,60
+EM,USD_MYR Historical Data,datasets/EM/USD_MYR Historical Data.csv,outputs/all_datasets/test_slices/EM/USD_MYR Historical Data.csv,2414,121,242,262,60
+EM,USD_QAR Historical Data,datasets/EM/USD_QAR Historical Data.csv,outputs/all_datasets/test_slices/EM/USD_QAR Historical Data.csv,3086,155,309,329,60
+EM,USD_SAR Historical Data,datasets/EM/USD_SAR Historical Data.csv,outputs/all_datasets/test_slices/EM/USD_SAR Historical Data.csv,3348,168,335,355,60
+EM,USD_SGD Historical Data,datasets/EM/USD_SGD Historical Data.csv,outputs/all_datasets/test_slices/EM/USD_SGD Historical Data.csv,2458,123,246,266,60
+EM,USD_THB Historical Data,datasets/EM/USD_THB Historical Data.csv,outputs/all_datasets/test_slices/EM/USD_THB Historical Data.csv,2458,123,246,266,60
+EM,USD_VND Historical Data,datasets/EM/USD_VND Historical Data.csv,outputs/all_datasets/test_slices/EM/USD_VND Historical Data.csv,2458,123,246,266,60
+EM,USD_ZAR Historical Data,datasets/EM/USD_ZAR Historical Data.csv,outputs/all_datasets/test_slices/EM/USD_ZAR Historical Data.csv,2475,124,248,268,60
+ETF,EWM ETF Stock Price History,datasets/ETF/EWM ETF Stock Price History.csv,outputs/all_datasets/test_slices/ETF/EWM ETF Stock Price History.csv,2399,120,240,260,60
+ETF,HUN ETF Stock Price History,datasets/ETF/HUN ETF Stock Price History.csv,outputs/all_datasets/test_slices/ETF/HUN ETF Stock Price History.csv,1841,93,185,205,60
+ETF,REET ETF Stock Price History,datasets/ETF/REET ETF Stock Price History.csv,outputs/all_datasets/test_slices/ETF/REET ETF Stock Price History.csv,2400,120,240,260,60
+ETF,VEU ETF Stock Price History,datasets/ETF/VEU ETF Stock Price History.csv,outputs/all_datasets/test_slices/ETF/VEU ETF Stock Price History.csv,2396,120,240,260,60
+ETF,VWO ETF Stock Price History,datasets/ETF/VWO ETF Stock Price History.csv,outputs/all_datasets/test_slices/ETF/VWO ETF Stock Price History.csv,2397,120,240,260,60
+Equities,BNY Kazakhstan Historical Data,datasets/Equities/BNY Kazakhstan Historical Data.csv,outputs/all_datasets/test_slices/Equities/BNY Kazakhstan Historical Data.csv,2381,120,239,259,60
+Equities,DJI Historical Data,datasets/Equities/DJI Historical Data.csv,outputs/all_datasets/test_slices/Equities/DJI Historical Data.csv,2372,119,238,258,60
+Equities,Euro Historical Data,datasets/Equities/Euro Historical Data.csv,outputs/all_datasets/test_slices/Equities/Euro Historical Data.csv,2421,122,243,263,60
+Equities,NASDAQ Historical Data,datasets/Equities/NASDAQ Historical Data.csv,outputs/all_datasets/test_slices/Equities/NASDAQ Historical Data.csv,2371,119,238,258,60
+Equities,S&P500 Historical Data,datasets/Equities/S&P500 Historical Data.csv,outputs/all_datasets/test_slices/Equities/S&P500 Historical Data.csv,2371,119,238,258,60
+Equities,SGX Price History,datasets/Equities/SGX Price History.csv,outputs/all_datasets/test_slices/Equities/SGX Price History.csv,2359,118,236,256,60
+G7,AUD_USD Historical Data,datasets/G7/AUD_USD Historical Data.csv,outputs/all_datasets/test_slices/G7/AUD_USD Historical Data.csv,2473,124,248,268,60
+G7,DXY Historical Data,datasets/G7/DXY Historical Data.csv,outputs/all_datasets/test_slices/G7/DXY Historical Data.csv,2444,123,245,265,60
+G7,EUR_USD Historical Data,datasets/G7/EUR_USD Historical Data.csv,outputs/all_datasets/test_slices/G7/EUR_USD Historical Data.csv,2473,124,248,268,60
+G7,GBP_USD Historical Data,datasets/G7/GBP_USD Historical Data.csv,outputs/all_datasets/test_slices/G7/GBP_USD Historical Data.csv,2473,124,248,268,60
+G7,NZD_USD Historical Data,datasets/G7/NZD_USD Historical Data.csv,outputs/all_datasets/test_slices/G7/NZD_USD Historical Data.csv,2473,124,248,268,60
+G7,USD_CAD Historical Data,datasets/G7/USD_CAD Historical Data.csv,outputs/all_datasets/test_slices/G7/USD_CAD Historical Data.csv,2473,124,248,268,60
+G7,USD_CHF Historical Data,datasets/G7/USD_CHF Historical Data.csv,outputs/all_datasets/test_slices/G7/USD_CHF Historical Data.csv,2473,124,248,268,60
+G7,USD_JPY Historical Data,datasets/G7/USD_JPY Historical Data.csv,outputs/all_datasets/test_slices/G7/USD_JPY Historical Data.csv,2473,124,248,268,60
+MSCI,MSCI Argentina Historical Data,datasets/MSCI/MSCI Argentina Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI Argentina Historical Data.csv,2380,119,238,258,60
+MSCI,MSCI Brazil Price USD Historical Data,datasets/MSCI/MSCI Brazil Price USD Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI Brazil Price USD Historical Data.csv,2460,123,246,266,60
+MSCI,MSCI China Net USD Historical Data,datasets/MSCI/MSCI China Net USD Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI China Net USD Historical Data.csv,2435,122,244,264,60
+MSCI,MSCI Colombia Historical Data,datasets/MSCI/MSCI Colombia Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI Colombia Historical Data.csv,2459,123,246,266,60
+MSCI,MSCI Denmark Historical Data,datasets/MSCI/MSCI Denmark Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI Denmark Historical Data.csv,2358,118,236,256,60
+MSCI,MSCI EM Eastern Europe Historical Data,datasets/MSCI/MSCI EM Eastern Europe Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI EM Eastern Europe Historical Data.csv,2461,124,247,267,60
+MSCI,MSCI Egypt Historical Data,datasets/MSCI/MSCI Egypt Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI Egypt Historical Data.csv,1827,92,183,203,60
+MSCI,MSCI France Historical Data,datasets/MSCI/MSCI France Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI France Historical Data.csv,2418,121,242,262,60
+MSCI,MSCI Germany Historical Data,datasets/MSCI/MSCI Germany Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI Germany Historical Data.csv,2396,120,240,260,60
+MSCI,MSCI India Historical Data,datasets/MSCI/MSCI India Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI India Historical Data.csv,2322,117,233,253,60
+MSCI,MSCI Indonesia Historical Data,datasets/MSCI/MSCI Indonesia Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI Indonesia Historical Data.csv,2264,114,227,247,60
+MSCI,MSCI Japan Net JPY Historical Data,datasets/MSCI/MSCI Japan Net JPY Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI Japan Net JPY Historical Data.csv,2293,115,230,250,60
+MSCI,MSCI Malaysia Historical Data,datasets/MSCI/MSCI Malaysia Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI Malaysia Historical Data.csv,2298,115,230,250,60
+MSCI,MSCI Philippines Historical Data,datasets/MSCI/MSCI Philippines Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI Philippines Historical Data.csv,2286,115,229,249,60
+MSCI,MSCI Singapore Historical Data,datasets/MSCI/MSCI Singapore Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI Singapore Historical Data.csv,2433,122,244,264,60
+MSCI,MSCI Sweden Historical Data,datasets/MSCI/MSCI Sweden Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI Sweden Historical Data.csv,2383,120,239,259,60
+MSCI,MSCI Thailand Historical Data,datasets/MSCI/MSCI Thailand Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI Thailand Historical Data.csv,2282,115,229,249,60
+MSCI,MSCI USA Historical Data,datasets/MSCI/MSCI USA Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI USA Historical Data.csv,2373,119,238,258,60
+MSCI,MSCI United Kingdom Historical Data,datasets/MSCI/MSCI United Kingdom Historical Data.csv,outputs/all_datasets/test_slices/MSCI/MSCI United Kingdom Historical Data.csv,2387,120,239,259,60
+REIT,Dow Jones Equity All REIT Historical Data,datasets/REIT/Dow Jones Equity All REIT Historical Data.csv,outputs/all_datasets/test_slices/REIT/Dow Jones Equity All REIT Historical Data.csv,2373,119,238,258,60
+REIT,FTSE RAFI US 100 Real Estate Historical Data,datasets/REIT/FTSE RAFI US 100 Real Estate Historical Data.csv,outputs/all_datasets/test_slices/REIT/FTSE RAFI US 100 Real Estate Historical Data.csv,2372,119,238,258,60
+REIT,Hui Xian Real Estate Stock Price History,datasets/REIT/Hui Xian Real Estate Stock Price History.csv,outputs/all_datasets/test_slices/REIT/Hui Xian Real Estate Stock Price History.csv,2315,116,232,252,60
+REIT,Wheeler Real Estate Invest Pref Stock Price History,datasets/REIT/Wheeler Real Estate Invest Pref Stock Price History.csv,outputs/all_datasets/test_slices/REIT/Wheeler Real Estate Invest Pref Stock Price History.csv,2152,108,216,236,60
+REIT,Yuexiu Real Estate Stock Price History,datasets/REIT/Yuexiu Real Estate Stock Price History.csv,outputs/all_datasets/test_slices/REIT/Yuexiu Real Estate Stock Price History.csv,2315,116,232,252,60
+Rates,Euro Bund Futures Historical Data,datasets/Rates/Euro Bund Futures Historical Data.csv,outputs/all_datasets/test_slices/Rates/Euro Bund Futures Historical Data.csv,2417,121,242,262,60
+Rates,Japan Gov. Bond Futures Historical Data,datasets/Rates/Japan Gov. Bond Futures Historical Data.csv,outputs/all_datasets/test_slices/Rates/Japan Gov. Bond Futures Historical Data.csv,2524,127,253,273,60
+Rates,Malaysia 5Y Bond Yield Historical Data,datasets/Rates/Malaysia 5Y Bond Yield Historical Data.csv,outputs/all_datasets/test_slices/Rates/Malaysia 5Y Bond Yield Historical Data.csv,2815,141,282,302,60
+Rates,Singapore 2Y Bond Yield Historical Data,datasets/Rates/Singapore 2Y Bond Yield Historical Data.csv,outputs/all_datasets/test_slices/Rates/Singapore 2Y Bond Yield Historical Data.csv,2823,142,283,303,60
+Rates,Singapore 5Y Bond Yield Historical Data,datasets/Rates/Singapore 5Y Bond Yield Historical Data.csv,outputs/all_datasets/test_slices/Rates/Singapore 5Y Bond Yield Historical Data.csv,2841,143,285,305,60
+Rates,UK Gilt Futures Historical Data,datasets/Rates/UK Gilt Futures Historical Data.csv,outputs/all_datasets/test_slices/Rates/UK Gilt Futures Historical Data.csv,2405,121,241,261,60
+Rates,United States 10Y Bond Yield Historical Data,datasets/Rates/United States 10Y Bond Yield Historical Data.csv,outputs/all_datasets/test_slices/Rates/United States 10Y Bond Yield Historical Data.csv,2467,124,247,267,60
+Rates,United States 1Y Bond Yield Historical Data,datasets/Rates/United States 1Y Bond Yield Historical Data.csv,outputs/all_datasets/test_slices/Rates/United States 1Y Bond Yield Historical Data.csv,2457,123,246,266,60
+Rates,United States 2Y Bond Yield Historical Data,datasets/Rates/United States 2Y Bond Yield Historical Data.csv,outputs/all_datasets/test_slices/Rates/United States 2Y Bond Yield Historical Data.csv,2460,123,246,266,60
+Rates,United States 5Y Bond Yield Historical Data,datasets/Rates/United States 5Y Bond Yield Historical Data.csv,outputs/all_datasets/test_slices/Rates/United States 5Y Bond Yield Historical Data.csv,2459,123,246,266,60

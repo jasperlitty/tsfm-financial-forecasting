@@ -1,0 +1,16 @@
+[project]
+name = "sundial-zero-shot"
+version = "0.1.0"
+description = "Sundial zero-shot and few-shot forecasting scripts"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "torch==2.13.0",
+    "transformers==4.40.1",
+    "accelerate==1.14.0",
+    "peft==0.10.0",
+    "pandas==2.3.3",
+    "numpy==2.2.6",
+]
+
+[tool.uv]
+package = false
