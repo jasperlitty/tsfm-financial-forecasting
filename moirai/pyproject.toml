@@ -1,0 +1,13 @@
+[project]
+name = "moirai-runner"
+version = "0.1.0"
+description = "Moirai 2.0 zero-shot runner matching Standard Chartered's predict_standardized.py"
+requires-python = ">=3.10,<3.12"
+dependencies = [
+    "uni2ts @ git+https://github.com/SalesforceAIResearch/uni2ts.git",
+    "numpy",
+    "pandas",
+]
+
+[tool.uv]
+package = false

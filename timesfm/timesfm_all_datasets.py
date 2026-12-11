@@ -12,6 +12,11 @@ Predictions:  outputs/all_datasets/timesfm/<method>/<category>/<name>.csv
 Timings:      outputs/all_datasets/timesfm/run_log.csv
 Already-finished runs are skipped, so it is safe to stop and restart.
 
+Options (environment variables), to match Standard Chartered's pipeline:
+  STANDARDIZE=1     z-score each 250-day window before the model (see experiments/standardize.py);
+                    results go to "<method>_standardized" folders
+  ZERO_SHOT_ONLY=1  run only the zero-shot job
+
 Run from inside the timesfm folder:
     uv run python timesfm_all_datasets.py
 """
@@ -20,12 +25,16 @@ import os
 os.environ.setdefault("PYTORCH_ENABLE_MPS_FALLBACK", "1")
 
 import gc
+import sys
 import time
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import torch
+
+sys.path.append(str(Path(__file__).resolve().parent.parent / "experiments"))
+import standardize  # noqa: E402
 
 from finetune import DEFAULT_MODEL_ID, attach_lora, load_transformers_model, predict_with_model
 
@@ -76,6 +85,8 @@ def log(row):
 manifest = pd.read_csv(MANIFEST)
 OUT.mkdir(parents=True, exist_ok=True)
 jobs = [("zero_shot", None)] + [(m, f) for f in ("5pct", "10pct") for m in ("lora", "full")]
+if os.environ.get("ZERO_SHOT_ONLY", "0") == "1":
+    jobs = jobs[:1]
 total = len(manifest) * len(jobs)
 print(f"Device: {DEVICE}", flush=True)
 done = 0
@@ -83,9 +94,11 @@ done = 0
 for _, d in manifest.iterrows():
     test = pd.read_csv(PROJECT / d.test_csv)
     test_x = test[X_COLS].to_numpy("float32")
+    if standardize.ENABLED:
+        test_x, test_mean, test_scale = standardize.fit(test_x)
     for method, frac in jobs:
         done += 1
-        tag = method if frac is None else f"{method}_{frac}"
+        tag = (method if frac is None else f"{method}_{frac}") + standardize.SUFFIX
         final = OUT / tag / d.category / f"{d['name']}.csv"
         if final.exists():
             continue
@@ -96,8 +109,11 @@ for _, d in manifest.iterrows():
             model = load_transformers_model(MODEL_ID, DEVICE, "float32")
             if method != "zero_shot":
                 src = pd.read_csv(PROJECT / d.source_csv).head(int(d[f"train_rows_{frac}"]))
-                x = torch.tensor(src[X_COLS].to_numpy("float32"))
-                y = torch.tensor(src[Y_COLS].to_numpy("float32"))
+                train_x, train_y = src[X_COLS].to_numpy("float32"), src[Y_COLS].to_numpy("float32")
+                if standardize.ENABLED:
+                    train_x, m, sc = standardize.fit(train_x)
+                    train_y = standardize.apply(train_y, m, sc)
+                x, y = torch.tensor(train_x), torch.tensor(train_y)
                 if method == "lora":
                     model = attach_lora(model, lora_r=8, lora_alpha=16, lora_dropout=0.05)
                 t0 = time.time()
@@ -105,6 +121,8 @@ for _, d in manifest.iterrows():
                 train_seconds = time.time() - t0
             with torch.no_grad():
                 preds = predict_with_model(model, test_x, 20, 250, CONTEXT_LEN, DEVICE)
+            if standardize.ENABLED:
+                preds = standardize.invert(preds, test_mean, test_scale)
             pd.DataFrame(preds, columns=Y_COLS).to_csv(final, index=False)
             free(model)
             status = "ok"

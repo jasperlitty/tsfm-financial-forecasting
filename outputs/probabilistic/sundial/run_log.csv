@@ -1,0 +1,145 @@
+category,name,job,seconds,train_seconds,status
+Crypto,Bitcoin Historical Data,zero_shot,24.2,0.0,ok
+Crypto,Bitcoin Historical Data,full_5pct,43.8,22.1,ok
+EM,USD_MXN Historical Data,zero_shot,23.1,0.0,ok
+EM,USD_MXN Historical Data,full_5pct,43.3,15.0,ok
+ETF,REET ETF Stock Price History,zero_shot,31.1,0.0,ok
+ETF,REET ETF Stock Price History,full_5pct,40.2,16.5,ok
+Equities,Euro Historical Data,zero_shot,24.1,0.0,ok
+Equities,Euro Historical Data,full_5pct,36.7,17.2,ok
+G7,AUD_USD Historical Data,zero_shot,25.9,0.0,ok
+G7,AUD_USD Historical Data,full_5pct,50.4,23.6,ok
+MSCI,MSCI EM Eastern Europe Historical Data,zero_shot,21.8,0.0,ok
+MSCI,MSCI EM Eastern Europe Historical Data,full_5pct,52.0,21.6,ok
+REIT,Dow Jones Equity All REIT Historical Data,zero_shot,24.9,0.0,ok
+REIT,Dow Jones Equity All REIT Historical Data,full_5pct,27.3,12.5,ok
+Rates,Singapore 5Y Bond Yield Historical Data,zero_shot,18.3,0.0,ok
+Rates,Singapore 5Y Bond Yield Historical Data,full_5pct,48.8,26.1,ok
+Crypto,BNB Historical Data,zero_shot,16.9,0.0,ok
+Crypto,BNB Historical Data,full_5pct,44.8,13.9,ok
+Crypto,Ethereum Historical Data,zero_shot,21.7,0.0,ok
+Crypto,Ethereum Historical Data,full_5pct,26.1,11.4,ok
+Crypto,Solana Historical Data,zero_shot,18.8,0.0,ok
+Crypto,Solana Historical Data,full_5pct,32.5,13.2,ok
+Crypto,XRP Historical Data,zero_shot,13.8,0.0,ok
+Crypto,XRP Historical Data,full_5pct,52.0,28.3,ok
+EM,USD_AED Historical Data,zero_shot,14.3,0.0,ok
+EM,USD_AED Historical Data,full_5pct,36.3,15.9,ok
+EM,USD_BRL Historical Data,zero_shot,19.4,0.0,ok
+EM,USD_BRL Historical Data,full_5pct,25.6,11.5,ok
+EM,USD_CNH Historical Data,zero_shot,19.9,0.0,ok
+EM,USD_CNH Historical Data,full_5pct,39.2,20.7,ok
+EM,USD_IDR Historical Data,zero_shot,18.5,0.0,ok
+EM,USD_IDR Historical Data,full_5pct,36.9,17.1,ok
+EM,USD_INR Historical Data,zero_shot,14.3,0.0,ok
+EM,USD_INR Historical Data,full_5pct,39.1,15.6,ok
+EM,USD_KRW Historical Data,zero_shot,25.1,0.0,ok
+EM,USD_KRW Historical Data,full_5pct,26.7,11.6,ok
+EM,USD_MYR Historical Data,zero_shot,20.1,0.0,ok
+EM,USD_MYR Historical Data,full_5pct,42.5,20.5,ok
+EM,USD_QAR Historical Data,zero_shot,23.6,0.0,ok
+EM,USD_QAR Historical Data,full_5pct,47.4,27.4,ok
+EM,USD_SAR Historical Data,zero_shot,21.6,0.0,ok
+EM,USD_SAR Historical Data,full_5pct,52.0,30.4,ok
+EM,USD_SGD Historical Data,zero_shot,23.4,0.0,ok
+EM,USD_SGD Historical Data,full_5pct,45.7,21.8,ok
+EM,USD_THB Historical Data,zero_shot,23.4,0.0,ok
+EM,USD_THB Historical Data,full_5pct,46.8,21.5,ok
+EM,USD_VND Historical Data,zero_shot,18.6,0.0,ok
+EM,USD_VND Historical Data,full_5pct,48.8,21.4,ok
+EM,USD_ZAR Historical Data,zero_shot,21.1,0.0,ok
+EM,USD_ZAR Historical Data,full_5pct,37.7,15.3,ok
+ETF,EWM ETF Stock Price History,zero_shot,18.7,0.0,ok
+ETF,EWM ETF Stock Price History,full_5pct,29.5,12.2,ok
+ETF,HUN ETF Stock Price History,zero_shot,20.3,0.0,ok
+ETF,HUN ETF Stock Price History,full_5pct,41.7,23.9,ok
+ETF,VEU ETF Stock Price History,zero_shot,15.3,0.0,ok
+ETF,VEU ETF Stock Price History,full_5pct,49.1,19.2,ok
+ETF,VWO ETF Stock Price History,zero_shot,16.7,0.0,ok
+ETF,VWO ETF Stock Price History,full_5pct,31.1,11.5,ok
+Equities,BNY Kazakhstan Historical Data,zero_shot,26.3,0.0,ok
+Equities,BNY Kazakhstan Historical Data,full_5pct,28.9,13.3,ok
+Equities,DJI Historical Data,zero_shot,18.7,0.0,ok
+Equities,DJI Historical Data,full_5pct,49.6,26.6,ok
+Equities,NASDAQ Historical Data,zero_shot,15.3,0.0,ok
+Equities,NASDAQ Historical Data,full_5pct,44.1,18.3,ok
+Equities,S&P500 Historical Data,zero_shot,18.3,0.0,ok
+Equities,S&P500 Historical Data,full_5pct,41.1,12.9,ok
+Equities,SGX Price History,zero_shot,25.6,0.0,ok
+Equities,SGX Price History,full_5pct,32.5,12.5,ok
+G7,DXY Historical Data,zero_shot,18.9,0.0,ok
+G7,DXY Historical Data,full_5pct,45.0,24.2,ok
+G7,EUR_USD Historical Data,zero_shot,5.8,0.0,ok
+G7,EUR_USD Historical Data,full_5pct,14.9,7.4,ok
+G7,GBP_USD Historical Data,zero_shot,8.6,0.0,ok
+G7,GBP_USD Historical Data,full_5pct,11.1,5.1,ok
+G7,NZD_USD Historical Data,zero_shot,6.5,0.0,ok
+G7,NZD_USD Historical Data,full_5pct,17.7,8.6,ok
+G7,USD_CAD Historical Data,zero_shot,5.5,0.0,ok
+G7,USD_CAD Historical Data,full_5pct,13.5,5.3,ok
+G7,USD_CHF Historical Data,zero_shot,7.3,0.0,ok
+G7,USD_CHF Historical Data,full_5pct,13.4,6.6,ok
+G7,USD_JPY Historical Data,zero_shot,5.7,0.0,ok
+G7,USD_JPY Historical Data,full_5pct,19.9,9.8,ok
+MSCI,MSCI Argentina Historical Data,zero_shot,6.6,0.0,ok
+MSCI,MSCI Argentina Historical Data,full_5pct,13.5,6.0,ok
+MSCI,MSCI Brazil Price USD Historical Data,zero_shot,7.9,0.0,ok
+MSCI,MSCI Brazil Price USD Historical Data,full_5pct,13.9,7.8,ok
+MSCI,MSCI China Net USD Historical Data,zero_shot,7.3,0.0,ok
+MSCI,MSCI China Net USD Historical Data,full_5pct,20.1,8.9,ok
+MSCI,MSCI Colombia Historical Data,zero_shot,9.2,0.0,ok
+MSCI,MSCI Colombia Historical Data,full_5pct,13.3,5.9,ok
+MSCI,MSCI Denmark Historical Data,zero_shot,8.8,0.0,ok
+MSCI,MSCI Denmark Historical Data,full_5pct,16.7,9.6,ok
+MSCI,MSCI Egypt Historical Data,zero_shot,5.8,0.0,ok
+MSCI,MSCI Egypt Historical Data,full_5pct,16.0,7.0,ok
+MSCI,MSCI France Historical Data,zero_shot,8.4,0.0,ok
+MSCI,MSCI France Historical Data,full_5pct,12.7,5.5,ok
+MSCI,MSCI Germany Historical Data,zero_shot,8.1,0.0,ok
+MSCI,MSCI Germany Historical Data,full_5pct,18.1,10.0,ok
+MSCI,MSCI India Historical Data,zero_shot,7.8,0.0,ok
+MSCI,MSCI India Historical Data,full_5pct,16.7,8.0,ok
+MSCI,MSCI Indonesia Historical Data,zero_shot,7.7,0.0,ok
+MSCI,MSCI Indonesia Historical Data,full_5pct,12.6,5.2,ok
+MSCI,MSCI Japan Net JPY Historical Data,zero_shot,7.5,0.0,ok
+MSCI,MSCI Japan Net JPY Historical Data,full_5pct,18.8,9.5,ok
+MSCI,MSCI Malaysia Historical Data,zero_shot,7.0,0.0,ok
+MSCI,MSCI Malaysia Historical Data,full_5pct,14.6,5.3,ok
+MSCI,MSCI Philippines Historical Data,zero_shot,8.9,0.0,ok
+MSCI,MSCI Philippines Historical Data,full_5pct,13.9,6.7,ok
+MSCI,MSCI Singapore Historical Data,zero_shot,6.1,0.0,ok
+MSCI,MSCI Singapore Historical Data,full_5pct,18.3,8.5,ok
+MSCI,MSCI Sweden Historical Data,zero_shot,8.4,0.0,ok
+MSCI,MSCI Sweden Historical Data,full_5pct,15.6,6.4,ok
+MSCI,MSCI Thailand Historical Data,zero_shot,9.1,0.0,ok
+MSCI,MSCI Thailand Historical Data,full_5pct,17.8,8.9,ok
+MSCI,MSCI USA Historical Data,zero_shot,6.7,0.0,ok
+MSCI,MSCI USA Historical Data,full_5pct,19.0,7.9,ok
+MSCI,MSCI United Kingdom Historical Data,zero_shot,9.3,0.0,ok
+MSCI,MSCI United Kingdom Historical Data,full_5pct,13.8,5.4,ok
+REIT,FTSE RAFI US 100 Real Estate Historical Data,zero_shot,8.1,0.0,ok
+REIT,FTSE RAFI US 100 Real Estate Historical Data,full_5pct,21.8,9.7,ok
+REIT,Hui Xian Real Estate Stock Price History,zero_shot,7.3,0.0,ok
+REIT,Hui Xian Real Estate Stock Price History,full_5pct,14.0,5.7,ok
+REIT,Wheeler Real Estate Invest Pref Stock Price History,zero_shot,9.2,0.0,ok
+REIT,Wheeler Real Estate Invest Pref Stock Price History,full_5pct,15.7,8.6,ok
+REIT,Yuexiu Real Estate Stock Price History,zero_shot,6.8,0.0,ok
+REIT,Yuexiu Real Estate Stock Price History,full_5pct,20.9,8.9,ok
+Rates,Euro Bund Futures Historical Data,zero_shot,8.4,0.0,ok
+Rates,Euro Bund Futures Historical Data,full_5pct,161.6,144.2,ok
+Rates,Japan Gov. Bond Futures Historical Data,zero_shot,18.7,0.0,ok
+Rates,Japan Gov. Bond Futures Historical Data,full_5pct,1031.8,455.8,ok
+Rates,Malaysia 5Y Bond Yield Historical Data,zero_shot,14.0,0.0,ok
+Rates,Malaysia 5Y Bond Yield Historical Data,full_5pct,38.5,18.5,ok
+Rates,Singapore 2Y Bond Yield Historical Data,zero_shot,39.2,0.0,ok
+Rates,Singapore 2Y Bond Yield Historical Data,full_5pct,234.0,10.9,ok
+Rates,UK Gilt Futures Historical Data,zero_shot,14.3,0.0,ok
+Rates,UK Gilt Futures Historical Data,full_5pct,42.2,16.7,ok
+Rates,United States 10Y Bond Yield Historical Data,zero_shot,6.1,0.0,ok
+Rates,United States 10Y Bond Yield Historical Data,full_5pct,16.8,8.6,ok
+Rates,United States 1Y Bond Yield Historical Data,zero_shot,5.2,0.0,ok
+Rates,United States 1Y Bond Yield Historical Data,full_5pct,13.2,5.5,ok
+Rates,United States 2Y Bond Yield Historical Data,zero_shot,7.1,0.0,ok
+Rates,United States 2Y Bond Yield Historical Data,full_5pct,12.3,6.6,ok
+Rates,United States 5Y Bond Yield Historical Data,zero_shot,5.2,0.0,ok
+Rates,United States 5Y Bond Yield Historical Data,full_5pct,16.0,8.1,ok

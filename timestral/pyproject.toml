@@ -1,0 +1,13 @@
+[project]
+name = "timestral-runner"
+version = "0.1.0"
+description = "Timestral (Mistral) zero-shot runner for the Standard Chartered datasets"
+requires-python = ">=3.10"
+dependencies = [
+    "timestral @ git+https://github.com/mistralai/timestral.git",
+    "numpy",
+    "pandas",
+]
+
+[tool.uv]
+package = false

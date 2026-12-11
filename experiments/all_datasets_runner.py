@@ -7,6 +7,11 @@ and saves predictions to outputs/all_datasets/<model>/<job>/<category>/<name>.cs
 Same settings as the TimesFM run: 3 epochs, batch 64, seed 42,
 LoRA learning rate 1e-3, full fine-tune learning rate 1e-5.
 Finished jobs are skipped, failed jobs are logged and retried on the next run.
+
+Options (environment variables), used to match Standard Chartered's pipeline:
+  STANDARDIZE=1     z-score each 250-day window before the model, undo it after (see standardize.py);
+                    results go to "<job>_standardized" folders
+  ZERO_SHOT_ONLY=1  run only the zero-shot job
 """
 
 import gc
@@ -14,7 +19,11 @@ import math
 import time
 from pathlib import Path
 
+import os
+
 import pandas as pd
+
+import standardize
 
 PROJECT = Path(__file__).resolve().parent.parent
 MANIFEST = PROJECT / "outputs" / "all_datasets" / "manifest.csv"
@@ -23,6 +32,8 @@ Y_COLS = [f"Y_{i}" for i in range(20)]
 EPOCHS, BATCH_SIZE, SEED = 3, 64, 42
 LEARNING_RATE = {"lora": 1e-3, "full": 1e-5}
 JOBS = [("zero_shot", None)] + [(m, f) for f in ("5pct", "10pct") for m in ("lora", "full")]
+if os.environ.get("ZERO_SHOT_ONLY", "0") == "1":
+    JOBS = JOBS[:1]
 
 
 def train_loop(model, x, y, lr, loss_fn, device, epochs=EPOCHS):
@@ -71,9 +82,11 @@ def run_all(name, load_model, finetune, predict, device):
     for _, d in manifest.iterrows():
         test = pd.read_csv(PROJECT / d.test_csv)
         test_x = test[X_COLS].to_numpy("float32")
+        if standardize.ENABLED:
+            test_x, test_mean, test_scale = standardize.fit(test_x)
         for method, frac in JOBS:
             done += 1
-            tag = method if frac is None else f"{method}_{frac}"
+            tag = (method if frac is None else f"{method}_{frac}") + standardize.SUFFIX
             final = out / tag / d.category / f"{d['name']}.csv"
             if final.exists():
                 continue
@@ -84,11 +97,16 @@ def run_all(name, load_model, finetune, predict, device):
                 model = load_model()
                 if method != "zero_shot":
                     src = pd.read_csv(PROJECT / d.source_csv).head(int(d[f"train_rows_{frac}"]))
+                    train_x, train_y = src[X_COLS].to_numpy("float32"), src[Y_COLS].to_numpy("float32")
+                    if standardize.ENABLED:                 # targets scaled with their own window's stats
+                        train_x, m, sc = standardize.fit(train_x)
+                        train_y = standardize.apply(train_y, m, sc)
                     t0 = time.time()
-                    model = finetune(model, method, src[X_COLS].to_numpy("float32"),
-                                     src[Y_COLS].to_numpy("float32"), LEARNING_RATE[method])
+                    model = finetune(model, method, train_x, train_y, LEARNING_RATE[method])
                     train_seconds = time.time() - t0
                 preds = predict(model, test_x)
+                if standardize.ENABLED:
+                    preds = standardize.invert(preds, test_mean, test_scale)
                 pd.DataFrame(preds, columns=Y_COLS).to_csv(final, index=False)
                 status = "ok"
             except Exception as e:                       # keep going; logged and retried next time

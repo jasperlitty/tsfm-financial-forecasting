@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can Fine-Tuning Make Time-Series Foundation Models Better Financial Forecasters? — Research Write-up</title>
+<meta name="description" content="Benchmarking seven time-series foundation models, zero-shot and fine-tuned, on 72 financial return series: point forecasts, risk (CRPS) forecasts, Timestral with covariates, and market regimes.">
+<style>
+  :root { color-scheme: light; --ink:#133817; --green:#2e9e5b; --muted:#4a5a4c; --bg:#ffffff; --side:#f4f6f3; --line:#d5ddd4; --tint:#eef6ef; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:#1f2a20; background:var(--bg); line-height:1.65; font-size:17px; }
+  a { color:#1e7a45; text-decoration:none; } a:hover { text-decoration:underline; }
+  .layout { display:flex; min-height:100vh; }
+  nav.side { width:290px; flex:none; background:var(--side); border-right:1px solid var(--line); padding:28px 22px; position:sticky; top:0; height:100vh; overflow-y:auto; font-size:14.5px; }
+  nav.side .brand { font-weight:700; color:var(--ink); font-size:17px; line-height:1.3; margin-bottom:6px; }
+  nav.side .sub { color:var(--muted); font-size:13px; margin-bottom:18px; }
+  nav.side .links a { display:inline-block; margin:0 10px 6px 0; padding:4px 10px; border:1px solid var(--line); border-radius:6px; background:#fff; font-size:13px; }
+  nav.side h4 { margin:20px 0 6px; font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+  nav.side ol { margin:0; padding-left:0; list-style:none; }
+  nav.side li { margin:3px 0; } nav.side li li { padding-left:14px; font-size:13.5px; }
+  nav.side ol ol { list-style:none; padding:0; }
+  main { flex:1; min-width:0; padding:40px 56px 80px; }
+  article { max-width:860px; margin:0 auto; }
+  h1 { color:var(--ink); font-size:34px; line-height:1.25; margin:0 0 14px; }
+  h2 { color:var(--ink); font-size:26px; margin:46px 0 12px; padding-top:8px; border-top:1px solid var(--line); }
+  h3 { color:var(--ink); font-size:20px; margin:30px 0 8px; }
+  .byline { color:var(--muted); font-size:15.5px; margin-bottom:22px; }
+  .byline b { color:var(--ink); }
+  .callout { background:var(--tint); border:1px solid #cfe3d2; border-radius:10px; padding:16px 20px; margin:20px 0; }
+  .callout h4 { margin:0 0 6px; color:var(--ink); }
+  .callout ul { margin:6px 0 0; padding-left:20px; }
+  figure { margin:26px 0; text-align:center; }
+  figure img { max-width:100%; border:1px solid var(--line); border-radius:8px; background:#fff; }
+  figcaption { font-size:14.5px; color:var(--muted); text-align:left; margin-top:8px; }
+  figcaption b { color:var(--ink); }
+  table { border-collapse:collapse; width:100%; margin:16px 0; font-size:15px; }
+  th, td { border:1px solid var(--line); padding:7px 10px; text-align:left; vertical-align:top; }
+  th { background:var(--tint); color:var(--ink); }
+  td.num, th.num { text-align:right; font-variant-numeric: tabular-nums; }
+  code { background:#f1f3f0; padding:1px 5px; border-radius:4px; font-size:14.5px; }
+  .take { border-left:4px solid var(--green); padding:2px 0 2px 16px; margin:14px 0; }
+  .refs li { margin-bottom:8px; font-size:15px; }
+  .muted { color:var(--muted); }
+  footer { margin-top:60px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+  @media (max-width: 900px) { .layout { display:block; } nav.side { position:static; width:auto; height:auto; } main { padding:24px 18px 60px; } }
+</style>
+</head>
+<body>
+<div class="layout">
+<nav class="side">
+  <div class="brand">Fine-Tuning Time-Series Foundation Models for Financial Forecasting</div>
+  <div class="sub">Research write-up · Fall 2026</div>
+  <div class="links">
+    <a href="https://github.com/jasperlitty/tsfm-financial-forecasting">Repository</a>
+    <a href="poster.pdf">Poster (PDF)</a>
+  </div>
+  <h4>Contents</h4>
+  <ol>
+    <li><a href="#introduction">1. Introduction</a></li>
+    <li><a href="#setup">2. Experimental Setup</a>
+      <ol>
+        <li><a href="#data">2.1 Data</a></li>
+        <li><a href="#models">2.2 Models and Baselines</a></li>
+        <li><a href="#finetuning">2.3 Fine-Tuning Strategies</a></li>
+        <li><a href="#metrics">2.4 Evaluation</a></li>
+        <li><a href="#leakage">2.5 Avoiding Look-Ahead</a></li>
+      </ol></li>
+    <li><a href="#experiments">3. Experiments and Takeaways</a>
+      <ol>
+        <li><a href="#exp1">3.1 Point Forecasts</a></li>
+        <li><a href="#exp2">3.2 Fine-Tuning</a></li>
+        <li><a href="#exp3">3.3 Risk Forecasts</a></li>
+        <li><a href="#exp4">3.4 Timestral with Covariates</a></li>
+        <li><a href="#exp5">3.5 Early Look: Market Regimes</a></li>
+      </ol></li>
+    <li><a href="#lessons">4. Lessons Learned</a></li>
+    <li><a href="#future">5. Future Directions</a></li>
+    <li><a href="#conclusion">6. Conclusion</a></li>
+    <li><a href="#poster">7. Poster</a></li>
+    <li><a href="#references">8. References</a></li>
+  </ol>
+</nav>
+
+<main><article>
+<h1>Can Fine-Tuning Make Time-Series Foundation Models Better Financial Forecasters?</h1>
+<div class="byline">
+  <b>Jasper Lin</b> · Carnegie Mellon University, School of Computer Science<br>
+  Advisor: <b>Prof. Ganesh Mani</b> (CMU) · Collaborator: <b>Joyjit Chattoraj</b> (Standard Chartered) · In collaboration with Standard Chartered and A*STAR<br>
+  Independent study, Fall 2026 · Code and results: <a href="https://github.com/jasperlitty/tsfm-financial-forecasting">github.com/jasperlitty/tsfm-financial-forecasting</a>
+</div>
+
+<div class="callout">
+  <h4>Summary</h4>
+  <ul>
+    <li><b>Point forecasts:</b> none of seven time-series foundation models beats simply predicting a 0% return on daily data; each is significantly worse (Wilcoxon test over 72 series, p &lt; 0.02).</li>
+    <li><b>Fine-tuning:</b> short fine-tuning barely changes the models; longer fine-tuning (50% of each series, up to 1,000 steps) makes every run worse, by 1–28%.</li>
+    <li><b>Risk forecasts:</b> the best models (Chronos-2, Timestral) forecast the range of future returns slightly better than a no-model baseline; Chronos-2's edge is significant (better on 45 of 72 series, p &lt; 0.005). Fine-tuning mostly resizes forecast ranges instead of adding skill.</li>
+    <li><b>Timestral with covariates:</b> giving Mistral's Timestral the past returns of related markets, with no training, lowers its errors on 10–11 of 15 series (p ≈ 0.02), most for G7 currencies.</li>
+  </ul>
+</div>
+
+<h2 id="introduction">1. Introduction</h2>
+<p>Time-series foundation models (TSFMs) are transformer models pre-trained on very large and varied collections of time series, from energy demand to web traffic. Because of this pre-training, they can forecast series they have never seen, which is called <em>zero-shot</em> forecasting. A natural question for finance is whether adapting these general models to market data, by <em>fine-tuning</em> them, makes them better forecasters. If it does, a bank could use one general model for many assets instead of building a specialised model for each.</p>
+<p>This project, done with Standard Chartered and A*STAR, builds a benchmark to answer that question. It compares seven recent TSFMs with simple baselines on 72 daily financial return series, both zero-shot and fine-tuned. It looks at two kinds of forecasts: <em>point forecasts</em> (one number per day) and <em>probabilistic forecasts</em> (a range per day, which is a forecast of risk). As a first step toward work with Mistral AI, it also tests whether Mistral's new model, Timestral, forecasts better when it can see related markets.</p>
+<p>The project was also a learning journey. I started the semester new to time-series forecasting. Much of the work was learning how these models work, matching our evaluation to Standard Chartered's code, and finding the places where an experiment can quietly go wrong.</p>
+
+<h2 id="setup">2. Experimental Setup</h2>
+<h3 id="data">2.1 Data</h3>
+<p>The benchmark uses 72 daily log-return series across eight asset classes: crypto, equities, ETFs, MSCI country indices, emerging-market currencies, G7 currencies, REITs, and government bond yields (Tether was excluded because of data errors). Each test case gives a model <b>250 days</b> of history and asks for the <b>next 20 days</b>. For each series, models are tested on the same <b>60 test windows</b>, which start right after the training data with a <b>20-day gap</b>, so no training target overlaps a test target.</p>
+
+<h3 id="models">2.2 Models and Baselines</h3>
+<table>
+  <tr><th>Model</th><th>Made by</th><th class="num">Size</th><th>How it gives a range</th></tr>
+  <tr><td>Chronos-2 (small)</td><td>Amazon</td><td class="num">28M</td><td>quantiles</td></tr>
+  <tr><td>TimesFM 2.5</td><td>Google</td><td class="num">200M</td><td>quantiles</td></tr>
+  <tr><td>Toto 2.0</td><td>Datadog</td><td class="num">313M</td><td>quantiles</td></tr>
+  <tr><td>Moirai 2.0 (small)</td><td>Salesforce</td><td class="num">11M</td><td>quantiles</td></tr>
+  <tr><td>Timestral</td><td>Mistral AI</td><td class="num">209M</td><td>quantiles</td></tr>
+  <tr><td>Sundial</td><td>Tsinghua</td><td class="num">128M</td><td>100 sampled paths</td></tr>
+  <tr><td>Lag-Llama</td><td>ServiceNow, Mila</td><td class="num">2.5M</td><td>100 sampled paths</td></tr>
+</table>
+<p>The baselines need no AI: <b>predict 0%</b> every day; <b>naive</b>, which repeats the last day's return; the average of the last 5 or 20 days; and <b>ARIMA</b>, a classic statistical model whose order is chosen by AIC on the newest 5% of training data. For risk forecasts, two more simple baselines are used: the <b>past-year spread</b> (the quantiles of the window's own last 250 days) and <b>recent volatility</b> (a normal distribution with the last 20 days' spread).</p>
+
+<h3 id="finetuning">2.3 Fine-Tuning Strategies</h3>
+<ul>
+  <li><b>Zero-shot:</b> the pre-trained model as released, with no training.</li>
+  <li><b>LoRA</b> (low-rank adaptation): the model is frozen and a small set of add-on weights is trained.</li>
+  <li><b>Full fine-tuning:</b> every weight is trained (learning rate 1e-5).</li>
+  <li><b>Short runs:</b> the oldest 5% or 10% of each series, 3 passes over the data, batch size 64.</li>
+  <li><b>Long runs:</b> the oldest 50% of each series, 400 or 1,000 steps, tested walk-forward over the rest (Chronos-2 and TimesFM, 8 representative series).</li>
+</ul>
+<p>Timestral and Moirai were run zero-shot only. Timestral's public release supports forecasting but not training.</p>
+
+<h3 id="metrics">2.4 Evaluation</h3>
+<ul>
+  <li><b>MASE</b> (mean absolute scaled error) for point forecasts, matched to Standard Chartered's implementation: each forecast day's error is divided by the error of the naive "repeat the last day" guess, then averaged over the 20 days. Naive scores 1; lower is better.</li>
+  <li><b>CRPS</b> (continuous ranked probability score) for risk forecasts, computed from 9 quantiles (10%, 20%, …, 90%) following the probabilistic protocol of Standard Chartered's research team. It rewards ranges that are narrow but still contain what actually happened. We report it relative to the past-year spread (= 1).</li>
+  <li><b>Coverage</b>: the share of actual returns inside a model's 10%–90% range, which should be about 80%.</li>
+  <li><b>Significance</b>: paired Wilcoxon signed-rank tests across series.</li>
+</ul>
+
+<h3 id="leakage">2.5 Avoiding Look-Ahead</h3>
+<p>Every test is walk-forward: a model only sees data from before each forecast starts. Automatic checks (<code>experiments/leakage_checks.py</code>) confirm that training always ends before the first test target, for every experiment. For the covariate experiment, they also confirm three things: the extra inputs cover only the same 250 past days, the markets used together really line up day by day, and no "currency triangle" (such as GBP/USD = GBP/JPY ÷ USD/JPY) appears among the inputs.</p>
+
+<h2 id="experiments">3. Experiments and Takeaways</h2>
+
+<h3 id="exp1">3.1 Experiment 1: Point Forecasts</h3>
+<figure><img src="images/p1_point.png" alt="Average MASE of every model and baseline">
+<figcaption><b>Fig. 1.</b> Average MASE over 72 series (naive = 1, lower is better), all models zero-shot. The dashed line is predicting a 0% return. "Beats 0%" counts the series where a model's MASE is below predicting 0%.</figcaption></figure>
+<p>Every model beats the naive "repeat yesterday" guess, but none beats predicting a 0% return (0.675). The best models, Chronos-2 (0.678) and Timestral (0.679), are within half a percent of it, and every model except Lag-Llama is within 1.3%. Still, each model is significantly worse than predicting 0% (p &lt; 0.02). ARIMA, trained on the newest 5% of the data, also scores 0.679, because on many series it chooses a flat average that is close to 0%.</p>
+<p class="take"><b>Takeaway:</b> daily returns have almost no predictable direction. The models are not broken; there is very little to predict.</p>
+
+<h3 id="exp2">3.2 Experiment 2: Does Fine-Tuning Help?</h3>
+<figure><img src="images/p2_finetune.png" alt="Change in MASE from fine-tuning">
+<figcaption><b>Fig. 2.</b> Change in MASE versus each model's zero-shot version (above 0 = worse). Left: short fine-tuning on 5–10% of each series. Right: long fine-tuning on 50% of each series for 400 or 1,000 steps.</figcaption></figure>
+<p>Short full fine-tuning barely moves most models, while LoRA can hurt (TimesFM is 8% worse with LoRA on 10% of the data). Long fine-tuning makes every run worse: Chronos-2 by 1–14% and TimesFM by 19–28%. In the long runs, more training steps generally made things worse.</p>
+<p class="take"><b>Takeaway:</b> with more training, the models learn patterns from older years that don't hold later (overfitting). Fine-tuning cannot add a signal that isn't in the data.</p>
+
+<h3 id="exp3">3.3 Experiment 3: Risk Forecasts</h3>
+<figure><img src="images/p3_risk.png" alt="CRPS versus coverage for each model">
+<figcaption><b>Fig. 3.</b> Each point is a model's average CRPS (vertical, past-year spread = 1, lower is better) against the share of actual returns inside its 80% range (horizontal, ideal = 80%). Purple arrows show where full fine-tuning on 5% moves a model.</figcaption></figure>
+<table>
+  <tr><th>Method</th><th class="num">CRPS zero-shot</th><th class="num">CRPS full 5%</th><th class="num">80% range covers</th></tr>
+  <tr><td>Past-year spread (no model)</td><td class="num">1.000</td><td class="num">–</td><td class="num">88%</td></tr>
+  <tr><td>Recent volatility (no model)</td><td class="num">0.996</td><td class="num">–</td><td class="num">81%</td></tr>
+  <tr><td>ARIMA (newest 5%)</td><td class="num">1.109</td><td class="num">–</td><td class="num">93%</td></tr>
+  <tr><td>Chronos-2</td><td class="num"><b>0.988</b></td><td class="num">0.992</td><td class="num">83%</td></tr>
+  <tr><td>Timestral</td><td class="num">0.989</td><td class="num">–</td><td class="num">85%</td></tr>
+  <tr><td>TimesFM</td><td class="num">1.001</td><td class="num">0.993</td><td class="num">86%</td></tr>
+  <tr><td>Moirai</td><td class="num">1.003</td><td class="num">–</td><td class="num">88%</td></tr>
+  <tr><td>Toto</td><td class="num">1.006</td><td class="num">1.006</td><td class="num">88%</td></tr>
+  <tr><td>Lag-Llama</td><td class="num">1.011</td><td class="num">1.022</td><td class="num">80%</td></tr>
+  <tr><td>Sundial</td><td class="num">1.015</td><td class="num">1.017</td><td class="num">58%</td></tr>
+</table>
+<p>Here the picture is more encouraging. Chronos-2 (0.988) and Timestral (0.989) forecast the range of returns better than the past-year spread on average. Chronos-2's edge is statistically significant: it is better on 45 of 72 series (p &lt; 0.005). Coverage shows clear calibration problems in some models. Sundial's ranges are far too narrow (only 58% of returns inside its 80% range), so it is overconfident. ARIMA's ranges are too wide (93%).</p>
+<p>Fine-tuning mostly changes how wide the range is. It <b>helped TimesFM</b>, whose zero-shot ranges were too wide (CRPS 1.001 → 0.993, p &lt; 10<sup>−8</sup>), and <b>slightly hurt Chronos-2</b>, whose ranges were already well sized (0.988 → 0.992, p = 0.03).</p>
+<figure><img src="images/p4_fan.png" alt="Example range forecast for the S&amp;P 500">
+<figcaption><b>Fig. 4.</b> One 20-day S&amp;P 500 forecast. Timestral's 80% range holds 16 of 20 actual returns; Sundial's narrow range holds only 8.</figcaption></figure>
+<figure><img src="images/p8_asset_class.png" alt="CRPS by asset class">
+<figcaption><b>Fig. 5.</b> CRPS relative to the past-year spread by asset class, in percent (green = better). Gains are largest for diversified indices (ETFs, MSCI, equities) and emerging-market currencies, with little or none for crypto, REITs and rates.</figcaption></figure>
+<p class="take"><b>Takeaway:</b> TSFMs have no edge on the direction of returns, but the best ones carry a small, real edge in forecasting risk. That is where adapting them is most likely to pay off.</p>
+
+<h3 id="exp4">3.4 Experiment 4: Timestral with Covariates</h3>
+<p>Covariates are extra inputs that help a model forecast, but are not themselves forecast. Markets move together. For example, most major currencies are priced against the US dollar, so the euro, pound and Australian dollar often move on the same day. Timestral accepts "past covariates" out of the box. I gave it the same 250 past days of related markets alongside the target and compared three zero-shot versions on the same test windows: Timestral alone, Timestral with the other markets in its group, and Timestral with two summary inputs (a market factor and its 20-day volatility).</p>
+<p>The original CSVs have no dates, so markets can only be lined up day by day when they share a trading calendar. I verified this with correlations: aligned markets move together on the same day (0.36–0.95) but not when shifted by one day (at most 0.14). That left 15 series in four groups: G7 currencies (7), Asian currencies (KRW, SGD, THB, VND), MXN and ZAR, and NASDAQ and S&amp;P 500.</p>
+<figure><img src="images/p9_cov_series.png" alt="Error change per series with covariates">
+<figcaption><b>Fig. 6.</b> Change in error when Timestral also sees the other markets in its group, for each of the 15 series (below 0 = better). Blue: point forecast (MASE). Orange: risk forecast (CRPS).</figcaption></figure>
+<p>Seeing the other markets lowered the point-forecast error on 11 of 15 series (p = 0.022) and the risk-forecast error on 10 of 15 (p = 0.018). The biggest gain was USD/JPY (−1.6% point error). The effect was clearest for G7 currencies (about −0.4% on average), which all trade against the US dollar. NASDAQ and the S&amp;P 500 gained little, because they move almost identically, so one adds little information about the other. The raw peer series did slightly better than the two summary inputs. A re-run with the automatic look-ahead checks in place gave identical results.</p>
+<p class="take"><b>Takeaway:</b> a pre-trained model can use cross-market information with no training at all. The gain is small but consistent, and it should grow with dated data (so every asset can get global inputs) and with fine-tuning.</p>
+
+<h3 id="exp5">3.5 Early Look: Market Regimes</h3>
+<p>Markets switch between calm and turbulent periods, and the best forecaster may differ between them. I labelled each test window as calm, normal or volatile, and as trending or flat, using only its own past. I then checked each model's calibration in each state and built a simple cross-validated selector that picks the best range forecaster per state.</p>
+<figure><img src="images/p5_regime_calibration.png" alt="Coverage by market regime">
+<figcaption><b>Fig. 7.</b> Share of actual returns inside each model's 80% range, by market state (target 80; red = range too wide, blue = too narrow).</figcaption></figure>
+<p>Calibration depends on the regime. Sundial holds only 52% of returns in volatile, trending markets, while Chronos-2 and Timestral stay between 79% and 88% in every state. The regime-aware selector slightly edges the best single model (CRPS 0.987 vs 0.988), but the difference is not yet significant (p = 0.79). A hindsight "oracle" that picks the best forecaster for each window reaches 0.959, which shows how much room a better regime detector could have.</p>
+<p class="take"><b>Takeaway:</b> regimes matter for risk forecasting, which makes regime-aware models the main next step (Section 5).</p>
+
+<h2 id="lessons">4. Lessons Learned</h2>
+<h3>4.1 The baseline decides the story</h3>
+<p>Under our first MASE definition (naive = predict 0%), no model beat naive. Under Standard Chartered's definition (naive = repeat the last day), every model does. The models were the same; only the yardstick changed. Matching the partner's evaluation code exactly, and always reporting the 0% forecast next to it, was essential to drawing the right conclusion.</p>
+<h3>4.2 Small pipeline bugs can invalidate results</h3>
+<p>The original Lag-Llama scripts used a GluonTS evaluation helper that drops the last 20 points of each input before forecasting. With a short context, the model was "forecasting" days it had already seen. I rewrote the pipeline to forecast directly from all 250 days, and the earlier Lag-Llama results were discarded.</p>
+<h3>4.3 Sampling models need enough samples</h3>
+<p>Lag-Llama and Sundial forecast by drawing random sample paths. Lag-Llama originally used only 20 samples, which made its forecasts noisy. The probabilistic runs used 100 samples per forecast for both models, which is enough for stable quantiles.</p>
+<h3>4.4 Check for look-ahead explicitly</h3>
+<p>When adding other markets as inputs, it is easy to leak information from the forecast period, for example through a market that is misaligned by a day, or through a currency triangle. Turning these checks into code, instead of checking by hand, makes the results easy to defend.</p>
+
+<h2 id="future">5. Future Directions</h2>
+<ol>
+  <li><b>Market regime change (calm vs. crisis).</b> Train separate LoRA adapters for Timestral on calm and volatile periods and blend them by estimated regime probabilities (for example from a Markov-switching GARCH model), as a lightweight mixture of experts.</li>
+  <li><b>Fine-tuning Timestral.</b> Build a LoRA training pipeline around Timestral's open PyTorch implementation with a quantile (pinball) loss, and compare it with zero-shot on MASE and CRPS.</li>
+  <li><b>Forecasting volatility.</b> Volatility clusters and is far more predictable than direction, so it is where fine-tuning and covariates have the most room to help. GARCH is the natural baseline.</li>
+  <li><b>Dated data and global covariates.</b> With the original dated price files, every asset could get global inputs (S&amp;P 500, VIX, rates) and calendar inputs such as scheduled central-bank meetings.</li>
+  <li><b>Broader evaluation.</b> Re-run the probabilistic benchmark on the last 20% of each series and add GARCH, LSTM and LightGBM quantile baselines.</li>
+</ol>
+
+<h2 id="conclusion">6. Conclusion</h2>
+<p>This project benchmarked seven time-series foundation models on 72 financial series, zero-shot and fine-tuned, for both point and risk forecasts. The results are modest but clear. No model beats predicting a 0% daily return, and fine-tuning does not change that; with more training it makes things worse through overfitting. The best models do show a small, real edge in forecasting risk. Fine-tuning mainly resizes their forecast ranges, helping only when those ranges were mis-sized. Mistral's Timestral uses related markets with no training and improves slightly. These findings point the next phase toward risk and volatility, regime-aware models, and fine-tuning Timestral, rather than toward forecasting the direction of returns.</p>
+
+<h2 id="poster">7. Poster</h2>
+<p>Presented at the CMU School of Computer Science independent study poster session, December 2026. <a href="poster.pdf">Download the poster (PDF, 42 × 27 in)</a>.</p>
+<figure><a href="poster.pdf"><img src="images/poster_preview.png" alt="Project poster"></a>
+<figcaption><b>Fig. 8.</b> Project poster.</figcaption></figure>
+
+<h2 id="references">8. References</h2>
+<ol class="refs">
+  <li>Ansari, A. F., et al. (2025). <i>Chronos-2: From Univariate to Universal Forecasting.</i> arXiv:2510.15821.</li>
+  <li>Das, A., Kong, W., Sen, R., Zhou, Y. (2024). <i>A decoder-only foundation model for time-series forecasting</i> (TimesFM). ICML 2024. arXiv:2310.10688.</li>
+  <li>Rasul, K., et al. (2023). <i>Lag-Llama: Towards Foundation Models for Probabilistic Time Series Forecasting.</i> arXiv:2310.08278.</li>
+  <li>Liu, Y., et al. (2025). <i>Sundial: A Family of Highly Capable Time Series Foundation Models.</i> arXiv:2502.00816.</li>
+  <li>Datadog. <i>Toto: Time Series Optimized Transformer for Observability</i> (Toto 2.0 model release). <a href="https://huggingface.co/Datadog">huggingface.co/Datadog</a>.</li>
+  <li>Salesforce AI Research. <i>Moirai 2.0</i> (model release, moirai-2.0-R-small). <a href="https://huggingface.co/Salesforce/moirai-2.0-R-small">huggingface.co/Salesforce/moirai-2.0-R-small</a>.</li>
+  <li>Mistral AI (2026). <i>Timestral-209M</i> (model release). <a href="https://github.com/mistralai/timestral">github.com/mistralai/timestral</a>.</li>
+  <li>Hu, E. J., et al. (2021). <i>LoRA: Low-Rank Adaptation of Large Language Models.</i> arXiv:2106.09685.</li>
+  <li>Cheong, N., et al. (2025). <i>BForTFin: A Financial Domain-Aware Multiscale Evaluation Method for Time-Series Foundation Models.</i> ICAIF 2025, 274–282.</li>
+  <li>Gneiting, T., Raftery, A. E. (2007). <i>Strictly Proper Scoring Rules, Prediction, and Estimation.</i> Journal of the American Statistical Association, 102(477), 359–378.</li>
+  <li>Hyndman, R. J., Koehler, A. B. (2006). <i>Another look at measures of forecast accuracy.</i> International Journal of Forecasting, 22(4), 679–688.</li>
+</ol>
+
+<footer>By Jasper Lin · Carnegie Mellon University · Raw market data is not included in the repository. All numbers on this page are reproduced by the scripts in <code>experiments/</code> and checked by <code>experiments/verify_poster_claims.py</code>.</footer>
+</article></main>
+</div>
+</body>
+</html>

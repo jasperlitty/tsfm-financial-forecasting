@@ -1,0 +1,6 @@
+,scaled_crps,coverage_80,better_than_best_single_on
+"Oracle (best each window, cheating)",1.0056863445279716,0.878912037037037,72
+Toto (full 5%),1.005751294414192,0.8789351851851852,0
+"Regime agent (online, delayed reward)",1.005756901141895,0.878900462962963,31
+Regime selector (cross-validated),1.0057608490328986,0.878900462962963,22
+Toto,1.0057852933517928,0.8789236111111111,22

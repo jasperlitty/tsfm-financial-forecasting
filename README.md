@@ -1,43 +1,41 @@
 # Fine-tuning time-series foundation models for financial forecasting
 
-Research project with Standard Chartered / A*STAR. The question: if a pre-trained time-series
-foundation model (TSFM) is fine-tuned on a small slice of a financial dataset (5% or 10%), does it
-forecast better than using it as-is (zero-shot), and is it never worse?
+**Jasper Lin** · Carnegie Mellon University, School of Computer Science · Advisor: Prof. Ganesh Mani ·
+Collaborator: Joyjit Chattoraj (Standard Chartered) · In collaboration with Standard Chartered and A*STAR
 
-Models: Lag-Llama, TimesFM 2.5 (`google/timesfm-2.5-200m-transformers`), Chronos-2-small
-(`autogluon/chronos-2-small`), Toto (`Datadog/Toto-2.0-313m`), Sundial (`thuml/sundial-base-128m`).
-Baselines: naive (predict 0% return), average of the last 5 / 20 days, ARIMA.
+**📄 [Research write-up](https://jasperlitty.github.io/tsfm-financial-forecasting/research_writeup.html)** ·
+**🖼️ [Poster (PDF)](docs/poster.pdf)**
 
-> **Status:** the results below have known problems. Read [Known issues](#known-issues) before using any number.
+Does fine-tuning a pre-trained time-series foundation model (TSFM) on financial data make it forecast better
+than using it as-is (zero-shot)? This repo benchmarks seven TSFMs on 72 daily financial return series
+(8 asset classes), for both point forecasts and risk (probabilistic) forecasts.
 
-## Latest results (updated before each meeting)
+Models: Chronos-2 (`autogluon/chronos-2-small`), TimesFM 2.5 (`google/timesfm-2.5-200m-transformers`),
+Toto (`Datadog/Toto-2.0-313m`), Moirai 2.0 (`Salesforce/moirai-2.0-R-small`), Sundial (`thuml/sundial-base-128m`),
+Lag-Llama, and Mistral's Timestral (`mistralai/Timestral-209M`).
+Baselines: predict 0%, naive (repeat last day), averages of the last 5 / 20 days, ARIMA;
+for risk forecasts, the past-year spread and recent volatility.
 
-Average MASE over 73 datasets (naive "predict 0%" = 1.0, lower is better):
+## Main findings
 
-| Method | Average MASE | Beats naive on |
-|---|---|---|
-| Naive (predict 0%) | 1.000 | – |
-| Average of each dataset's training returns | 1.004 | 29 of 73 |
-| Chronos zero-shot (best AI model) | 1.004 | 25 of 73 |
-| ARIMA (trained on 10%) | 1.005 | 30 of 73 |
-| Toto / Sundial / TimesFM zero-shot | 1.009 / 1.010 / 1.013 | 17–20 of 73 |
-| Average of the last 20 days | 1.039 | 10 of 73 |
-| Lag-Llama zero-shot | 1.070 | 0 of 73 |
+| Finding | Evidence |
+|---|---|
+| No model beats predicting a 0% return | Best: Chronos-2 0.678, Timestral 0.679 vs 0% at 0.675 (MASE, naive = 1); every model significantly worse (p < 0.02) |
+| Fine-tuning doesn't help point forecasts | Short runs barely move most models; long runs (50% of data, 400–1,000 steps) are worse by 1–28% |
+| Small, real edge on risk forecasts | CRPS (past-year spread = 1): Chronos-2 0.988 (better on 45/72, p < 0.005), Timestral 0.989 |
+| Fine-tuning mostly resizes forecast ranges | Helps TimesFM's over-wide ranges (1.001 → 0.993), slightly hurts Chronos-2 (0.988 → 0.992) |
+| Related markets help Timestral, zero-shot | Lower error on 11/15 series (point, p = 0.022) and 10/15 (risk, p = 0.018), mostly G7 currencies |
+| Regimes matter for calibration (early look) | Sundial holds only 52% of returns in volatile, trending markets; Chronos-2 / Timestral stay at 79–88% |
 
-- Nothing beats naive on average. The best AI model only ties ARIMA, which mostly predicts the average return.
-- ARIMA picked "just the average" (no past days, no past mistakes) on 34 of 73 datasets.
-- Returns are stationary on 72 of 73 datasets, but today's return barely depends on yesterday's (lag-1 autocorrelation about −0.02).
+All tests are walk-forward; `experiments/leakage_checks.py` checks train/test gaps, day alignment of markets used
+together, currency triangles and past-only covariates (report: `outputs/leakage_report.csv`).
+`experiments/verify_poster_claims.py` re-checks every number on the poster and write-up.
 
-![Average MASE of every method](outputs/figures/all_overall_mase.png)
-
-![One dot per dataset](outputs/figures/per_dataset_mase.png)
-
-**Next steps:** volatility forecasting (GARCH baseline), then layer-wise sequential fine-tuning
-(as in *Learning What Matters First*, 2025), then regime change and reinforcement learning.
+![Poster](docs/images/poster_preview.png)
 
 ## Data and setup
 
-- 73 datasets in 8 asset classes (Crypto 6, Equities 6, ETF 5, MSCI 19, EM 14, G7 8, REIT 5, Rates 10).
+- 73 datasets in 8 asset classes (Crypto 6, Equities 6, ETF 5, MSCI 19, EM 14, G7 8, REIT 5, Rates 10); Tether is skipped (data errors), leaving 72.
   The raw CSVs are **not included** in this repo.
 - Each row has 270 columns: `X_0`–`X_249` (250 days of daily log returns) and `Y_0`–`Y_19` (the next 20 days).
   Rows are sliding windows, shifted 1 day apart, oldest first.
@@ -49,8 +47,11 @@ Average MASE over 73 datasets (naive "predict 0%" = 1.0, lower is better):
   Settings: 3 epochs, batch 64, seed 42, LoRA lr 1e-3, full lr 1e-5.
 - Metrics (`experiments/score_all_datasets.py`):
   - **RMSE**
-  - **MASE** = model MAE ÷ MAE of the naive "0% return" forecast, on the same 60 × 20 test points,
-    so naive = 1.0. This is the main metric in every chart.
+  - **MASE** (Standard Chartered's definition): for each of the 20 forecast days, model MAE ÷ MAE of the naive
+    "repeat the last day" forecast, averaged over the 20 days, so naive = 1.0. The earlier definition
+    (MAE ÷ MAE of predicting 0%) is kept as the `mase_vs_zero` column.
+  - **CRPS** from 9 quantiles (`experiments/score_probabilistic.py`), relative to the past-year spread (= 1),
+    plus 80%-range coverage and a downside (10% quantile) skill score.
   - **MASE (BForTFin style)**, column `mase_bfortfin_style` in `all_results.csv`: per window, MAE ÷ the
     mean |x_t − x_(t−1)| of its 250-day history, averaged over windows. It is only for comparing with the
     BForTFin / TailDART paper. Naive is not 1 here (0.568 on average).
@@ -59,12 +60,23 @@ Average MASE over 73 datasets (naive "predict 0%" = 1.0, lower is better):
 
 | Path | What it is |
 |---|---|
+| `docs/` | Research write-up (GitHub Pages site), poster PDF and figures |
 | `experiments/prepare_all_datasets.py` | Builds the manifest and test slices |
 | `experiments/all_datasets_runner.py` | Shared train/predict loop used by the model runners |
 | `<model>/<model>_all_datasets.py` | Runs the 5 methods on all 73 datasets for that model |
 | `lag-llama/lag_llama_all_datasets.py` | Lag-Llama runner with the prediction fix (see below) |
 | `experiments/arima_baseline.py` | ARIMA(p,0,q) baseline, order chosen by AIC on the training days |
-| `experiments/score_all_datasets.py` | Scores everything → `outputs/all_datasets/all_results.csv` |
+| `experiments/score_all_datasets.py` | Scores everything with Standard Chartered's MASE → `outputs/all_datasets/all_results.csv` |
+| `experiments/standardize.py` | Per-window z-scoring (`STANDARDIZE=1`), as in Standard Chartered's code |
+| `moirai/moirai_all_datasets.py` | Moirai 2.0 zero-shot, matching Standard Chartered's sample code |
+| `timestral/timestral_all_datasets.py` | Timestral-209M (Mistral) zero-shot, plain and standardized |
+| `timestral/timestral_covariates.py` | Timestral zero-shot with other markets as past-only inputs (covariates), 15 aligned series |
+| `experiments/leakage_checks.py` | Look-ahead checks: train/test gaps, same-day alignment of markets used together, currency triangles, past-only covariates → `outputs/leakage_report.csv` |
+| `experiments/run_timestral_mac.py` | One-click launcher for the Timestral runs + scoring |
+| `experiments/longer_finetune.py` | Longer fine-tuning: 50% training data, 400 / 1,000 updates, walk-forward test |
+| `experiments/run_longer_finetune_mac.py` | One-click launcher for longer fine-tuning (Chronos + TimesFM) |
+| `experiments/score_longer_finetune.py`, `arima_longer.py` | Scoring and ARIMA baseline for the longer experiment |
+| `experiments/run_sc_match_mac.py` | One-click launcher: standardized zero-shot for all models + Moirai |
 | `experiments/make_all_datasets_charts.py` | Main charts → `outputs/figures/all_*.png` |
 | `experiments/make_per_dataset_chart.py` | One dot per dataset → `outputs/figures/per_dataset_mase.png` |
 | `experiments/stationarity_tests.py` | ADF + KPSS tests → `outputs/stationarity/`, `outputs/figures/stationarity.png` |

@@ -1,0 +1,7 @@
+state,ARIMA,Chronos,Past spread,Recent vol,Timestral
+calm/flat,0,825,0,0,222
+calm/trending,0,81,0,152,0
+normal/flat,0,1336,0,838,0
+normal/trending,0,0,0,310,0
+volatile/flat,0,0,488,0,0
+volatile/trending,39,0,29,0,0

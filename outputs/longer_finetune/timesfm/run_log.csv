@@ -1,0 +1,41 @@
+split,category,name,job,train_rows,test_windows,seconds,train_seconds,status
+0.5,Crypto,Bitcoin Historical Data,zero_shot,1782,89,8.0,0.0,ok
+0.5,Crypto,Bitcoin Historical Data,lora_400,1782,89,487.4,479.5,ok
+0.5,Crypto,Bitcoin Historical Data,full_400,1782,89,886.7,880.5,ok
+0.5,Crypto,Bitcoin Historical Data,lora_1000,1782,89,1995.8,1984.7,ok
+0.5,Crypto,Bitcoin Historical Data,full_1000,1782,89,8589.9,8578.6,ok
+0.5,EM,USD_MXN Historical Data,zero_shot,1237,61,7.0,0.0,ok
+0.5,EM,USD_MXN Historical Data,lora_400,1237,61,1900.5,1892.2,ok
+0.5,EM,USD_MXN Historical Data,full_400,1237,61,1486.2,1478.5,ok
+0.5,EM,USD_MXN Historical Data,lora_1000,1237,61,3405.5,3396.6,ok
+0.5,EM,USD_MXN Historical Data,full_1000,1237,61,3678.7,3670.7,ok
+0.5,ETF,REET ETF Stock Price History,zero_shot,1200,59,6.7,0.0,ok
+0.5,ETF,REET ETF Stock Price History,lora_400,1200,59,7623.0,7615.4,ok
+0.5,ETF,REET ETF Stock Price History,full_400,1200,59,1485.4,1477.6,ok
+0.5,ETF,REET ETF Stock Price History,lora_1000,1200,59,2514.8,2505.8,ok
+0.5,ETF,REET ETF Stock Price History,full_1000,1200,59,5821.6,5813.9,ok
+0.5,Equities,Euro Historical Data,zero_shot,1210,60,6.7,0.0,ok
+0.5,Equities,Euro Historical Data,lora_400,1210,60,1151.8,1142.7,ok
+0.5,Equities,Euro Historical Data,full_400,1210,60,1561.1,1552.2,ok
+0.5,Equities,Euro Historical Data,lora_1000,1210,60,2499.6,2491.6,ok
+0.5,Equities,Euro Historical Data,full_1000,1210,60,4023.1,4013.9,ok
+0.5,G7,AUD_USD Historical Data,zero_shot,1236,61,8.3,0.0,ok
+0.5,G7,AUD_USD Historical Data,lora_400,1236,61,1083.1,1075.2,ok
+0.5,G7,AUD_USD Historical Data,full_400,1236,61,1583.5,1572.6,ok
+0.5,G7,AUD_USD Historical Data,lora_1000,1236,61,2756.8,2747.0,ok
+0.5,G7,AUD_USD Historical Data,full_1000,1236,61,3835.1,3827.3,ok
+0.5,MSCI,MSCI EM Eastern Europe Historical Data,zero_shot,1230,61,6.8,0.0,ok
+0.5,MSCI,MSCI EM Eastern Europe Historical Data,lora_400,1230,61,1172.1,1162.4,ok
+0.5,MSCI,MSCI EM Eastern Europe Historical Data,full_400,1230,61,1749.6,1744.6,ok
+0.5,MSCI,MSCI EM Eastern Europe Historical Data,lora_1000,1230,61,1498.6,1493.1,ok
+0.5,MSCI,MSCI EM Eastern Europe Historical Data,full_1000,1230,61,2510.4,2505.9,ok
+0.5,REIT,Dow Jones Equity All REIT Historical Data,zero_shot,1186,59,3.6,0.0,ok
+0.5,REIT,Dow Jones Equity All REIT Historical Data,lora_400,1186,59,1019.8,1011.4,ok
+0.5,REIT,Dow Jones Equity All REIT Historical Data,full_400,1186,59,1881.6,1872.5,ok
+0.5,REIT,Dow Jones Equity All REIT Historical Data,lora_1000,1186,59,2436.2,2429.0,ok
+0.5,REIT,Dow Jones Equity All REIT Historical Data,full_1000,1186,59,4842.4,4832.4,ok
+0.5,Rates,Singapore 5Y Bond Yield Historical Data,zero_shot,1420,71,138.7,0.0,ok
+0.5,Rates,Singapore 5Y Bond Yield Historical Data,lora_400,1420,71,10497.7,10493.8,ok
+0.5,Rates,Singapore 5Y Bond Yield Historical Data,full_400,1420,71,744.0,737.1,ok
+0.5,Rates,Singapore 5Y Bond Yield Historical Data,lora_1000,1420,71,1387.2,1382.6,ok
+0.5,Rates,Singapore 5Y Bond Yield Historical Data,full_1000,1420,71,8098.4,8094.0,ok

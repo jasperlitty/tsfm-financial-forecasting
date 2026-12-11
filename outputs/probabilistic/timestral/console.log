@@ -1,0 +1,148 @@
+Resolved 79 packages in 23ms
+Checked 28 packages in 14ms
+timestral: device=cpu, 72 datasets, jobs ['zero_shot']
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 256.05it/s]
+[1/72] Crypto/Bitcoin Historical Data zero_shot: ok (8.0s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1231.63it/s]
+[2/72] EM/USD_MXN Historical Data zero_shot: ok (10.0s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1135.90it/s]
+[3/72] ETF/REET ETF Stock Price History zero_shot: ok (12.0s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 260.39it/s]
+[4/72] Equities/Euro Historical Data zero_shot: ok (9.0s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1062.12it/s]
+[5/72] G7/AUD_USD Historical Data zero_shot: ok (5.0s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1156.09it/s]
+[6/72] MSCI/MSCI EM Eastern Europe Historical Data zero_shot: ok (5.7s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 952.39it/s]
+[7/72] REIT/Dow Jones Equity All REIT Historical Data zero_shot: ok (6.5s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 615.59it/s]
+[8/72] Rates/Singapore 5Y Bond Yield Historical Data zero_shot: ok (11.5s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 270.45it/s]
+[9/72] Crypto/BNB Historical Data zero_shot: ok (9.6s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 732.37it/s]
+[10/72] Crypto/Ethereum Historical Data zero_shot: ok (6.5s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1055.44it/s]
+[11/72] Crypto/Solana Historical Data zero_shot: ok (5.8s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1584.85it/s]
+[12/72] Crypto/XRP Historical Data zero_shot: ok (7.5s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 969.45it/s]
+[13/72] EM/USD_AED Historical Data zero_shot: ok (7.2s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1456.36it/s]
+[14/72] EM/USD_BRL Historical Data zero_shot: ok (11.8s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 726.16it/s]
+[15/72] EM/USD_CNH Historical Data zero_shot: ok (11.5s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 713.26it/s]
+[16/72] EM/USD_IDR Historical Data zero_shot: ok (7.4s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 494.67it/s]
+[17/72] EM/USD_INR Historical Data zero_shot: ok (5.4s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1466.28it/s]
+[18/72] EM/USD_KRW Historical Data zero_shot: ok (7.2s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 839.28it/s]
+[19/72] EM/USD_MYR Historical Data zero_shot: ok (8.6s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 350.46it/s]
+[20/72] EM/USD_QAR Historical Data zero_shot: ok (14.7s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 787.37it/s]
+[21/72] EM/USD_SAR Historical Data zero_shot: ok (10.5s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 751.94it/s]
+[22/72] EM/USD_SGD Historical Data zero_shot: ok (6.1s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1041.16it/s]
+[23/72] EM/USD_THB Historical Data zero_shot: ok (7.5s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1246.64it/s]
+[24/72] EM/USD_VND Historical Data zero_shot: ok (8.7s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 730.21it/s]
+[25/72] EM/USD_ZAR Historical Data zero_shot: ok (15.6s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 465.23it/s]
+[26/72] ETF/EWM ETF Stock Price History zero_shot: ok (13.0s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 968.44it/s]
+[27/72] ETF/HUN ETF Stock Price History zero_shot: ok (6.6s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1350.39it/s]
+[28/72] ETF/VEU ETF Stock Price History zero_shot: ok (6.4s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 777.95it/s]
+[29/72] ETF/VWO ETF Stock Price History zero_shot: ok (5.7s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 935.81it/s]
+[30/72] Equities/BNY Kazakhstan Historical Data zero_shot: ok (12.2s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 733.65it/s]
+[31/72] Equities/DJI Historical Data zero_shot: ok (14.4s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 753.22it/s]
+[32/72] Equities/NASDAQ Historical Data zero_shot: ok (8.5s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 763.92it/s]
+[33/72] Equities/S&P500 Historical Data zero_shot: ok (6.2s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1039.35it/s]
+[34/72] Equities/SGX Price History zero_shot: ok (13.8s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 309.15it/s]
+[35/72] G7/DXY Historical Data zero_shot: ok (10.2s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 744.07it/s]
+[36/72] G7/EUR_USD Historical Data zero_shot: ok (21.5s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 472.60it/s]
+[37/72] G7/GBP_USD Historical Data zero_shot: ok (17.7s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 409.76it/s]
+[38/72] G7/NZD_USD Historical Data zero_shot: ok (13.8s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 836.85it/s]
+[39/72] G7/USD_CAD Historical Data zero_shot: ok (9.6s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1107.26it/s]
+[40/72] G7/USD_CHF Historical Data zero_shot: ok (9.4s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 327.59it/s]
+[41/72] G7/USD_JPY Historical Data zero_shot: ok (10.4s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1011.16it/s]
+[42/72] MSCI/MSCI Argentina Historical Data zero_shot: ok (26.8s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 20.36it/s]
+[43/72] MSCI/MSCI Brazil Price USD Historical Data zero_shot: ok (18.1s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 581.90it/s]
+[44/72] MSCI/MSCI China Net USD Historical Data zero_shot: ok (8.7s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 248.23it/s]
+[45/72] MSCI/MSCI Colombia Historical Data zero_shot: ok (11.7s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 305.38it/s]
+[46/72] MSCI/MSCI Denmark Historical Data zero_shot: ok (13.2s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 364.17it/s]
+[47/72] MSCI/MSCI Egypt Historical Data zero_shot: ok (22.8s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 787.07it/s]
+[48/72] MSCI/MSCI France Historical Data zero_shot: ok (14.5s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 124.56it/s]
+[49/72] MSCI/MSCI Germany Historical Data zero_shot: ok (10.4s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 489.33it/s]
+[50/72] MSCI/MSCI India Historical Data zero_shot: ok (11.7s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1096.55it/s]
+[51/72] MSCI/MSCI Indonesia Historical Data zero_shot: ok (12.3s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 669.80it/s]
+[52/72] MSCI/MSCI Japan Net JPY Historical Data zero_shot: ok (29.3s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 234.63it/s]
+[53/72] MSCI/MSCI Malaysia Historical Data zero_shot: ok (21.1s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 680.34it/s]
+[54/72] MSCI/MSCI Philippines Historical Data zero_shot: ok (12.8s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1058.77it/s]
+[55/72] MSCI/MSCI Singapore Historical Data zero_shot: ok (12.1s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 23.52it/s]
+[56/72] MSCI/MSCI Sweden Historical Data zero_shot: ok (30.9s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 99.76it/s]
+[57/72] MSCI/MSCI Thailand Historical Data zero_shot: ok (14.3s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 734.55it/s]
+[58/72] MSCI/MSCI USA Historical Data zero_shot: ok (10.1s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 653.17it/s]
+[59/72] MSCI/MSCI United Kingdom Historical Data zero_shot: ok (12.1s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 492.26it/s]
+[60/72] REIT/FTSE RAFI US 100 Real Estate Historical Data zero_shot: ok (15.0s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 153.79it/s]
+[61/72] REIT/Hui Xian Real Estate Stock Price History zero_shot: ok (26.9s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 339.32it/s]
+[62/72] REIT/Wheeler Real Estate Invest Pref Stock Price History zero_shot: ok (12.8s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 721.79it/s]
+[63/72] REIT/Yuexiu Real Estate Stock Price History zero_shot: ok (12.1s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 482.85it/s]
+[64/72] Rates/Euro Bund Futures Historical Data zero_shot: ok (8.9s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 638.60it/s]
+[65/72] Rates/Japan Gov. Bond Futures Historical Data zero_shot: ok (18.0s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 453.81it/s]
+[66/72] Rates/Malaysia 5Y Bond Yield Historical Data zero_shot: ok (12.5s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 431.51it/s]
+[67/72] Rates/Singapore 2Y Bond Yield Historical Data zero_shot: ok (12.3s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 908.64it/s]
+[68/72] Rates/UK Gilt Futures Historical Data zero_shot: ok (8.8s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 901.81it/s]
+[69/72] Rates/United States 10Y Bond Yield Historical Data zero_shot: ok (11.0s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 484.02it/s]
+[70/72] Rates/United States 1Y Bond Yield Historical Data zero_shot: ok (17.1s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 338.51it/s]
+[71/72] Rates/United States 2Y Bond Yield Historical Data zero_shot: ok (15.5s)
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 847.76it/s]
+[72/72] Rates/United States 5Y Bond Yield Historical Data zero_shot: ok (10.9s)
+TIMESTRAL PROBABILISTIC DONE

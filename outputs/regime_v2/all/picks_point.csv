@@ -1,0 +1,7 @@
+state,ARIMA,Chronos,Predict 0%
+calm/flat,0,825,222
+calm/trending,0,0,233
+normal/flat,0,0,2174
+normal/trending,0,0,310
+volatile/flat,100,0,388
+volatile/trending,44,24,0

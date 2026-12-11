@@ -1,0 +1,509 @@
+Resolved 63 packages in 21ms
+Checked 41 packages in 49ms
+chronos: device=mps, 72 datasets, jobs ['zero_shot', 'full_5pct']
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 11375.05it/s]
+[1/144] Crypto/Bitcoin Historical Data zero_shot: ok (5.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 38013.59it/s]
+  0%|          | 0/9 [00:00<?, ?it/s] 11%|█         | 1/9 [00:03<00:26,  3.32s/it] 22%|██▏       | 2/9 [00:06<00:23,  3.39s/it] 33%|███▎      | 3/9 [00:09<00:18,  3.09s/it] 44%|████▍     | 4/9 [00:14<00:19,  3.87s/it] 56%|█████▌    | 5/9 [00:21<00:20,  5.12s/it] 67%|██████▋   | 6/9 [00:26<00:14,  4.79s/it] 78%|███████▊  | 7/9 [00:31<00:10,  5.04s/it] 89%|████████▉ | 8/9 [00:37<00:05,  5.25s/it]100%|██████████| 9/9 [00:42<00:00,  5.21s/it]                                             {'train_runtime': '42.42', 'train_samples_per_second': '13.58', 'train_steps_per_second': '0.212', 'train_loss': '2.897', 'epoch': '1'}
+100%|██████████| 9/9 [00:42<00:00,  5.21s/it]100%|██████████| 9/9 [00:42<00:00,  4.71s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  7.55it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  7.51it/s]
+[2/144] Crypto/Bitcoin Historical Data full_5pct: ok (48.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  62%|██████▏   | 57/92 [00:00<00:00, 536.79it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 827.59it/s]
+[3/144] EM/USD_MXN Historical Data zero_shot: ok (1.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  11%|█         | 10/92 [00:00<00:01, 65.12it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 553.94it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:04<00:20,  4.04s/it] 33%|███▎      | 2/6 [00:07<00:15,  3.87s/it] 50%|█████     | 3/6 [00:11<00:11,  3.87s/it] 67%|██████▋   | 4/6 [00:14<00:07,  3.59s/it] 83%|████████▎ | 5/6 [00:17<00:03,  3.40s/it]100%|██████████| 6/6 [00:19<00:00,  2.93s/it]                                             {'train_runtime': '19.92', 'train_samples_per_second': '19.27', 'train_steps_per_second': '0.301', 'train_loss': '3.216', 'epoch': '1'}
+100%|██████████| 6/6 [00:19<00:00,  2.93s/it]100%|██████████| 6/6 [00:19<00:00,  3.32s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 32.07it/s]
+[4/144] EM/USD_MXN Historical Data full_5pct: ok (24.9s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 23711.19it/s]
+[5/144] ETF/REET ETF Stock Price History zero_shot: ok (1.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 26939.12it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:04<00:22,  4.51s/it] 33%|███▎      | 2/6 [00:08<00:15,  3.97s/it] 50%|█████     | 3/6 [00:11<00:10,  3.56s/it] 67%|██████▋   | 4/6 [00:15<00:07,  3.96s/it] 83%|████████▎ | 5/6 [00:25<00:05,  5.93s/it]100%|██████████| 6/6 [00:31<00:00,  6.21s/it]                                             {'train_runtime': '31.93', 'train_samples_per_second': '12.03', 'train_steps_per_second': '0.188', 'train_loss': '3.321', 'epoch': '1'}
+100%|██████████| 6/6 [00:31<00:00,  6.21s/it]100%|██████████| 6/6 [00:31<00:00,  5.32s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.95it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.75it/s]
+[6/144] ETF/REET ETF Stock Price History full_5pct: ok (39.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 4850.49it/s]
+[7/144] Equities/Euro Historical Data zero_shot: ok (3.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  60%|█████▉    | 55/92 [00:00<00:00, 530.17it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 375.24it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:06<00:32,  6.41s/it] 33%|███▎      | 2/6 [00:09<00:18,  4.74s/it] 50%|█████     | 3/6 [00:13<00:12,  4.11s/it] 67%|██████▋   | 4/6 [00:16<00:07,  3.84s/it] 83%|████████▎ | 5/6 [00:20<00:03,  3.67s/it]100%|██████████| 6/6 [00:23<00:00,  3.46s/it]                                             {'train_runtime': '23.18', 'train_samples_per_second': '16.57', 'train_steps_per_second': '0.259', 'train_loss': '3.237', 'epoch': '1'}
+100%|██████████| 6/6 [00:23<00:00,  3.46s/it]100%|██████████| 6/6 [00:23<00:00,  3.86s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 20.55it/s]
+[8/144] Equities/Euro Historical Data full_5pct: ok (31.6s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1033.74it/s]
+[9/144] G7/AUD_USD Historical Data zero_shot: ok (1.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1534.94it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:15,  3.15s/it] 33%|███▎      | 2/6 [00:05<00:10,  2.71s/it] 50%|█████     | 3/6 [00:10<00:11,  3.85s/it] 67%|██████▋   | 4/6 [00:15<00:08,  4.05s/it] 83%|████████▎ | 5/6 [00:21<00:05,  5.04s/it]100%|██████████| 6/6 [00:27<00:00,  5.10s/it]                                             {'train_runtime': '27.18', 'train_samples_per_second': '14.13', 'train_steps_per_second': '0.221', 'train_loss': '3.062', 'epoch': '1'}
+100%|██████████| 6/6 [00:27<00:00,  5.10s/it]100%|██████████| 6/6 [00:27<00:00,  4.54s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.93it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.58it/s]
+[10/144] G7/AUD_USD Historical Data full_5pct: ok (33.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  53%|█████▎    | 49/92 [00:00<00:00, 489.73it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 899.63it/s]
+[11/144] MSCI/MSCI EM Eastern Europe Historical Data zero_shot: ok (1.4s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  61%|██████    | 56/92 [00:00<00:00, 559.65it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 882.92it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:14,  2.87s/it] 33%|███▎      | 2/6 [00:05<00:11,  2.76s/it] 50%|█████     | 3/6 [00:08<00:08,  2.74s/it] 67%|██████▋   | 4/6 [00:10<00:04,  2.46s/it] 83%|████████▎ | 5/6 [00:12<00:02,  2.54s/it]100%|██████████| 6/6 [00:15<00:00,  2.66s/it]                                             {'train_runtime': '15.89', 'train_samples_per_second': '24.16', 'train_steps_per_second': '0.378', 'train_loss': '3.144', 'epoch': '1'}
+100%|██████████| 6/6 [00:15<00:00,  2.66s/it]100%|██████████| 6/6 [00:15<00:00,  2.65s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 12.79it/s]
+[12/144] MSCI/MSCI EM Eastern Europe Historical Data full_5pct: ok (19.9s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1191.51it/s]
+[13/144] REIT/Dow Jones Equity All REIT Historical Data zero_shot: ok (1.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  34%|███▎      | 31/92 [00:00<00:00, 242.40it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 667.02it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:04<00:22,  4.49s/it] 33%|███▎      | 2/6 [00:11<00:24,  6.08s/it] 50%|█████     | 3/6 [00:18<00:19,  6.40s/it] 67%|██████▋   | 4/6 [00:29<00:16,  8.23s/it] 83%|████████▎ | 5/6 [00:36<00:07,  7.71s/it]100%|██████████| 6/6 [00:39<00:00,  6.11s/it]                                             {'train_runtime': '39.34', 'train_samples_per_second': '9.762', 'train_steps_per_second': '0.153', 'train_loss': '3.183', 'epoch': '1'}
+100%|██████████| 6/6 [00:39<00:00,  6.11s/it]100%|██████████| 6/6 [00:39<00:00,  6.57s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.30it/s]
+[14/144] REIT/Dow Jones Equity All REIT Historical Data full_5pct: ok (44.9s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  23%|██▎       | 21/92 [00:00<00:00, 159.89it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 433.93it/s]
+[15/144] Rates/Singapore 5Y Bond Yield Historical Data zero_shot: ok (1.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 4371.94it/s]
+  0%|          | 0/9 [00:00<?, ?it/s] 11%|█         | 1/9 [00:04<00:33,  4.13s/it] 22%|██▏       | 2/9 [00:06<00:20,  2.88s/it] 33%|███▎      | 3/9 [00:09<00:18,  3.02s/it] 44%|████▍     | 4/9 [00:12<00:15,  3.03s/it] 56%|█████▌    | 5/9 [00:15<00:12,  3.06s/it] 67%|██████▋   | 6/9 [00:18<00:09,  3.15s/it] 78%|███████▊  | 7/9 [00:26<00:09,  4.73s/it] 89%|████████▉ | 8/9 [00:35<00:06,  6.05s/it]100%|██████████| 9/9 [00:44<00:00,  6.92s/it]                                             {'train_runtime': '44.5', 'train_samples_per_second': '12.94', 'train_steps_per_second': '0.202', 'train_loss': '2.595', 'epoch': '1'}
+100%|██████████| 9/9 [00:44<00:00,  6.92s/it]100%|██████████| 9/9 [00:44<00:00,  4.95s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  7.79it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  7.77it/s]
+[16/144] Rates/Singapore 5Y Bond Yield Historical Data full_5pct: ok (50.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  53%|█████▎    | 49/92 [00:00<00:00, 408.63it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 740.20it/s]
+[17/144] Crypto/BNB Historical Data zero_shot: ok (1.8s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  10%|▉         | 9/92 [00:00<00:01, 65.49it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 640.47it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:19,  3.96s/it] 33%|███▎      | 2/6 [00:08<00:16,  4.07s/it] 50%|█████     | 3/6 [00:10<00:10,  3.38s/it] 67%|██████▋   | 4/6 [00:12<00:05,  2.87s/it] 83%|████████▎ | 5/6 [00:14<00:02,  2.56s/it]100%|██████████| 6/6 [00:17<00:00,  2.58s/it]                                             {'train_runtime': '17.39', 'train_samples_per_second': '22.08', 'train_steps_per_second': '0.345', 'train_loss': '2.181', 'epoch': '1'}
+100%|██████████| 6/6 [00:17<00:00,  2.58s/it]100%|██████████| 6/6 [00:17<00:00,  2.90s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 14.63it/s]
+[18/144] Crypto/BNB Historical Data full_5pct: ok (21.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 32555.13it/s]
+[19/144] Crypto/Ethereum Historical Data zero_shot: ok (1.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 2104.77it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:15,  3.17s/it] 33%|███▎      | 2/6 [00:07<00:15,  3.94s/it] 50%|█████     | 3/6 [00:11<00:11,  3.99s/it] 67%|██████▋   | 4/6 [00:15<00:07,  3.80s/it] 83%|████████▎ | 5/6 [00:18<00:03,  3.66s/it]100%|██████████| 6/6 [00:22<00:00,  3.60s/it]                                             {'train_runtime': '22.1', 'train_samples_per_second': '17.38', 'train_steps_per_second': '0.272', 'train_loss': '2.929', 'epoch': '1'}
+100%|██████████| 6/6 [00:22<00:00,  3.60s/it]100%|██████████| 6/6 [00:22<00:00,  3.68s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  7.75it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  7.70it/s]
+[20/144] Crypto/Ethereum Historical Data full_5pct: ok (25.8s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 3473.39it/s]
+[21/144] Crypto/Solana Historical Data zero_shot: ok (1.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 9704.89it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:13,  2.78s/it] 33%|███▎      | 2/6 [00:05<00:10,  2.63s/it] 50%|█████     | 3/6 [00:06<00:06,  2.14s/it] 67%|██████▋   | 4/6 [00:09<00:04,  2.26s/it] 83%|████████▎ | 5/6 [00:11<00:02,  2.38s/it]100%|██████████| 6/6 [00:14<00:00,  2.46s/it]                                             {'train_runtime': '14.52', 'train_samples_per_second': '26.45', 'train_steps_per_second': '0.413', 'train_loss': '2.835', 'epoch': '1'}
+100%|██████████| 6/6 [00:14<00:00,  2.46s/it]100%|██████████| 6/6 [00:14<00:00,  2.42s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 19.07it/s]
+[22/144] Crypto/Solana Historical Data full_5pct: ok (17.4s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 23397.77it/s]
+[23/144] Crypto/XRP Historical Data zero_shot: ok (1.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:   9%|▊         | 8/92 [00:00<00:01, 62.15it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 689.29it/s]
+  0%|          | 0/9 [00:00<?, ?it/s] 11%|█         | 1/9 [00:03<00:25,  3.23s/it] 22%|██▏       | 2/9 [00:06<00:23,  3.38s/it] 33%|███▎      | 3/9 [00:10<00:20,  3.44s/it] 44%|████▍     | 4/9 [00:14<00:18,  3.61s/it] 56%|█████▌    | 5/9 [00:19<00:17,  4.25s/it] 67%|██████▋   | 6/9 [00:23<00:12,  4.23s/it] 78%|███████▊  | 7/9 [00:27<00:08,  4.14s/it] 89%|████████▉ | 8/9 [00:30<00:03,  3.80s/it]100%|██████████| 9/9 [00:33<00:00,  3.43s/it]                                             {'train_runtime': '33.32', 'train_samples_per_second': '17.29', 'train_steps_per_second': '0.27', 'train_loss': '2.271', 'epoch': '1'}
+100%|██████████| 9/9 [00:33<00:00,  3.43s/it]100%|██████████| 9/9 [00:33<00:00,  3.70s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  7.82it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  7.66it/s]
+[24/144] Crypto/XRP Historical Data full_5pct: ok (37.1s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  75%|███████▌  | 69/92 [00:00<00:00, 571.57it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 721.99it/s]
+[25/144] EM/USD_AED Historical Data zero_shot: ok (1.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 11660.35it/s]
+  0%|          | 0/9 [00:00<?, ?it/s] 11%|█         | 1/9 [00:02<00:22,  2.78s/it] 22%|██▏       | 2/9 [00:05<00:18,  2.63s/it] 33%|███▎      | 3/9 [00:07<00:14,  2.35s/it] 44%|████▍     | 4/9 [00:11<00:14,  2.92s/it] 56%|█████▌    | 5/9 [00:15<00:13,  3.47s/it] 67%|██████▋   | 6/9 [00:19<00:10,  3.63s/it] 78%|███████▊  | 7/9 [00:22<00:06,  3.48s/it] 89%|████████▉ | 8/9 [00:25<00:03,  3.42s/it]100%|██████████| 9/9 [00:29<00:00,  3.47s/it]                                             {'train_runtime': '29.54', 'train_samples_per_second': '19.5', 'train_steps_per_second': '0.305', 'train_loss': '3.342', 'epoch': '1'}
+100%|██████████| 9/9 [00:29<00:00,  3.47s/it]100%|██████████| 9/9 [00:29<00:00,  3.28s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 14.77it/s]
+[26/144] EM/USD_AED Historical Data full_5pct: ok (33.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 18042.55it/s]
+[27/144] EM/USD_BRL Historical Data zero_shot: ok (1.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1562.71it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:15,  3.05s/it] 33%|███▎      | 2/6 [00:05<00:11,  2.82s/it] 50%|█████     | 3/6 [00:08<00:08,  2.83s/it] 67%|██████▋   | 4/6 [00:11<00:05,  2.96s/it] 83%|████████▎ | 5/6 [00:13<00:02,  2.52s/it]100%|██████████| 6/6 [00:16<00:00,  2.78s/it]                                             {'train_runtime': '16.75', 'train_samples_per_second': '22.93', 'train_steps_per_second': '0.358', 'train_loss': '3.145', 'epoch': '1'}
+100%|██████████| 6/6 [00:16<00:00,  2.78s/it]100%|██████████| 6/6 [00:16<00:00,  2.79s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 16.06it/s]
+[28/144] EM/USD_BRL Historical Data full_5pct: ok (20.6s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 25468.68it/s]
+[29/144] EM/USD_CNH Historical Data zero_shot: ok (1.1s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 2623.92it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:12,  2.50s/it] 33%|███▎      | 2/6 [00:08<00:17,  4.37s/it] 50%|█████     | 3/6 [00:12<00:13,  4.36s/it] 67%|██████▋   | 4/6 [00:16<00:08,  4.20s/it] 83%|████████▎ | 5/6 [00:20<00:04,  4.13s/it]100%|██████████| 6/6 [00:24<00:00,  4.11s/it]                                             {'train_runtime': '24.58', 'train_samples_per_second': '15.62', 'train_steps_per_second': '0.244', 'train_loss': '2.996', 'epoch': '1'}
+100%|██████████| 6/6 [00:24<00:00,  4.11s/it]100%|██████████| 6/6 [00:24<00:00,  4.10s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 22.74it/s]
+[30/144] EM/USD_CNH Historical Data full_5pct: ok (28.6s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  25%|██▌       | 23/92 [00:00<00:00, 203.67it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 790.51it/s]
+[31/144] EM/USD_IDR Historical Data zero_shot: ok (1.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 21530.85it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:14,  2.88s/it] 33%|███▎      | 2/6 [00:05<00:10,  2.74s/it] 50%|█████     | 3/6 [00:08<00:07,  2.63s/it] 67%|██████▋   | 4/6 [00:09<00:04,  2.20s/it] 83%|████████▎ | 5/6 [00:12<00:02,  2.40s/it]100%|██████████| 6/6 [00:14<00:00,  2.49s/it]                                             {'train_runtime': '14.98', 'train_samples_per_second': '25.63', 'train_steps_per_second': '0.401', 'train_loss': '3.032', 'epoch': '1'}
+100%|██████████| 6/6 [00:14<00:00,  2.49s/it]100%|██████████| 6/6 [00:14<00:00,  2.50s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 18.86it/s]
+[32/144] EM/USD_IDR Historical Data full_5pct: ok (18.6s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1305.74it/s]
+[33/144] EM/USD_INR Historical Data zero_shot: ok (1.1s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 25828.38it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:04<00:22,  4.57s/it] 33%|███▎      | 2/6 [00:08<00:17,  4.41s/it] 50%|█████     | 3/6 [00:12<00:12,  4.17s/it] 67%|██████▋   | 4/6 [00:18<00:09,  4.69s/it] 83%|████████▎ | 5/6 [00:24<00:05,  5.24s/it]100%|██████████| 6/6 [00:29<00:00,  5.17s/it]                                             {'train_runtime': '29.48', 'train_samples_per_second': '13.03', 'train_steps_per_second': '0.204', 'train_loss': '3.092', 'epoch': '1'}
+100%|██████████| 6/6 [00:29<00:00,  5.17s/it]100%|██████████| 6/6 [00:29<00:00,  4.91s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 19.24it/s]
+[34/144] EM/USD_INR Historical Data full_5pct: ok (33.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 12/92 [00:00<00:00, 85.67it/s]Loading weights:  23%|██▎       | 21/92 [00:00<00:00, 81.72it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 355.72it/s]
+[35/144] EM/USD_KRW Historical Data zero_shot: ok (1.4s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1563.25it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:18,  3.64s/it] 33%|███▎      | 2/6 [00:05<00:11,  2.80s/it] 50%|█████     | 3/6 [00:08<00:08,  2.83s/it] 67%|██████▋   | 4/6 [00:11<00:05,  2.99s/it] 83%|████████▎ | 5/6 [00:15<00:03,  3.28s/it]100%|██████████| 6/6 [00:18<00:00,  2.95s/it]                                             {'train_runtime': '18.04', 'train_samples_per_second': '21.28', 'train_steps_per_second': '0.333', 'train_loss': '3.291', 'epoch': '1'}
+100%|██████████| 6/6 [00:18<00:00,  2.95s/it]100%|██████████| 6/6 [00:18<00:00,  3.01s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 13.34it/s]
+[36/144] EM/USD_KRW Historical Data full_5pct: ok (22.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1410.00it/s]
+[37/144] EM/USD_MYR Historical Data zero_shot: ok (1.8s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 25/92 [00:00<00:00, 176.80it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 624.95it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:19,  3.81s/it] 33%|███▎      | 2/6 [00:07<00:14,  3.70s/it] 50%|█████     | 3/6 [00:11<00:10,  3.66s/it] 67%|██████▋   | 4/6 [00:14<00:07,  3.53s/it] 83%|████████▎ | 5/6 [00:16<00:03,  3.07s/it]100%|██████████| 6/6 [00:19<00:00,  2.87s/it]                                             {'train_runtime': '19.12', 'train_samples_per_second': '20.09', 'train_steps_per_second': '0.314', 'train_loss': '3.205', 'epoch': '1'}
+100%|██████████| 6/6 [00:19<00:00,  2.87s/it]100%|██████████| 6/6 [00:19<00:00,  3.19s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.73it/s]
+[38/144] EM/USD_MYR Historical Data full_5pct: ok (24.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1301.83it/s]
+[39/144] EM/USD_QAR Historical Data zero_shot: ok (0.9s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 43056.90it/s]
+  0%|          | 0/9 [00:00<?, ?it/s] 11%|█         | 1/9 [00:02<00:23,  2.95s/it] 22%|██▏       | 2/9 [00:05<00:19,  2.78s/it] 33%|███▎      | 3/9 [00:08<00:16,  2.79s/it] 44%|████▍     | 4/9 [00:10<00:13,  2.66s/it] 56%|█████▌    | 5/9 [00:15<00:12,  3.20s/it] 67%|██████▋   | 6/9 [00:19<00:10,  3.53s/it] 78%|███████▊  | 7/9 [00:25<00:09,  4.53s/it] 89%|████████▉ | 8/9 [00:31<00:04,  4.83s/it]100%|██████████| 9/9 [00:36<00:00,  4.91s/it]                                             {'train_runtime': '36.34', 'train_samples_per_second': '15.85', 'train_steps_per_second': '0.248', 'train_loss': '3.294', 'epoch': '1'}
+100%|██████████| 9/9 [00:36<00:00,  4.91s/it]100%|██████████| 9/9 [00:36<00:00,  4.04s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.57it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.53it/s]
+[40/144] EM/USD_QAR Historical Data full_5pct: ok (40.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 10927.93it/s]
+[41/144] EM/USD_SAR Historical Data zero_shot: ok (1.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  42%|████▏     | 39/92 [00:00<00:00, 371.70it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 848.49it/s]
+  0%|          | 0/9 [00:00<?, ?it/s] 11%|█         | 1/9 [00:03<00:30,  3.76s/it] 22%|██▏       | 2/9 [00:06<00:22,  3.28s/it] 33%|███▎      | 3/9 [00:09<00:18,  3.12s/it] 44%|████▍     | 4/9 [00:12<00:15,  3.03s/it] 56%|█████▌    | 5/9 [00:14<00:10,  2.61s/it] 67%|██████▋   | 6/9 [00:17<00:07,  2.62s/it] 78%|███████▊  | 7/9 [00:19<00:05,  2.67s/it] 89%|████████▉ | 8/9 [00:22<00:02,  2.72s/it]100%|██████████| 9/9 [00:24<00:00,  2.56s/it]                                             {'train_runtime': '24.84', 'train_samples_per_second': '23.19', 'train_steps_per_second': '0.362', 'train_loss': '3.044', 'epoch': '1'}
+100%|██████████| 9/9 [00:24<00:00,  2.56s/it]100%|██████████| 9/9 [00:24<00:00,  2.76s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.12it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.07it/s]
+[42/144] EM/USD_SAR Historical Data full_5pct: ok (29.4s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 13489.81it/s]
+[43/144] EM/USD_SGD Historical Data zero_shot: ok (1.8s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1333.12it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:19,  3.83s/it] 33%|███▎      | 2/6 [00:08<00:16,  4.20s/it] 50%|█████     | 3/6 [00:12<00:12,  4.14s/it] 67%|██████▋   | 4/6 [00:16<00:08,  4.01s/it] 83%|████████▎ | 5/6 [00:19<00:03,  3.89s/it]100%|██████████| 6/6 [00:24<00:00,  4.00s/it]                                             {'train_runtime': '24.05', 'train_samples_per_second': '15.97', 'train_steps_per_second': '0.249', 'train_loss': '3.134', 'epoch': '1'}
+100%|██████████| 6/6 [00:24<00:00,  4.00s/it]100%|██████████| 6/6 [00:24<00:00,  4.01s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 12.43it/s]
+[44/144] EM/USD_SGD Historical Data full_5pct: ok (29.1s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  10%|▉         | 9/92 [00:00<00:02, 27.97it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 284.01it/s]
+[45/144] EM/USD_THB Historical Data zero_shot: ok (1.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  32%|███▏      | 29/92 [00:00<00:00, 289.09it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 884.48it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:14,  2.90s/it] 33%|███▎      | 2/6 [00:05<00:11,  2.82s/it] 50%|█████     | 3/6 [00:09<00:09,  3.17s/it] 67%|██████▋   | 4/6 [00:12<00:06,  3.26s/it] 83%|████████▎ | 5/6 [00:15<00:03,  3.07s/it]100%|██████████| 6/6 [00:17<00:00,  2.89s/it]                                             {'train_runtime': '17.92', 'train_samples_per_second': '21.43', 'train_steps_per_second': '0.335', 'train_loss': '3.178', 'epoch': '1'}
+100%|██████████| 6/6 [00:17<00:00,  2.89s/it]100%|██████████| 6/6 [00:17<00:00,  2.99s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 15.75it/s]
+[46/144] EM/USD_THB Historical Data full_5pct: ok (21.4s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 15361.30it/s]
+[47/144] EM/USD_VND Historical Data zero_shot: ok (1.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 9804.76it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:04<00:24,  4.89s/it] 33%|███▎      | 2/6 [00:08<00:17,  4.38s/it] 50%|█████     | 3/6 [00:12<00:12,  4.06s/it] 67%|██████▋   | 4/6 [00:16<00:07,  3.83s/it] 83%|████████▎ | 5/6 [00:19<00:03,  3.51s/it]100%|██████████| 6/6 [00:22<00:00,  3.37s/it]                                             {'train_runtime': '22.1', 'train_samples_per_second': '17.38', 'train_steps_per_second': '0.271', 'train_loss': '2.623', 'epoch': '1'}
+100%|██████████| 6/6 [00:22<00:00,  3.37s/it]100%|██████████| 6/6 [00:22<00:00,  3.68s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.40it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.36it/s]
+[48/144] EM/USD_VND Historical Data full_5pct: ok (26.6s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 17196.67it/s]
+[49/144] EM/USD_ZAR Historical Data zero_shot: ok (1.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1152.37it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:08,  1.74s/it] 33%|███▎      | 2/6 [00:03<00:08,  2.02s/it] 50%|█████     | 3/6 [00:06<00:06,  2.31s/it] 67%|██████▋   | 4/6 [00:09<00:05,  2.58s/it] 83%|████████▎ | 5/6 [00:11<00:02,  2.30s/it]100%|██████████| 6/6 [00:15<00:00,  2.88s/it]                                             {'train_runtime': '15.43', 'train_samples_per_second': '24.89', 'train_steps_per_second': '0.389', 'train_loss': '3.419', 'epoch': '1'}
+100%|██████████| 6/6 [00:15<00:00,  2.88s/it]100%|██████████| 6/6 [00:15<00:00,  2.58s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  7.67it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  7.65it/s]
+[50/144] EM/USD_ZAR Historical Data full_5pct: ok (20.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  10%|▉         | 9/92 [00:00<00:00, 88.53it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 718.61it/s]
+[51/144] ETF/EWM ETF Stock Price History zero_shot: ok (1.8s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 11/92 [00:00<00:00, 106.00it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 763.89it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:10<00:54, 10.85s/it] 33%|███▎      | 2/6 [00:19<00:37,  9.48s/it] 50%|█████     | 3/6 [00:27<00:25,  8.64s/it] 67%|██████▋   | 4/6 [00:29<00:12,  6.25s/it] 83%|████████▎ | 5/6 [00:32<00:04,  4.90s/it]100%|██████████| 6/6 [00:34<00:00,  3.97s/it]                                             {'train_runtime': '34.28', 'train_samples_per_second': '11.2', 'train_steps_per_second': '0.175', 'train_loss': '3.233', 'epoch': '1'}
+100%|██████████| 6/6 [00:34<00:00,  3.97s/it]100%|██████████| 6/6 [00:34<00:00,  5.71s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.35it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.32it/s]
+[52/144] ETF/EWM ETF Stock Price History full_5pct: ok (39.4s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 7859.14it/s]
+[53/144] ETF/HUN ETF Stock Price History zero_shot: ok (1.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 2476.44it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:16,  3.26s/it] 33%|███▎      | 2/6 [00:06<00:12,  3.06s/it] 50%|█████     | 3/6 [00:08<00:08,  2.75s/it] 67%|██████▋   | 4/6 [00:12<00:06,  3.24s/it] 83%|████████▎ | 5/6 [00:16<00:03,  3.56s/it]100%|██████████| 6/6 [00:21<00:00,  4.02s/it]                                             {'train_runtime': '21.59', 'train_samples_per_second': '17.79', 'train_steps_per_second': '0.278', 'train_loss': '2.976', 'epoch': '1'}
+100%|██████████| 6/6 [00:21<00:00,  4.02s/it]100%|██████████| 6/6 [00:21<00:00,  3.60s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 15.92it/s]
+[54/144] ETF/HUN ETF Stock Price History full_5pct: ok (26.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 975.08it/s]
+[55/144] ETF/VEU ETF Stock Price History zero_shot: ok (1.8s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1084.28it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:05<00:26,  5.27s/it] 33%|███▎      | 2/6 [00:07<00:14,  3.57s/it] 50%|█████     | 3/6 [00:10<00:09,  3.21s/it] 67%|██████▋   | 4/6 [00:12<00:05,  2.89s/it] 83%|████████▎ | 5/6 [00:14<00:02,  2.39s/it]100%|██████████| 6/6 [00:16<00:00,  2.31s/it]                                             {'train_runtime': '16.5', 'train_samples_per_second': '23.27', 'train_steps_per_second': '0.364', 'train_loss': '3.339', 'epoch': '1'}
+100%|██████████| 6/6 [00:16<00:00,  2.31s/it]100%|██████████| 6/6 [00:16<00:00,  2.75s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 14.91it/s]
+[56/144] ETF/VEU ETF Stock Price History full_5pct: ok (20.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 21611.65it/s]
+[57/144] ETF/VWO ETF Stock Price History zero_shot: ok (1.1s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 16742.28it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:10,  2.16s/it] 33%|███▎      | 2/6 [00:06<00:12,  3.24s/it] 50%|█████     | 3/6 [00:10<00:11,  3.78s/it] 67%|██████▋   | 4/6 [00:14<00:07,  3.89s/it] 83%|████████▎ | 5/6 [00:19<00:04,  4.21s/it]100%|██████████| 6/6 [00:23<00:00,  4.06s/it]                                             {'train_runtime': '23.17', 'train_samples_per_second': '16.57', 'train_steps_per_second': '0.259', 'train_loss': '3.373', 'epoch': '1'}
+100%|██████████| 6/6 [00:23<00:00,  4.06s/it]100%|██████████| 6/6 [00:23<00:00,  3.86s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 18.93it/s]
+[58/144] ETF/VWO ETF Stock Price History full_5pct: ok (27.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  10%|▉         | 9/92 [00:00<00:01, 65.83it/s]Loading weights:  91%|█████████▏| 84/92 [00:00<00:00, 281.67it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 277.79it/s]
+[59/144] Equities/BNY Kazakhstan Historical Data zero_shot: ok (1.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1826.42it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:14,  2.84s/it] 33%|███▎      | 2/6 [00:05<00:10,  2.62s/it] 50%|█████     | 3/6 [00:07<00:06,  2.26s/it] 67%|██████▋   | 4/6 [00:08<00:04,  2.10s/it] 83%|████████▎ | 5/6 [00:12<00:02,  2.48s/it]100%|██████████| 6/6 [00:15<00:00,  2.83s/it]                                             {'train_runtime': '15.68', 'train_samples_per_second': '24.5', 'train_steps_per_second': '0.383', 'train_loss': '3.115', 'epoch': '1'}
+100%|██████████| 6/6 [00:15<00:00,  2.83s/it]100%|██████████| 6/6 [00:15<00:00,  2.61s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 18.67it/s]
+[60/144] Equities/BNY Kazakhstan Historical Data full_5pct: ok (19.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1213.61it/s]
+[61/144] Equities/DJI Historical Data zero_shot: ok (1.9s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1328.85it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:08<00:43,  8.70s/it] 33%|███▎      | 2/6 [00:14<00:28,  7.09s/it] 50%|█████     | 3/6 [00:18<00:16,  5.64s/it] 67%|██████▋   | 4/6 [00:25<00:12,  6.15s/it] 83%|████████▎ | 5/6 [00:29<00:05,  5.33s/it]100%|██████████| 6/6 [00:32<00:00,  4.59s/it]                                             {'train_runtime': '32.54', 'train_samples_per_second': '11.8', 'train_steps_per_second': '0.184', 'train_loss': '3.269', 'epoch': '1'}
+100%|██████████| 6/6 [00:32<00:00,  4.59s/it]100%|██████████| 6/6 [00:32<00:00,  5.42s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.63it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.62it/s]
+[62/144] Equities/DJI Historical Data full_5pct: ok (36.4s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 13352.57it/s]
+[63/144] Equities/NASDAQ Historical Data zero_shot: ok (1.4s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 3842.28it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:18,  3.62s/it] 33%|███▎      | 2/6 [00:06<00:12,  3.01s/it] 50%|█████     | 3/6 [00:09<00:09,  3.32s/it] 67%|██████▋   | 4/6 [00:12<00:06,  3.13s/it] 83%|████████▎ | 5/6 [00:15<00:03,  3.17s/it]100%|██████████| 6/6 [00:18<00:00,  2.82s/it]                                             {'train_runtime': '18.12', 'train_samples_per_second': '21.19', 'train_steps_per_second': '0.331', 'train_loss': '3.324', 'epoch': '1'}
+100%|██████████| 6/6 [00:18<00:00,  2.82s/it]100%|██████████| 6/6 [00:18<00:00,  3.02s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.70it/s]
+[64/144] Equities/NASDAQ Historical Data full_5pct: ok (22.9s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  50%|█████     | 46/92 [00:00<00:00, 447.85it/s]Loading weights:  99%|█████████▉| 91/92 [00:00<00:00, 413.43it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 421.11it/s]
+[65/144] Equities/S&P500 Historical Data zero_shot: ok (1.8s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  15%|█▌        | 14/92 [00:00<00:00, 119.95it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 736.93it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:04<00:20,  4.12s/it] 33%|███▎      | 2/6 [00:08<00:17,  4.45s/it] 50%|█████     | 3/6 [00:12<00:12,  4.27s/it] 67%|██████▋   | 4/6 [00:15<00:07,  3.76s/it] 83%|████████▎ | 5/6 [00:18<00:03,  3.36s/it]100%|██████████| 6/6 [00:21<00:00,  3.09s/it]                                             {'train_runtime': '21.04', 'train_samples_per_second': '18.25', 'train_steps_per_second': '0.285', 'train_loss': '3.314', 'epoch': '1'}
+100%|██████████| 6/6 [00:21<00:00,  3.09s/it]100%|██████████| 6/6 [00:21<00:00,  3.51s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 13.51it/s]
+[66/144] Equities/S&P500 Historical Data full_5pct: ok (26.9s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1283.09it/s]
+[67/144] Equities/SGX Price History zero_shot: ok (0.8s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 23577.90it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:13,  2.79s/it] 33%|███▎      | 2/6 [00:05<00:10,  2.62s/it] 50%|█████     | 3/6 [00:07<00:07,  2.55s/it] 67%|██████▋   | 4/6 [00:10<00:05,  2.61s/it] 83%|████████▎ | 5/6 [00:17<00:04,  4.09s/it]100%|██████████| 6/6 [00:21<00:00,  4.20s/it]                                             {'train_runtime': '21.61', 'train_samples_per_second': '17.77', 'train_steps_per_second': '0.278', 'train_loss': '3.156', 'epoch': '1'}
+100%|██████████| 6/6 [00:21<00:00,  4.20s/it]100%|██████████| 6/6 [00:21<00:00,  3.60s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.02it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  7.98it/s]
+[68/144] Equities/SGX Price History full_5pct: ok (28.9s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1711.19it/s]
+[69/144] G7/DXY Historical Data zero_shot: ok (2.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:   9%|▊         | 8/92 [00:00<00:01, 76.23it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 460.64it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:08<00:40,  8.05s/it] 33%|███▎      | 2/6 [00:12<00:24,  6.15s/it] 50%|█████     | 3/6 [00:19<00:19,  6.41s/it] 67%|██████▋   | 4/6 [00:23<00:10,  5.24s/it] 83%|████████▎ | 5/6 [00:26<00:04,  4.72s/it]100%|██████████| 6/6 [00:30<00:00,  4.40s/it]                                             {'train_runtime': '30.62', 'train_samples_per_second': '12.54', 'train_steps_per_second': '0.196', 'train_loss': '2.861', 'epoch': '1'}
+100%|██████████| 6/6 [00:30<00:00,  4.40s/it]100%|██████████| 6/6 [00:30<00:00,  5.10s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.96it/s]
+[70/144] G7/DXY Historical Data full_5pct: ok (35.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 43999.54it/s]
+[71/144] G7/EUR_USD Historical Data zero_shot: ok (0.9s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 24893.62it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:12,  2.56s/it] 33%|███▎      | 2/6 [00:05<00:10,  2.67s/it] 50%|█████     | 3/6 [00:07<00:07,  2.53s/it] 67%|██████▋   | 4/6 [00:12<00:06,  3.33s/it] 83%|████████▎ | 5/6 [00:18<00:04,  4.46s/it]100%|██████████| 6/6 [00:23<00:00,  4.47s/it]                                             {'train_runtime': '23.2', 'train_samples_per_second': '16.55', 'train_steps_per_second': '0.259', 'train_loss': '2.699', 'epoch': '1'}
+100%|██████████| 6/6 [00:23<00:00,  4.47s/it]100%|██████████| 6/6 [00:23<00:00,  3.87s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.12it/s]
+[72/144] G7/EUR_USD Historical Data full_5pct: ok (27.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  11%|█         | 10/92 [00:00<00:00, 86.17it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 734.89it/s]
+[73/144] G7/GBP_USD Historical Data zero_shot: ok (1.7s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1664.19it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:04<00:21,  4.26s/it] 33%|███▎      | 2/6 [00:13<00:28,  7.07s/it] 50%|█████     | 3/6 [00:20<00:21,  7.16s/it] 67%|██████▋   | 4/6 [00:24<00:11,  5.92s/it] 83%|████████▎ | 5/6 [00:28<00:05,  5.35s/it]100%|██████████| 6/6 [00:34<00:00,  5.56s/it]                                             {'train_runtime': '34.89', 'train_samples_per_second': '11.01', 'train_steps_per_second': '0.172', 'train_loss': '3.053', 'epoch': '1'}
+100%|██████████| 6/6 [00:34<00:00,  5.56s/it]100%|██████████| 6/6 [00:34<00:00,  5.81s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 14.59it/s]
+[74/144] G7/GBP_USD Historical Data full_5pct: ok (39.8s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1518.03it/s]
+[75/144] G7/NZD_USD Historical Data zero_shot: ok (1.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 24816.77it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:15,  3.01s/it] 33%|███▎      | 2/6 [00:05<00:11,  2.83s/it] 50%|█████     | 3/6 [00:08<00:07,  2.64s/it] 67%|██████▋   | 4/6 [00:11<00:05,  2.83s/it] 83%|████████▎ | 5/6 [00:17<00:04,  4.21s/it]100%|██████████| 6/6 [00:22<00:00,  4.26s/it]                                             {'train_runtime': '22.25', 'train_samples_per_second': '17.26', 'train_steps_per_second': '0.27', 'train_loss': '3.079', 'epoch': '1'}
+100%|██████████| 6/6 [00:22<00:00,  4.26s/it]100%|██████████| 6/6 [00:22<00:00,  3.71s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.67it/s]
+[76/144] G7/NZD_USD Historical Data full_5pct: ok (26.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  25%|██▌       | 23/92 [00:00<00:00, 227.89it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 845.31it/s]
+[77/144] G7/USD_CAD Historical Data zero_shot: ok (2.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 2027.55it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:04<00:23,  4.60s/it] 33%|███▎      | 2/6 [00:07<00:15,  3.76s/it] 50%|█████     | 3/6 [00:10<00:09,  3.31s/it] 67%|██████▋   | 4/6 [00:13<00:06,  3.13s/it] 83%|████████▎ | 5/6 [00:15<00:02,  2.74s/it]100%|██████████| 6/6 [00:17<00:00,  2.64s/it]                                             {'train_runtime': '17.89', 'train_samples_per_second': '21.46', 'train_steps_per_second': '0.335', 'train_loss': '3.087', 'epoch': '1'}
+100%|██████████| 6/6 [00:17<00:00,  2.64s/it]100%|██████████| 6/6 [00:17<00:00,  2.98s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 17.64it/s]
+[78/144] G7/USD_CAD Historical Data full_5pct: ok (21.8s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1640.75it/s]
+[79/144] G7/USD_CHF Historical Data zero_shot: ok (1.1s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 4793.13it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:13,  2.61s/it] 33%|███▎      | 2/6 [00:06<00:12,  3.24s/it] 50%|█████     | 3/6 [00:10<00:10,  3.60s/it] 67%|██████▋   | 4/6 [00:15<00:08,  4.31s/it] 83%|████████▎ | 5/6 [00:19<00:04,  4.18s/it]100%|██████████| 6/6 [00:23<00:00,  4.07s/it]                                             {'train_runtime': '23.51', 'train_samples_per_second': '16.34', 'train_steps_per_second': '0.255', 'train_loss': '2.589', 'epoch': '1'}
+100%|██████████| 6/6 [00:23<00:00,  4.07s/it]100%|██████████| 6/6 [00:23<00:00,  3.92s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 14.91it/s]
+[80/144] G7/USD_CHF Historical Data full_5pct: ok (27.8s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1871.79it/s]
+[81/144] G7/USD_JPY Historical Data zero_shot: ok (1.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 13350.72it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:15,  3.00s/it] 33%|███▎      | 2/6 [00:05<00:11,  2.95s/it] 50%|█████     | 3/6 [00:08<00:07,  2.67s/it] 67%|██████▋   | 4/6 [00:10<00:04,  2.46s/it] 83%|████████▎ | 5/6 [00:13<00:02,  2.63s/it]100%|██████████| 6/6 [00:16<00:00,  2.88s/it]                                             {'train_runtime': '16.7', 'train_samples_per_second': '22.99', 'train_steps_per_second': '0.359', 'train_loss': '3.031', 'epoch': '1'}
+100%|██████████| 6/6 [00:16<00:00,  2.88s/it]100%|██████████| 6/6 [00:16<00:00,  2.78s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.63it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.61it/s]
+[82/144] G7/USD_JPY Historical Data full_5pct: ok (20.1s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 23997.26it/s]
+[83/144] MSCI/MSCI Argentina Historical Data zero_shot: ok (0.9s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 41906.60it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:04<00:21,  4.35s/it] 33%|███▎      | 2/6 [00:09<00:19,  4.80s/it] 50%|█████     | 3/6 [00:14<00:15,  5.13s/it] 67%|██████▋   | 4/6 [00:19<00:09,  4.90s/it] 83%|████████▎ | 5/6 [00:24<00:04,  4.94s/it]100%|██████████| 6/6 [00:28<00:00,  4.52s/it]                                             {'train_runtime': '28.25', 'train_samples_per_second': '13.59', 'train_steps_per_second': '0.212', 'train_loss': '3.1', 'epoch': '1'}
+100%|██████████| 6/6 [00:28<00:00,  4.52s/it]100%|██████████| 6/6 [00:28<00:00,  4.71s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 16.50it/s]
+[84/144] MSCI/MSCI Argentina Historical Data full_5pct: ok (32.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  25%|██▌       | 23/92 [00:00<00:00, 209.14it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 517.67it/s]
+[85/144] MSCI/MSCI Brazil Price USD Historical Data zero_shot: ok (1.7s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 16/92 [00:00<00:01, 74.10it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 405.32it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:18,  3.69s/it] 33%|███▎      | 2/6 [00:07<00:14,  3.56s/it] 50%|█████     | 3/6 [00:10<00:10,  3.54s/it] 67%|██████▋   | 4/6 [00:14<00:07,  3.50s/it] 83%|████████▎ | 5/6 [00:16<00:03,  3.07s/it]100%|██████████| 6/6 [00:21<00:00,  3.72s/it]                                             {'train_runtime': '21.42', 'train_samples_per_second': '17.93', 'train_steps_per_second': '0.28', 'train_loss': '2.8', 'epoch': '1'}
+100%|██████████| 6/6 [00:21<00:00,  3.72s/it]100%|██████████| 6/6 [00:21<00:00,  3.57s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.90it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.86it/s]
+[86/144] MSCI/MSCI Brazil Price USD Historical Data full_5pct: ok (28.8s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1228.19it/s]
+[87/144] MSCI/MSCI China Net USD Historical Data zero_shot: ok (1.4s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1204.79it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:18,  3.78s/it] 33%|███▎      | 2/6 [00:07<00:15,  3.80s/it] 50%|█████     | 3/6 [00:11<00:11,  3.77s/it] 67%|██████▋   | 4/6 [00:14<00:06,  3.39s/it] 83%|████████▎ | 5/6 [00:16<00:03,  3.13s/it]100%|██████████| 6/6 [00:19<00:00,  2.95s/it]                                             {'train_runtime': '19.4', 'train_samples_per_second': '19.79', 'train_steps_per_second': '0.309', 'train_loss': '2.803', 'epoch': '1'}
+100%|██████████| 6/6 [00:19<00:00,  2.95s/it]100%|██████████| 6/6 [00:19<00:00,  3.23s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 14.84it/s]
+[88/144] MSCI/MSCI China Net USD Historical Data full_5pct: ok (24.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 41725.34it/s]
+[89/144] MSCI/MSCI Colombia Historical Data zero_shot: ok (0.9s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 3700.84it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:18,  3.70s/it] 33%|███▎      | 2/6 [00:06<00:12,  3.25s/it] 50%|█████     | 3/6 [00:09<00:09,  3.22s/it] 67%|██████▋   | 4/6 [00:12<00:05,  2.89s/it] 83%|████████▎ | 5/6 [00:18<00:04,  4.09s/it]100%|██████████| 6/6 [00:23<00:00,  4.37s/it]                                             {'train_runtime': '23.33', 'train_samples_per_second': '16.46', 'train_steps_per_second': '0.257', 'train_loss': '3.369', 'epoch': '1'}
+100%|██████████| 6/6 [00:23<00:00,  4.37s/it]100%|██████████| 6/6 [00:23<00:00,  3.89s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 15.48it/s]
+[90/144] MSCI/MSCI Colombia Historical Data full_5pct: ok (27.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 6233.86it/s]
+[91/144] MSCI/MSCI Denmark Historical Data zero_shot: ok (1.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1011.42it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:04<00:20,  4.06s/it] 33%|███▎      | 2/6 [00:07<00:15,  3.77s/it] 50%|█████     | 3/6 [00:10<00:09,  3.28s/it] 67%|██████▋   | 4/6 [00:12<00:06,  3.00s/it] 83%|████████▎ | 5/6 [00:15<00:02,  2.83s/it]100%|██████████| 6/6 [00:17<00:00,  2.65s/it]                                             {'train_runtime': '17.74', 'train_samples_per_second': '21.64', 'train_steps_per_second': '0.338', 'train_loss': '3.312', 'epoch': '1'}
+100%|██████████| 6/6 [00:17<00:00,  2.65s/it]100%|██████████| 6/6 [00:17<00:00,  2.96s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 28.80it/s]
+[92/144] MSCI/MSCI Denmark Historical Data full_5pct: ok (21.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 30271.90it/s]
+[93/144] MSCI/MSCI Egypt Historical Data zero_shot: ok (1.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1102.31it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:13,  2.68s/it] 33%|███▎      | 2/6 [00:05<00:11,  2.77s/it] 50%|█████     | 3/6 [00:08<00:08,  2.70s/it] 67%|██████▋   | 4/6 [00:12<00:06,  3.28s/it] 83%|████████▎ | 5/6 [00:16<00:03,  3.54s/it]100%|██████████| 6/6 [00:19<00:00,  3.47s/it]                                             {'train_runtime': '19.62', 'train_samples_per_second': '19.57', 'train_steps_per_second': '0.306', 'train_loss': '3.248', 'epoch': '1'}
+100%|██████████| 6/6 [00:19<00:00,  3.47s/it]100%|██████████| 6/6 [00:19<00:00,  3.27s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 26.01it/s]
+[94/144] MSCI/MSCI Egypt Historical Data full_5pct: ok (23.6s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 3457.98it/s]
+[95/144] MSCI/MSCI France Historical Data zero_shot: ok (1.1s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 26060.37it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:16,  3.30s/it] 33%|███▎      | 2/6 [00:05<00:11,  2.88s/it] 50%|█████     | 3/6 [00:08<00:08,  2.76s/it] 67%|██████▋   | 4/6 [00:10<00:05,  2.50s/it] 83%|████████▎ | 5/6 [00:12<00:02,  2.34s/it]100%|██████████| 6/6 [00:15<00:00,  2.41s/it]                                             {'train_runtime': '15.22', 'train_samples_per_second': '25.23', 'train_steps_per_second': '0.394', 'train_loss': '3.298', 'epoch': '1'}
+100%|██████████| 6/6 [00:15<00:00,  2.41s/it]100%|██████████| 6/6 [00:15<00:00,  2.54s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.64it/s]
+[96/144] MSCI/MSCI France Historical Data full_5pct: ok (19.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1843.51it/s]
+[97/144] MSCI/MSCI Germany Historical Data zero_shot: ok (1.1s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 25275.17it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:12,  2.57s/it] 33%|███▎      | 2/6 [00:07<00:15,  3.79s/it] 50%|█████     | 3/6 [00:11<00:12,  4.18s/it] 67%|██████▋   | 4/6 [00:15<00:08,  4.11s/it] 83%|████████▎ | 5/6 [00:19<00:03,  3.97s/it]100%|██████████| 6/6 [00:24<00:00,  4.32s/it]                                             {'train_runtime': '24.59', 'train_samples_per_second': '15.62', 'train_steps_per_second': '0.244', 'train_loss': '3.292', 'epoch': '1'}
+100%|██████████| 6/6 [00:24<00:00,  4.32s/it]100%|██████████| 6/6 [00:24<00:00,  4.10s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 20.36it/s]
+[98/144] MSCI/MSCI Germany Historical Data full_5pct: ok (28.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  26%|██▌       | 24/92 [00:00<00:00, 239.99it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 889.02it/s]
+[99/144] MSCI/MSCI India Historical Data zero_shot: ok (1.6s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 987.94it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:16,  3.23s/it] 33%|███▎      | 2/6 [00:06<00:12,  3.16s/it] 50%|█████     | 3/6 [00:08<00:07,  2.58s/it] 67%|██████▋   | 4/6 [00:10<00:05,  2.61s/it] 83%|████████▎ | 5/6 [00:13<00:02,  2.53s/it]100%|██████████| 6/6 [00:15<00:00,  2.54s/it]                                             {'train_runtime': '15.85', 'train_samples_per_second': '24.22', 'train_steps_per_second': '0.378', 'train_loss': '3.062', 'epoch': '1'}
+100%|██████████| 6/6 [00:15<00:00,  2.54s/it]100%|██████████| 6/6 [00:15<00:00,  2.64s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.95it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.91it/s]
+[100/144] MSCI/MSCI India Historical Data full_5pct: ok (19.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 3028.90it/s]
+[101/144] MSCI/MSCI Indonesia Historical Data zero_shot: ok (0.9s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1188.40it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:04<00:24,  4.88s/it] 33%|███▎      | 2/6 [00:08<00:17,  4.30s/it] 50%|█████     | 3/6 [00:12<00:12,  4.01s/it] 67%|██████▋   | 4/6 [00:16<00:07,  3.94s/it] 83%|████████▎ | 5/6 [00:20<00:03,  3.97s/it]100%|██████████| 6/6 [00:22<00:00,  3.54s/it]                                             {'train_runtime': '23', 'train_samples_per_second': '16.69', 'train_steps_per_second': '0.261', 'train_loss': '3.13', 'epoch': '1'}
+100%|██████████| 6/6 [00:23<00:00,  3.54s/it]100%|██████████| 6/6 [00:23<00:00,  3.83s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 28.03it/s]
+[102/144] MSCI/MSCI Indonesia Historical Data full_5pct: ok (27.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  10%|▉         | 9/92 [00:00<00:01, 80.10it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 595.79it/s]
+[103/144] MSCI/MSCI Japan Net JPY Historical Data zero_shot: ok (1.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1097.63it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:10,  2.04s/it] 33%|███▎      | 2/6 [00:04<00:08,  2.05s/it] 50%|█████     | 3/6 [00:06<00:06,  2.28s/it] 67%|██████▋   | 4/6 [00:09<00:04,  2.46s/it] 83%|████████▎ | 5/6 [00:11<00:02,  2.39s/it]100%|██████████| 6/6 [00:14<00:00,  2.57s/it]                                             {'train_runtime': '14.57', 'train_samples_per_second': '26.35', 'train_steps_per_second': '0.412', 'train_loss': '3.686', 'epoch': '1'}
+100%|██████████| 6/6 [00:14<00:00,  2.57s/it]100%|██████████| 6/6 [00:14<00:00,  2.43s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.58it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.55it/s]
+[104/144] MSCI/MSCI Japan Net JPY Historical Data full_5pct: ok (18.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 19326.65it/s]
+[105/144] MSCI/MSCI Malaysia Historical Data zero_shot: ok (1.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  14%|█▍        | 13/92 [00:00<00:01, 75.54it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 428.38it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:17,  3.59s/it] 33%|███▎      | 2/6 [00:07<00:14,  3.57s/it] 50%|█████     | 3/6 [00:10<00:10,  3.57s/it] 67%|██████▋   | 4/6 [00:13<00:06,  3.45s/it] 83%|████████▎ | 5/6 [00:16<00:03,  3.21s/it]100%|██████████| 6/6 [00:19<00:00,  3.04s/it]                                             {'train_runtime': '19.49', 'train_samples_per_second': '19.7', 'train_steps_per_second': '0.308', 'train_loss': '3.314', 'epoch': '1'}
+100%|██████████| 6/6 [00:19<00:00,  3.04s/it]100%|██████████| 6/6 [00:19<00:00,  3.25s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.42it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.38it/s]
+[106/144] MSCI/MSCI Malaysia Historical Data full_5pct: ok (25.1s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 3180.65it/s]
+[107/144] MSCI/MSCI Philippines Historical Data zero_shot: ok (1.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  10%|▉         | 9/92 [00:00<00:01, 54.93it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 392.58it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:14,  2.98s/it] 33%|███▎      | 2/6 [00:05<00:10,  2.73s/it] 50%|█████     | 3/6 [00:08<00:07,  2.67s/it] 67%|██████▋   | 4/6 [00:10<00:04,  2.38s/it] 83%|████████▎ | 5/6 [00:14<00:03,  3.06s/it]100%|██████████| 6/6 [00:19<00:00,  3.61s/it]                                             {'train_runtime': '19.01', 'train_samples_per_second': '20.2', 'train_steps_per_second': '0.316', 'train_loss': '3.245', 'epoch': '1'}
+100%|██████████| 6/6 [00:19<00:00,  3.61s/it]100%|██████████| 6/6 [00:19<00:00,  3.17s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 17.14it/s]
+[108/144] MSCI/MSCI Philippines Historical Data full_5pct: ok (23.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  20%|█▉        | 18/92 [00:00<00:01, 59.54it/s]Loading weights:  26%|██▌       | 24/92 [00:00<00:01, 39.71it/s]Loading weights:  41%|████▏     | 38/92 [00:00<00:00, 55.95it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 125.84it/s]
+[109/144] MSCI/MSCI Singapore Historical Data zero_shot: ok (2.6s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  20%|█▉        | 18/92 [00:00<00:00, 134.63it/s]Loading weights:  99%|█████████▉| 91/92 [00:00<00:00, 440.61it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 386.36it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:04<00:24,  4.95s/it] 33%|███▎      | 2/6 [00:09<00:18,  4.69s/it] 50%|█████     | 3/6 [00:13<00:13,  4.49s/it] 67%|██████▋   | 4/6 [00:16<00:07,  3.93s/it] 83%|████████▎ | 5/6 [00:19<00:03,  3.45s/it]100%|██████████| 6/6 [00:20<00:00,  2.81s/it]                                             {'train_runtime': '20.96', 'train_samples_per_second': '18.32', 'train_steps_per_second': '0.286', 'train_loss': '3.607', 'epoch': '1'}
+100%|██████████| 6/6 [00:20<00:00,  2.81s/it]100%|██████████| 6/6 [00:20<00:00,  3.49s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 26.14it/s]
+[110/144] MSCI/MSCI Singapore Historical Data full_5pct: ok (25.7s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 16395.83it/s]
+[111/144] MSCI/MSCI Sweden Historical Data zero_shot: ok (1.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 24109.71it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:14,  2.83s/it] 33%|███▎      | 2/6 [00:05<00:09,  2.44s/it] 50%|█████     | 3/6 [00:08<00:08,  2.85s/it] 67%|██████▋   | 4/6 [00:12<00:06,  3.33s/it] 83%|████████▎ | 5/6 [00:16<00:03,  3.64s/it]100%|██████████| 6/6 [00:21<00:00,  3.91s/it]                                             {'train_runtime': '21.04', 'train_samples_per_second': '18.25', 'train_steps_per_second': '0.285', 'train_loss': '3.404', 'epoch': '1'}
+100%|██████████| 6/6 [00:21<00:00,  3.91s/it]100%|██████████| 6/6 [00:21<00:00,  3.51s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 13.85it/s]
+[112/144] MSCI/MSCI Sweden Historical Data full_5pct: ok (25.4s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 29959.31it/s]
+[113/144] MSCI/MSCI Thailand Historical Data zero_shot: ok (1.7s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  33%|███▎      | 30/92 [00:00<00:00, 296.18it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 874.87it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:19,  3.90s/it] 33%|███▎      | 2/6 [00:08<00:16,  4.17s/it] 50%|█████     | 3/6 [00:11<00:11,  3.79s/it] 67%|██████▋   | 4/6 [00:13<00:06,  3.03s/it] 83%|████████▎ | 5/6 [00:14<00:02,  2.38s/it]100%|██████████| 6/6 [00:17<00:00,  2.41s/it]                                             {'train_runtime': '17.16', 'train_samples_per_second': '22.38', 'train_steps_per_second': '0.35', 'train_loss': '3.293', 'epoch': '1'}
+100%|██████████| 6/6 [00:17<00:00,  2.41s/it]100%|██████████| 6/6 [00:17<00:00,  2.86s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 14.46it/s]
+[114/144] MSCI/MSCI Thailand Historical Data full_5pct: ok (21.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  39%|███▉      | 36/92 [00:00<00:00, 333.04it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 752.32it/s]
+[115/144] MSCI/MSCI USA Historical Data zero_shot: ok (1.1s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 3381.38it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:14,  3.00s/it] 33%|███▎      | 2/6 [00:07<00:14,  3.71s/it] 50%|█████     | 3/6 [00:11<00:12,  4.06s/it] 67%|██████▋   | 4/6 [00:16<00:08,  4.26s/it] 83%|████████▎ | 5/6 [00:20<00:04,  4.14s/it]100%|██████████| 6/6 [00:23<00:00,  3.99s/it]                                             {'train_runtime': '23.89', 'train_samples_per_second': '16.07', 'train_steps_per_second': '0.251', 'train_loss': '3.324', 'epoch': '1'}
+100%|██████████| 6/6 [00:23<00:00,  3.99s/it]100%|██████████| 6/6 [00:23<00:00,  3.98s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.41it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.38it/s]
+[116/144] MSCI/MSCI USA Historical Data full_5pct: ok (28.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 24090.15it/s]
+[117/144] MSCI/MSCI United Kingdom Historical Data zero_shot: ok (1.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 8494.79it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:17,  3.56s/it] 33%|███▎      | 2/6 [00:06<00:13,  3.33s/it] 50%|█████     | 3/6 [00:09<00:08,  2.89s/it] 67%|██████▋   | 4/6 [00:11<00:05,  2.63s/it] 83%|████████▎ | 5/6 [00:14<00:02,  2.67s/it]100%|██████████| 6/6 [00:16<00:00,  2.68s/it]                                             {'train_runtime': '16.76', 'train_samples_per_second': '22.91', 'train_steps_per_second': '0.358', 'train_loss': '3.477', 'epoch': '1'}
+100%|██████████| 6/6 [00:16<00:00,  2.68s/it]100%|██████████| 6/6 [00:16<00:00,  2.79s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 16.18it/s]
+[118/144] MSCI/MSCI United Kingdom Historical Data full_5pct: ok (20.4s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 2133.38it/s]
+[119/144] REIT/FTSE RAFI US 100 Real Estate Historical Data zero_shot: ok (0.8s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 4666.48it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:04<00:21,  4.22s/it] 33%|███▎      | 2/6 [00:08<00:15,  3.97s/it] 50%|█████     | 3/6 [00:12<00:12,  4.11s/it] 67%|██████▋   | 4/6 [00:16<00:07,  4.00s/it] 83%|████████▎ | 5/6 [00:21<00:04,  4.34s/it]100%|██████████| 6/6 [00:24<00:00,  4.05s/it]                                             {'train_runtime': '24.55', 'train_samples_per_second': '15.64', 'train_steps_per_second': '0.244', 'train_loss': '3.245', 'epoch': '1'}
+100%|██████████| 6/6 [00:24<00:00,  4.05s/it]100%|██████████| 6/6 [00:24<00:00,  4.09s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 13.64it/s]
+[120/144] REIT/FTSE RAFI US 100 Real Estate Historical Data full_5pct: ok (28.6s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 944.18it/s]
+[121/144] REIT/Hui Xian Real Estate Stock Price History zero_shot: ok (1.6s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 16/92 [00:00<00:00, 111.39it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 622.29it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:18,  3.65s/it] 33%|███▎      | 2/6 [00:06<00:12,  3.02s/it] 50%|█████     | 3/6 [00:09<00:09,  3.06s/it] 67%|██████▋   | 4/6 [00:12<00:05,  2.95s/it] 83%|████████▎ | 5/6 [00:14<00:02,  2.89s/it]100%|██████████| 6/6 [00:18<00:00,  3.00s/it]                                             {'train_runtime': '18.11', 'train_samples_per_second': '21.2', 'train_steps_per_second': '0.331', 'train_loss': '2.714', 'epoch': '1'}
+100%|██████████| 6/6 [00:18<00:00,  3.00s/it]100%|██████████| 6/6 [00:18<00:00,  3.02s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.51it/s]
+[122/144] REIT/Hui Xian Real Estate Stock Price History full_5pct: ok (24.1s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 4624.32it/s]
+[123/144] REIT/Wheeler Real Estate Invest Pref Stock Price History zero_shot: ok (1.6s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1115.52it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:05<00:27,  5.45s/it] 33%|███▎      | 2/6 [00:10<00:19,  4.93s/it] 50%|█████     | 3/6 [00:14<00:13,  4.51s/it] 67%|██████▋   | 4/6 [00:17<00:08,  4.04s/it] 83%|████████▎ | 5/6 [00:20<00:03,  3.87s/it]100%|██████████| 6/6 [00:24<00:00,  3.76s/it]                                             {'train_runtime': '24.46', 'train_samples_per_second': '15.7', 'train_steps_per_second': '0.245', 'train_loss': '3.296', 'epoch': '1'}
+100%|██████████| 6/6 [00:24<00:00,  3.76s/it]100%|██████████| 6/6 [00:24<00:00,  4.08s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.82it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.79it/s]
+[124/144] REIT/Wheeler Real Estate Invest Pref Stock Price History full_5pct: ok (29.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 17153.85it/s]
+[125/144] REIT/Yuexiu Real Estate Stock Price History zero_shot: ok (1.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 10819.76it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:03<00:17,  3.51s/it] 33%|███▎      | 2/6 [00:06<00:13,  3.41s/it] 50%|█████     | 3/6 [00:08<00:08,  2.83s/it] 67%|██████▋   | 4/6 [00:13<00:06,  3.30s/it] 83%|████████▎ | 5/6 [00:17<00:03,  3.59s/it]100%|██████████| 6/6 [00:20<00:00,  3.67s/it]                                             {'train_runtime': '20.95', 'train_samples_per_second': '18.33', 'train_steps_per_second': '0.286', 'train_loss': '2.628', 'epoch': '1'}
+100%|██████████| 6/6 [00:20<00:00,  3.67s/it]100%|██████████| 6/6 [00:20<00:00,  3.49s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 29.09it/s]
+[126/144] REIT/Yuexiu Real Estate Stock Price History full_5pct: ok (26.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 16/92 [00:00<00:00, 137.32it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 760.30it/s]
+[127/144] Rates/Euro Bund Futures Historical Data zero_shot: ok (2.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1034.63it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:05<00:28,  5.67s/it] 33%|███▎      | 2/6 [00:10<00:20,  5.08s/it] 50%|█████     | 3/6 [00:14<00:14,  4.69s/it] 67%|██████▋   | 4/6 [00:18<00:08,  4.42s/it] 83%|████████▎ | 5/6 [00:21<00:03,  3.88s/it]100%|██████████| 6/6 [00:23<00:00,  3.11s/it]                                             {'train_runtime': '23.12', 'train_samples_per_second': '16.61', 'train_steps_per_second': '0.259', 'train_loss': '2.846', 'epoch': '1'}
+100%|██████████| 6/6 [00:23<00:00,  3.11s/it]100%|██████████| 6/6 [00:23<00:00,  3.85s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 25.38it/s]
+[128/144] Rates/Euro Bund Futures Historical Data full_5pct: ok (27.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1130.08it/s]
+[129/144] Rates/Japan Gov. Bond Futures Historical Data zero_shot: ok (1.1s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1639.61it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:13,  2.80s/it] 33%|███▎      | 2/6 [00:05<00:09,  2.49s/it] 50%|█████     | 3/6 [00:09<00:10,  3.60s/it] 67%|██████▋   | 4/6 [00:14<00:07,  3.93s/it] 83%|████████▎ | 5/6 [00:18<00:03,  3.92s/it]100%|██████████| 6/6 [00:22<00:00,  4.10s/it]                                             {'train_runtime': '22.78', 'train_samples_per_second': '16.86', 'train_steps_per_second': '0.263', 'train_loss': '2.666', 'epoch': '1'}
+100%|██████████| 6/6 [00:22<00:00,  4.10s/it]100%|██████████| 6/6 [00:22<00:00,  3.80s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.43it/s]
+[130/144] Rates/Japan Gov. Bond Futures Historical Data full_5pct: ok (27.4s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  38%|███▊      | 35/92 [00:00<00:00, 226.08it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 575.10it/s]
+[131/144] Rates/Malaysia 5Y Bond Yield Historical Data zero_shot: ok (2.6s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1034.84it/s]
+  0%|          | 0/9 [00:00<?, ?it/s] 11%|█         | 1/9 [00:03<00:29,  3.75s/it] 22%|██▏       | 2/9 [00:07<00:27,  3.89s/it] 33%|███▎      | 3/9 [00:11<00:21,  3.67s/it] 44%|████▍     | 4/9 [00:13<00:16,  3.35s/it] 56%|█████▌    | 5/9 [00:15<00:11,  2.76s/it] 67%|██████▋   | 6/9 [00:18<00:08,  2.67s/it] 78%|███████▊  | 7/9 [00:20<00:05,  2.68s/it] 89%|████████▉ | 8/9 [00:23<00:02,  2.57s/it]100%|██████████| 9/9 [00:25<00:00,  2.46s/it]                                             {'train_runtime': '25.48', 'train_samples_per_second': '22.61', 'train_steps_per_second': '0.353', 'train_loss': '2.881', 'epoch': '1'}
+100%|██████████| 9/9 [00:25<00:00,  2.46s/it]100%|██████████| 9/9 [00:25<00:00,  2.83s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.80it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  6.77it/s]
+[132/144] Rates/Malaysia 5Y Bond Yield Historical Data full_5pct: ok (30.9s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:   5%|▌         | 5/92 [00:00<00:02, 36.44it/s]Loading weights:  10%|▉         | 9/92 [00:00<00:02, 31.40it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 306.82it/s]
+[133/144] Rates/Singapore 2Y Bond Yield Historical Data zero_shot: ok (1.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 18635.05it/s]
+  0%|          | 0/9 [00:00<?, ?it/s] 11%|█         | 1/9 [00:05<00:41,  5.20s/it] 22%|██▏       | 2/9 [00:10<00:37,  5.33s/it] 33%|███▎      | 3/9 [00:18<00:39,  6.65s/it] 44%|████▍     | 4/9 [00:24<00:30,  6.17s/it] 56%|█████▌    | 5/9 [00:27<00:19,  4.94s/it] 67%|██████▋   | 6/9 [00:29<00:12,  4.16s/it] 78%|███████▊  | 7/9 [00:32<00:07,  3.82s/it] 89%|████████▉ | 8/9 [00:35<00:03,  3.42s/it]100%|██████████| 9/9 [00:38<00:00,  3.18s/it]                                             {'train_runtime': '38.02', 'train_samples_per_second': '15.15', 'train_steps_per_second': '0.237', 'train_loss': '2.645', 'epoch': '1'}
+100%|██████████| 9/9 [00:38<00:00,  3.18s/it]100%|██████████| 9/9 [00:38<00:00,  4.22s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.94it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.87it/s]
+[134/144] Rates/Singapore 2Y Bond Yield Historical Data full_5pct: ok (43.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 26843.55it/s]
+[135/144] Rates/UK Gilt Futures Historical Data zero_shot: ok (1.3s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1475.52it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:14,  2.84s/it] 33%|███▎      | 2/6 [00:05<00:10,  2.67s/it] 50%|█████     | 3/6 [00:12<00:14,  4.83s/it] 67%|██████▋   | 4/6 [00:17<00:09,  4.86s/it] 83%|████████▎ | 5/6 [00:23<00:05,  5.33s/it]100%|██████████| 6/6 [00:31<00:00,  6.21s/it]                                             {'train_runtime': '31.77', 'train_samples_per_second': '12.09', 'train_steps_per_second': '0.189', 'train_loss': '2.805', 'epoch': '1'}
+100%|██████████| 6/6 [00:31<00:00,  6.21s/it]100%|██████████| 6/6 [00:31<00:00,  5.30s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 14.37it/s]
+[136/144] Rates/UK Gilt Futures Historical Data full_5pct: ok (37.6s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 19359.62it/s]
+[137/144] Rates/United States 10Y Bond Yield Historical Data zero_shot: ok (2.0s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 1058.73it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:06<00:32,  6.59s/it] 33%|███▎      | 2/6 [00:11<00:23,  5.79s/it] 50%|█████     | 3/6 [00:15<00:14,  4.84s/it] 67%|██████▋   | 4/6 [00:18<00:08,  4.18s/it] 83%|████████▎ | 5/6 [00:21<00:03,  3.63s/it]100%|██████████| 6/6 [00:25<00:00,  3.73s/it]                                             {'train_runtime': '25.28', 'train_samples_per_second': '15.19', 'train_steps_per_second': '0.237', 'train_loss': '2.877', 'epoch': '1'}
+100%|██████████| 6/6 [00:25<00:00,  3.73s/it]100%|██████████| 6/6 [00:25<00:00,  4.21s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.35it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  9.31it/s]
+[138/144] Rates/United States 10Y Bond Yield Historical Data full_5pct: ok (31.7s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  36%|███▌      | 33/92 [00:00<00:00, 292.24it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 786.58it/s]
+[139/144] Rates/United States 1Y Bond Yield Historical Data zero_shot: ok (1.4s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights:  11%|█         | 10/92 [00:00<00:00, 97.08it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 858.46it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:13,  2.70s/it] 33%|███▎      | 2/6 [00:07<00:15,  3.94s/it] 50%|█████     | 3/6 [00:12<00:13,  4.57s/it] 67%|██████▋   | 4/6 [00:17<00:08,  4.45s/it] 83%|████████▎ | 5/6 [00:21<00:04,  4.51s/it]100%|██████████| 6/6 [00:26<00:00,  4.61s/it]                                             {'train_runtime': '26.52', 'train_samples_per_second': '14.48', 'train_steps_per_second': '0.226', 'train_loss': '2.562', 'epoch': '1'}
+100%|██████████| 6/6 [00:26<00:00,  4.61s/it]100%|██████████| 6/6 [00:26<00:00,  4.42s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 10.88it/s]
+[140/144] Rates/United States 1Y Bond Yield Historical Data full_5pct: ok (30.7s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 4032.06it/s]
+[141/144] Rates/United States 2Y Bond Yield Historical Data zero_shot: ok (1.1s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 2748.48it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:13,  2.70s/it] 33%|███▎      | 2/6 [00:05<00:11,  2.86s/it] 50%|█████     | 3/6 [00:07<00:07,  2.35s/it] 67%|██████▋   | 4/6 [00:09<00:04,  2.37s/it] 83%|████████▎ | 5/6 [00:12<00:02,  2.53s/it]100%|██████████| 6/6 [00:15<00:00,  2.60s/it]                                             {'train_runtime': '15.37', 'train_samples_per_second': '24.99', 'train_steps_per_second': '0.39', 'train_loss': '2.728', 'epoch': '1'}
+100%|██████████| 6/6 [00:15<00:00,  2.60s/it]100%|██████████| 6/6 [00:15<00:00,  2.56s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 13.58it/s]
+[142/144] Rates/United States 2Y Bond Yield Historical Data full_5pct: ok (18.5s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 43235.40it/s]
+[143/144] Rates/United States 5Y Bond Yield Historical Data zero_shot: ok (1.2s)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 10601.57it/s]
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:07<00:35,  7.01s/it] 33%|███▎      | 2/6 [00:10<00:20,  5.08s/it] 50%|█████     | 3/6 [00:14<00:13,  4.61s/it] 67%|██████▋   | 4/6 [00:19<00:09,  4.81s/it] 83%|████████▎ | 5/6 [00:24<00:04,  4.71s/it]100%|██████████| 6/6 [00:27<00:00,  4.11s/it]                                             {'train_runtime': '27.38', 'train_samples_per_second': '14.02', 'train_steps_per_second': '0.219', 'train_loss': '2.959', 'epoch': '1'}
+100%|██████████| 6/6 [00:27<00:00,  4.11s/it]100%|██████████| 6/6 [00:27<00:00,  4.56s/it]
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.17it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  8.15it/s]
+[144/144] Rates/United States 5Y Bond Yield Historical Data full_5pct: ok (31.3s)
+CHRONOS PROBABILISTIC DONE

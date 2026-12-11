@@ -1,0 +1,6 @@
+,scaled_crps,coverage_80,better_than_best_single_on
+"Oracle (best each window, cheating)",0.9991606423179741,0.8313425925925926,71
+Lag-Llama,1.0106752441792004,0.8042592592592592,0
+Regime selector (cross-validated),1.0114220197674795,0.8065277777777777,4
+"Regime agent (online, delayed reward)",1.01579516568962,0.836412037037037,19
+Lag-Llama (full 5%),1.0221091803294278,0.8543518518518519,18

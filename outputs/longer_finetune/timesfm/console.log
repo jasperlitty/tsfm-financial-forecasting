@@ -1,0 +1,139 @@
+timesfm: device=mps, 8 datasets, splits [0.5], steps [400, 1000]
+TimesFM dtype: float32
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 9187.74it/s]
+[1/40] split 0.5 Crypto/Bitcoin Historical Data zero_shot: ok (8.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7278.11it/s]
+trainable params: 2,765,824 || all params: 234,055,104 || trainable%: 1.1817
+[2/40] split 0.5 Crypto/Bitcoin Historical Data lora_400: ok (487.4s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7373.12it/s]
+[3/40] split 0.5 Crypto/Bitcoin Historical Data full_400: ok (886.7s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7605.67it/s]
+trainable params: 2,765,824 || all params: 234,055,104 || trainable%: 1.1817
+[4/40] split 0.5 Crypto/Bitcoin Historical Data lora_1000: ok (1995.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5371.24it/s]
+[5/40] split 0.5 Crypto/Bitcoin Historical Data full_1000: ok (8589.9s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6192.10it/s]
+[6/40] split 0.5 EM/USD_MXN Historical Data zero_shot: ok (7.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 11413.64it/s]
+trainable params: 2,765,824 || all params: 234,055,104 || trainable%: 1.1817
+[7/40] split 0.5 EM/USD_MXN Historical Data lora_400: ok (1900.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5797.48it/s]
+[8/40] split 0.5 EM/USD_MXN Historical Data full_400: ok (1486.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3577.49it/s]
+trainable params: 2,765,824 || all params: 234,055,104 || trainable%: 1.1817
+[9/40] split 0.5 EM/USD_MXN Historical Data lora_1000: ok (3405.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4459.44it/s]
+[10/40] split 0.5 EM/USD_MXN Historical Data full_1000: ok (3678.7s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4840.86it/s]
+[11/40] split 0.5 ETF/REET ETF Stock Price History zero_shot: ok (6.7s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7498.30it/s]
+trainable params: 2,765,824 || all params: 234,055,104 || trainable%: 1.1817
+[12/40] split 0.5 ETF/REET ETF Stock Price History lora_400: ok (7623.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6383.63it/s]
+[13/40] split 0.5 ETF/REET ETF Stock Price History full_400: ok (1485.4s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4689.03it/s]
+trainable params: 2,765,824 || all params: 234,055,104 || trainable%: 1.1817
+[14/40] split 0.5 ETF/REET ETF Stock Price History lora_1000: ok (2514.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5411.77it/s]
+[15/40] split 0.5 ETF/REET ETF Stock Price History full_1000: ok (5821.6s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5716.46it/s]
+[16/40] split 0.5 Equities/Euro Historical Data zero_shot: ok (6.7s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 10317.16it/s]
+trainable params: 2,765,824 || all params: 234,055,104 || trainable%: 1.1817
+[17/40] split 0.5 Equities/Euro Historical Data lora_400: ok (1151.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5290.71it/s]
+[18/40] split 0.5 Equities/Euro Historical Data full_400: ok (1561.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6459.28it/s]
+trainable params: 2,765,824 || all params: 234,055,104 || trainable%: 1.1817
+[19/40] split 0.5 Equities/Euro Historical Data lora_1000: ok (2499.6s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5975.92it/s]
+[20/40] split 0.5 Equities/Euro Historical Data full_1000: ok (4023.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6272.17it/s]
+[21/40] split 0.5 G7/AUD_USD Historical Data zero_shot: ok (8.3s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 10100.58it/s]
+trainable params: 2,765,824 || all params: 234,055,104 || trainable%: 1.1817
+[22/40] split 0.5 G7/AUD_USD Historical Data lora_400: ok (1083.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5583.02it/s]
+[23/40] split 0.5 G7/AUD_USD Historical Data full_400: ok (1583.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5799.45it/s]
+trainable params: 2,765,824 || all params: 234,055,104 || trainable%: 1.1817
+[24/40] split 0.5 G7/AUD_USD Historical Data lora_1000: ok (2756.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5639.04it/s]
+[25/40] split 0.5 G7/AUD_USD Historical Data full_1000: ok (3835.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5811.56it/s]
+[26/40] split 0.5 MSCI/MSCI EM Eastern Europe Historical Data zero_shot: ok (6.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 11371.66it/s]
+trainable params: 2,765,824 || all params: 234,055,104 || trainable%: 1.1817
+[27/40] split 0.5 MSCI/MSCI EM Eastern Europe Historical Data lora_400: ok (1172.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5721.73it/s]
+[28/40] split 0.5 MSCI/MSCI EM Eastern Europe Historical Data full_400: ok (1749.6s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6108.25it/s]
+trainable params: 2,765,824 || all params: 234,055,104 || trainable%: 1.1817
+[29/40] split 0.5 MSCI/MSCI EM Eastern Europe Historical Data lora_1000: ok (1498.6s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6698.20it/s]
+[30/40] split 0.5 MSCI/MSCI EM Eastern Europe Historical Data full_1000: ok (2510.4s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6540.34it/s]
+[31/40] split 0.5 REIT/Dow Jones Equity All REIT Historical Data zero_shot: ok (3.6s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 18873.26it/s]
+trainable params: 2,765,824 || all params: 234,055,104 || trainable%: 1.1817
+[32/40] split 0.5 REIT/Dow Jones Equity All REIT Historical Data lora_400: ok (1019.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5200.77it/s]
+[33/40] split 0.5 REIT/Dow Jones Equity All REIT Historical Data full_400: ok (1881.6s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5867.28it/s]
+trainable params: 2,765,824 || all params: 234,055,104 || trainable%: 1.1817
+[34/40] split 0.5 REIT/Dow Jones Equity All REIT Historical Data lora_1000: ok (2436.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5744.58it/s]
+[35/40] split 0.5 REIT/Dow Jones Equity All REIT Historical Data full_1000: ok (4842.4s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6506.62it/s]
+[36/40] split 0.5 Rates/Singapore 5Y Bond Yield Historical Data zero_shot: ok (138.7s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 14369.48it/s]
+trainable params: 2,765,824 || all params: 234,055,104 || trainable%: 1.1817
+[37/40] split 0.5 Rates/Singapore 5Y Bond Yield Historical Data lora_400: ok (10497.7s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7267.72it/s]
+[38/40] split 0.5 Rates/Singapore 5Y Bond Yield Historical Data full_400: ok (744.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6975.46it/s]
+trainable params: 2,765,824 || all params: 234,055,104 || trainable%: 1.1817
+[39/40] split 0.5 Rates/Singapore 5Y Bond Yield Historical Data lora_1000: ok (1387.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6964.69it/s]
+[40/40] split 0.5 Rates/Singapore 5Y Bond Yield Historical Data full_1000: ok (8098.4s)
+TIMESFM LONGER FINE-TUNING DONE

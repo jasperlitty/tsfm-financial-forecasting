@@ -1,0 +1,13 @@
+,mase,better_than_best_single_on
+"Oracle (best each window, cheating)",0.6613864337893369,8
+Predict 0%,0.6783583770658133,0
+ARIMA,0.6799000581341155,3
+Chronos,0.6801610754964695,2
+Regime selector (cross-validated),0.6805820654432866,3
+Timestral,0.6821477144052513,1
+"Regime agent (online, delayed reward)",0.6828598091242529,1
+Moirai,0.6844534655834338,1
+Sundial,0.6850608404510476,1
+Toto,0.6862974872171541,1
+TimesFM,0.6868710280588848,0
+Lag-Llama,0.7227673490630091,0

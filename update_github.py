@@ -23,10 +23,8 @@ def git(*args):
 
 
 git("add", "-A")
-if not git("status", "--porcelain").stdout.strip():
-    print("Nothing new to upload. GitHub is already up to date.")
-else:
-    git("commit", "-m", f"Update for meeting {date.today():%Y-%m-%d}")
-    pushed = git("push")
-    print("DONE: GitHub is up to date." if pushed.returncode == 0 else
-          "Push failed. In VS Code, open Source Control and click 'Sync Changes' (sign in to GitHub if asked).")
+if git("status", "--porcelain").stdout.strip():
+    git("commit", "-m", f"Update {date.today():%Y-%m-%d}: research write-up, poster, probabilistic and covariate results")
+pushed = git("push")
+print("DONE: GitHub is up to date." if pushed.returncode == 0 else
+      "Push failed. In VS Code, open Source Control and click 'Sync Changes' (sign in to GitHub if asked).")

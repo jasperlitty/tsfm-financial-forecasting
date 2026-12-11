@@ -1,0 +1,726 @@
+Resolved 98 packages in 18ms
+Checked 77 packages in 110ms
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/gluonts/json.py:102: UserWarning: Using `json`-module for json-handling. Consider installing one of `orjson`, `ujson` to speed up serialization and deserialization.
+  warnings.warn(
+toto: device=mps, 72 datasets, jobs ['zero_shot', 'full_5pct']
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[1/144] Crypto/Bitcoin Historical Data zero_shot: ok (12.1s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[2/144] Crypto/Bitcoin Historical Data full_5pct: ok (86.4s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[3/144] EM/USD_MXN Historical Data zero_shot: ok (12.0s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[4/144] EM/USD_MXN Historical Data full_5pct: ok (46.7s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[5/144] ETF/REET ETF Stock Price History zero_shot: ok (11.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[6/144] ETF/REET ETF Stock Price History full_5pct: ok (34.1s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[7/144] Equities/Euro Historical Data zero_shot: ok (14.7s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[8/144] Equities/Euro Historical Data full_5pct: ok (32.5s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[9/144] G7/AUD_USD Historical Data zero_shot: ok (10.6s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[10/144] G7/AUD_USD Historical Data full_5pct: ok (42.7s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[11/144] MSCI/MSCI EM Eastern Europe Historical Data zero_shot: ok (10.3s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[12/144] MSCI/MSCI EM Eastern Europe Historical Data full_5pct: ok (45.5s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[13/144] REIT/Dow Jones Equity All REIT Historical Data zero_shot: ok (15.3s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[14/144] REIT/Dow Jones Equity All REIT Historical Data full_5pct: ok (30.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[15/144] Rates/Singapore 5Y Bond Yield Historical Data zero_shot: ok (13.0s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[16/144] Rates/Singapore 5Y Bond Yield Historical Data full_5pct: ok (54.7s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[17/144] Crypto/BNB Historical Data zero_shot: ok (13.0s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[18/144] Crypto/BNB Historical Data full_5pct: ok (48.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[19/144] Crypto/Ethereum Historical Data zero_shot: ok (10.0s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[20/144] Crypto/Ethereum Historical Data full_5pct: ok (42.1s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[21/144] Crypto/Solana Historical Data zero_shot: ok (16.3s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[22/144] Crypto/Solana Historical Data full_5pct: ok (26.2s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[23/144] Crypto/XRP Historical Data zero_shot: ok (15.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[24/144] Crypto/XRP Historical Data full_5pct: ok (50.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[25/144] EM/USD_AED Historical Data zero_shot: ok (16.5s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[26/144] EM/USD_AED Historical Data full_5pct: ok (57.5s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[27/144] EM/USD_BRL Historical Data zero_shot: ok (12.4s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[28/144] EM/USD_BRL Historical Data full_5pct: ok (52.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[29/144] EM/USD_CNH Historical Data zero_shot: ok (18.3s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[30/144] EM/USD_CNH Historical Data full_5pct: ok (28.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[31/144] EM/USD_IDR Historical Data zero_shot: ok (12.6s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[32/144] EM/USD_IDR Historical Data full_5pct: ok (59.2s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[33/144] EM/USD_INR Historical Data zero_shot: ok (11.2s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[34/144] EM/USD_INR Historical Data full_5pct: ok (82.6s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[35/144] EM/USD_KRW Historical Data zero_shot: ok (13.4s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[36/144] EM/USD_KRW Historical Data full_5pct: ok (58.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[37/144] EM/USD_MYR Historical Data zero_shot: ok (16.5s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[38/144] EM/USD_MYR Historical Data full_5pct: ok (72.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[39/144] EM/USD_QAR Historical Data zero_shot: ok (12.2s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[40/144] EM/USD_QAR Historical Data full_5pct: ok (95.5s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[41/144] EM/USD_SAR Historical Data zero_shot: ok (18.1s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[42/144] EM/USD_SAR Historical Data full_5pct: ok (76.1s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[43/144] EM/USD_SGD Historical Data zero_shot: ok (14.4s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[44/144] EM/USD_SGD Historical Data full_5pct: ok (68.0s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[45/144] EM/USD_THB Historical Data zero_shot: ok (13.1s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[46/144] EM/USD_THB Historical Data full_5pct: ok (57.3s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[47/144] EM/USD_VND Historical Data zero_shot: ok (13.0s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[48/144] EM/USD_VND Historical Data full_5pct: ok (63.1s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[49/144] EM/USD_ZAR Historical Data zero_shot: ok (11.0s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[50/144] EM/USD_ZAR Historical Data full_5pct: ok (55.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[51/144] ETF/EWM ETF Stock Price History zero_shot: ok (12.3s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[52/144] ETF/EWM ETF Stock Price History full_5pct: ok (56.2s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[53/144] ETF/HUN ETF Stock Price History zero_shot: ok (14.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[54/144] ETF/HUN ETF Stock Price History full_5pct: ok (55.3s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[55/144] ETF/VEU ETF Stock Price History zero_shot: ok (12.6s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[56/144] ETF/VEU ETF Stock Price History full_5pct: ok (64.0s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[57/144] ETF/VWO ETF Stock Price History zero_shot: ok (14.0s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[58/144] ETF/VWO ETF Stock Price History full_5pct: ok (59.3s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[59/144] Equities/BNY Kazakhstan Historical Data zero_shot: ok (13.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[60/144] Equities/BNY Kazakhstan Historical Data full_5pct: ok (60.5s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[61/144] Equities/DJI Historical Data zero_shot: ok (14.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[62/144] Equities/DJI Historical Data full_5pct: ok (57.7s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[63/144] Equities/NASDAQ Historical Data zero_shot: ok (13.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[64/144] Equities/NASDAQ Historical Data full_5pct: ok (60.1s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[65/144] Equities/S&P500 Historical Data zero_shot: ok (14.6s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[66/144] Equities/S&P500 Historical Data full_5pct: ok (59.7s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[67/144] Equities/SGX Price History zero_shot: ok (15.1s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[68/144] Equities/SGX Price History full_5pct: ok (62.4s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[69/144] G7/DXY Historical Data zero_shot: ok (16.7s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[70/144] G7/DXY Historical Data full_5pct: ok (64.5s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[71/144] G7/EUR_USD Historical Data zero_shot: ok (16.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[72/144] G7/EUR_USD Historical Data full_5pct: ok (60.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[73/144] G7/GBP_USD Historical Data zero_shot: ok (15.2s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[74/144] G7/GBP_USD Historical Data full_5pct: ok (66.1s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[75/144] G7/NZD_USD Historical Data zero_shot: ok (12.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[76/144] G7/NZD_USD Historical Data full_5pct: ok (61.0s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[77/144] G7/USD_CAD Historical Data zero_shot: ok (16.0s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[78/144] G7/USD_CAD Historical Data full_5pct: ok (54.6s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[79/144] G7/USD_CHF Historical Data zero_shot: ok (16.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[80/144] G7/USD_CHF Historical Data full_5pct: ok (60.5s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[81/144] G7/USD_JPY Historical Data zero_shot: ok (16.4s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[82/144] G7/USD_JPY Historical Data full_5pct: ok (69.1s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[83/144] MSCI/MSCI Argentina Historical Data zero_shot: ok (24.2s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[84/144] MSCI/MSCI Argentina Historical Data full_5pct: ok (65.5s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[85/144] MSCI/MSCI Brazil Price USD Historical Data zero_shot: ok (8.7s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[86/144] MSCI/MSCI Brazil Price USD Historical Data full_5pct: ok (26.4s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[87/144] MSCI/MSCI China Net USD Historical Data zero_shot: ok (6.6s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[88/144] MSCI/MSCI China Net USD Historical Data full_5pct: ok (27.4s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[89/144] MSCI/MSCI Colombia Historical Data zero_shot: ok (6.6s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[90/144] MSCI/MSCI Colombia Historical Data full_5pct: ok (26.0s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[91/144] MSCI/MSCI Denmark Historical Data zero_shot: ok (8.3s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[92/144] MSCI/MSCI Denmark Historical Data full_5pct: ok (26.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[93/144] MSCI/MSCI Egypt Historical Data zero_shot: ok (7.4s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[94/144] MSCI/MSCI Egypt Historical Data full_5pct: ok (26.7s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[95/144] MSCI/MSCI France Historical Data zero_shot: ok (9.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[96/144] MSCI/MSCI France Historical Data full_5pct: ok (30.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[97/144] MSCI/MSCI Germany Historical Data zero_shot: ok (6.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[98/144] MSCI/MSCI Germany Historical Data full_5pct: ok (27.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[99/144] MSCI/MSCI India Historical Data zero_shot: ok (6.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[100/144] MSCI/MSCI India Historical Data full_5pct: ok (27.6s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[101/144] MSCI/MSCI Indonesia Historical Data zero_shot: ok (7.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[102/144] MSCI/MSCI Indonesia Historical Data full_5pct: ok (26.7s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[103/144] MSCI/MSCI Japan Net JPY Historical Data zero_shot: ok (10.5s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[104/144] MSCI/MSCI Japan Net JPY Historical Data full_5pct: ok (27.3s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[105/144] MSCI/MSCI Malaysia Historical Data zero_shot: ok (9.6s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[106/144] MSCI/MSCI Malaysia Historical Data full_5pct: ok (27.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[107/144] MSCI/MSCI Philippines Historical Data zero_shot: ok (8.7s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[108/144] MSCI/MSCI Philippines Historical Data full_5pct: ok (29.4s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[109/144] MSCI/MSCI Singapore Historical Data zero_shot: ok (8.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[110/144] MSCI/MSCI Singapore Historical Data full_5pct: ok (29.6s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[111/144] MSCI/MSCI Sweden Historical Data zero_shot: ok (8.6s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[112/144] MSCI/MSCI Sweden Historical Data full_5pct: ok (32.7s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[113/144] MSCI/MSCI Thailand Historical Data zero_shot: ok (7.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[114/144] MSCI/MSCI Thailand Historical Data full_5pct: ok (31.2s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[115/144] MSCI/MSCI USA Historical Data zero_shot: ok (11.6s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[116/144] MSCI/MSCI USA Historical Data full_5pct: ok (32.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[117/144] MSCI/MSCI United Kingdom Historical Data zero_shot: ok (8.8s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[118/144] MSCI/MSCI United Kingdom Historical Data full_5pct: ok (30.1s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[119/144] REIT/FTSE RAFI US 100 Real Estate Historical Data zero_shot: ok (9.0s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[120/144] REIT/FTSE RAFI US 100 Real Estate Historical Data full_5pct: ok (31.1s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[121/144] REIT/Hui Xian Real Estate Stock Price History zero_shot: ok (157.3s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[122/144] REIT/Hui Xian Real Estate Stock Price History full_5pct: ok (1051.4s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[123/144] REIT/Wheeler Real Estate Invest Pref Stock Price History zero_shot: ok (16.7s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[124/144] REIT/Wheeler Real Estate Invest Pref Stock Price History full_5pct: ok (52.1s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[125/144] REIT/Yuexiu Real Estate Stock Price History zero_shot: ok (39.0s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[126/144] REIT/Yuexiu Real Estate Stock Price History full_5pct: ok (255.0s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[127/144] Rates/Euro Bund Futures Historical Data zero_shot: ok (25.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[128/144] Rates/Euro Bund Futures Historical Data full_5pct: ok (23.3s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[129/144] Rates/Japan Gov. Bond Futures Historical Data zero_shot: ok (5.3s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[130/144] Rates/Japan Gov. Bond Futures Historical Data full_5pct: ok (25.1s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[131/144] Rates/Malaysia 5Y Bond Yield Historical Data zero_shot: ok (6.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[132/144] Rates/Malaysia 5Y Bond Yield Historical Data full_5pct: ok (26.4s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[133/144] Rates/Singapore 2Y Bond Yield Historical Data zero_shot: ok (4.6s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[134/144] Rates/Singapore 2Y Bond Yield Historical Data full_5pct: ok (16.4s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[135/144] Rates/UK Gilt Futures Historical Data zero_shot: ok (3.7s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[136/144] Rates/UK Gilt Futures Historical Data full_5pct: ok (13.0s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[137/144] Rates/United States 10Y Bond Yield Historical Data zero_shot: ok (3.7s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[138/144] Rates/United States 10Y Bond Yield Historical Data full_5pct: ok (13.3s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[139/144] Rates/United States 1Y Bond Yield Historical Data zero_shot: ok (3.5s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[140/144] Rates/United States 1Y Bond Yield Historical Data full_5pct: ok (12.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[141/144] Rates/United States 2Y Bond Yield Historical Data zero_shot: ok (3.6s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[142/144] Rates/United States 2Y Bond Yield Historical Data full_5pct: ok (12.9s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[143/144] Rates/United States 5Y Bond Yield Historical Data zero_shot: ok (4.1s)
+Toto dtype: float32
+Using Hugging Face cache to load Toto model
+/Users/jasperlin/Downloads/model_experiment/toto/.venv/lib/python3.12/site-packages/toto2/model.py:168: RuntimeWarning: Float64 not supported on mps:0, using float32 for scaler.
+  warnings.warn(
+[144/144] Rates/United States 5Y Bond Yield Historical Data full_5pct: ok (13.2s)
+TOTO PROBABILISTIC DONE

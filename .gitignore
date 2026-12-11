@@ -16,6 +16,7 @@ __pycache__/
 # Raw market data is not published, nor are outputs that contain copies of it
 datasets/
 outputs/all_datasets/test_slices/
+outputs/longer_finetune/test_slices/
 outputs/all_datasets/_old_lag-llama_buggy_predictions/
 outputs/ethereum_only/
 outputs/ethereum_swap_experiment/
@@ -25,3 +26,14 @@ outputs/previous_experiments/
 slide_guide.html
 slide_notes.pdf
 weekly_update_slides.pptx
+mistral_slides.pptx
+weekly_update_nov.pptx
+weekly_update_nov_speaker_notes.pdf
+weekly_update_nov12.pptx
+weekly_update_nov12_speaker_notes.pdf
+regime_selector_slides.pptx
+regime_selector_speaker_notes.pdf
+poster_tsfm_finetuning.pptx
+poster_tsfm_finetuning.pdf
+covariates_speaker_notes.pdf
+Jasper_Lin_CS_Research_Poster_42x27.pdf

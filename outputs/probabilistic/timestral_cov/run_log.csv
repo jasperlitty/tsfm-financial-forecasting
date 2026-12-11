@@ -1,0 +1,46 @@
+group,name,version,status
+G7 FX,AUD_USD Historical Data,no_cov,ok
+G7 FX,AUD_USD Historical Data,peers,ok
+G7 FX,AUD_USD Historical Data,factor_vol,ok
+G7 FX,EUR_USD Historical Data,no_cov,ok
+G7 FX,EUR_USD Historical Data,peers,ok
+G7 FX,EUR_USD Historical Data,factor_vol,ok
+G7 FX,GBP_USD Historical Data,no_cov,ok
+G7 FX,GBP_USD Historical Data,peers,ok
+G7 FX,GBP_USD Historical Data,factor_vol,ok
+G7 FX,NZD_USD Historical Data,no_cov,ok
+G7 FX,NZD_USD Historical Data,peers,ok
+G7 FX,NZD_USD Historical Data,factor_vol,ok
+G7 FX,USD_CAD Historical Data,no_cov,ok
+G7 FX,USD_CAD Historical Data,peers,ok
+G7 FX,USD_CAD Historical Data,factor_vol,ok
+G7 FX,USD_CHF Historical Data,no_cov,ok
+G7 FX,USD_CHF Historical Data,peers,ok
+G7 FX,USD_CHF Historical Data,factor_vol,ok
+G7 FX,USD_JPY Historical Data,no_cov,ok
+G7 FX,USD_JPY Historical Data,peers,ok
+G7 FX,USD_JPY Historical Data,factor_vol,ok
+Asian FX,USD_KRW Historical Data,no_cov,ok
+Asian FX,USD_KRW Historical Data,peers,ok
+Asian FX,USD_KRW Historical Data,factor_vol,ok
+Asian FX,USD_SGD Historical Data,no_cov,ok
+Asian FX,USD_SGD Historical Data,peers,ok
+Asian FX,USD_SGD Historical Data,factor_vol,ok
+Asian FX,USD_THB Historical Data,no_cov,ok
+Asian FX,USD_THB Historical Data,peers,ok
+Asian FX,USD_THB Historical Data,factor_vol,ok
+Asian FX,USD_VND Historical Data,no_cov,ok
+Asian FX,USD_VND Historical Data,peers,ok
+Asian FX,USD_VND Historical Data,factor_vol,ok
+MXN+ZAR,USD_MXN Historical Data,no_cov,ok
+MXN+ZAR,USD_MXN Historical Data,peers,ok
+MXN+ZAR,USD_MXN Historical Data,factor_vol,ok
+MXN+ZAR,USD_ZAR Historical Data,no_cov,ok
+MXN+ZAR,USD_ZAR Historical Data,peers,ok
+MXN+ZAR,USD_ZAR Historical Data,factor_vol,ok
+US equities,NASDAQ Historical Data,no_cov,ok
+US equities,NASDAQ Historical Data,peers,ok
+US equities,NASDAQ Historical Data,factor_vol,ok
+US equities,S&P500 Historical Data,no_cov,ok
+US equities,S&P500 Historical Data,peers,ok
+US equities,S&P500 Historical Data,factor_vol,ok

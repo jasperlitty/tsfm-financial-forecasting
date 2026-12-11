@@ -1,0 +1,6 @@
+,scaled_crps,coverage_80,better_than_best_single_on
+"Oracle (best each window, cheating)",1.0150323825799579,0.5756712962962962,67
+Sundial,1.0152646228415054,0.5771643518518519,0
+Regime selector (cross-validated),1.0152646228415054,0.5771643518518519,0
+"Regime agent (online, delayed reward)",1.0165346873086751,0.5709027777777779,2
+Sundial (full 5%),1.0174418430968006,0.5654166666666668,2

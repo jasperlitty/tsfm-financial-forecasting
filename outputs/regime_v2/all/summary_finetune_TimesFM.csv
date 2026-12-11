@@ -1,0 +1,6 @@
+,scaled_crps,coverage_80,better_than_best_single_on
+"Oracle (best each window, cheating)",0.9887896827610807,0.8424074074074075,66
+TimesFM (full 5%),0.9925831786097947,0.8258333333333333,0
+Regime selector (cross-validated),0.9925831786097947,0.8258333333333333,0
+"Regime agent (online, delayed reward)",0.9964213515810313,0.8396643518518518,12
+TimesFM,1.0014878811461851,0.8643055555555557,10

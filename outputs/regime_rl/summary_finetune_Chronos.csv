@@ -1,0 +1,6 @@
+,avg_MASE,beats_naive
+zero-shot,1.004485859439613,25
+fine-tuned,1.0047239429155885,26
+"Oracle (best per window, cheating)",0.9964047879595129,48
+RL selector (cross-validated),1.005091997776637,24
+"RL agent (online, delayed reward)",1.0048617986025437,21

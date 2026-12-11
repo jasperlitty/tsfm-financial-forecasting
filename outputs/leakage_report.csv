@@ -1,0 +1,18 @@
+check,item,result
+train/test gap,ARIMA newest 5%,ok
+train/test gap,fine-tune 10%,ok
+train/test gap,fine-tune 5%,ok
+train/test gap,longer fine-tune 50%,ok
+alignment,G7 FX,"ok: same-day |corr| 0.48, shifted one day 0.04, in test windows 0.49"
+currency triangles,G7 FX,none
+alignment,Asian FX,"ok: same-day |corr| 0.36, shifted one day 0.09, in test windows 0.38"
+currency triangles,Asian FX,none
+alignment,BRL+CNH,"NOT ALIGNED (skipped): same-day |corr| 0.02, shifted one day 0.26, in test windows 0.07"
+currency triangles,BRL+CNH,none
+alignment,MXN+ZAR,"ok: same-day |corr| 0.57, shifted one day 0.02, in test windows 0.59"
+currency triangles,MXN+ZAR,none
+alignment,US equities,"ok: same-day |corr| 0.95, shifted one day 0.14, in test windows 0.94"
+currency triangles,US equities,none
+alignment,HK REITs,"NOT ALIGNED (skipped): same-day |corr| 0.25, shifted one day 0.05, in test windows 0.06"
+currency triangles,HK REITs,none
+past-only covariates,timestral_covariates.py,enforced by assert_past_only() and by Timestral (past covariates must match the history length)

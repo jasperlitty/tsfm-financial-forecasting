@@ -1,0 +1,437 @@
+Resolved 105 packages in 26ms
+Checked 41 packages in 17ms
+timesfm: device=mps, 72 datasets, jobs ['zero_shot', 'full_5pct']
+TimesFM dtype: float32
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6785.93it/s]
+[1/144] Crypto/Bitcoin Historical Data zero_shot: ok (16.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4854.46it/s]
+[2/144] Crypto/Bitcoin Historical Data full_5pct: ok (61.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4382.22it/s]
+[3/144] EM/USD_MXN Historical Data zero_shot: ok (16.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3924.67it/s]
+[4/144] EM/USD_MXN Historical Data full_5pct: ok (57.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  48%|████▊     | 130/272 [00:00<00:00, 1297.86it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2369.13it/s]
+[5/144] ETF/REET ETF Stock Price History zero_shot: ok (12.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 8612.21it/s]
+[6/144] ETF/REET ETF Stock Price History full_5pct: ok (39.3s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  99%|█████████▉| 269/272 [00:00<00:00, 2689.49it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2706.52it/s]
+[7/144] Equities/Euro Historical Data zero_shot: ok (12.7s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6388.10it/s]
+[8/144] Equities/Euro Historical Data full_5pct: ok (50.9s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3776.54it/s]
+[9/144] G7/AUD_USD Historical Data zero_shot: ok (14.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 9316.95it/s]
+[10/144] G7/AUD_USD Historical Data full_5pct: ok (44.9s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3510.00it/s]
+[11/144] MSCI/MSCI EM Eastern Europe Historical Data zero_shot: ok (9.3s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6508.92it/s]
+[12/144] MSCI/MSCI EM Eastern Europe Historical Data full_5pct: ok (32.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3948.37it/s]
+[13/144] REIT/Dow Jones Equity All REIT Historical Data zero_shot: ok (9.6s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7978.87it/s]
+[14/144] REIT/Dow Jones Equity All REIT Historical Data full_5pct: ok (38.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3697.35it/s]
+[15/144] Rates/Singapore 5Y Bond Yield Historical Data zero_shot: ok (9.3s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 10996.58it/s]
+[16/144] Rates/Singapore 5Y Bond Yield Historical Data full_5pct: ok (40.9s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4351.04it/s]
+[17/144] Crypto/BNB Historical Data zero_shot: ok (10.7s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7197.30it/s]
+[18/144] Crypto/BNB Historical Data full_5pct: ok (37.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3161.58it/s]
+[19/144] Crypto/Ethereum Historical Data zero_shot: ok (10.3s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6371.19it/s]
+[20/144] Crypto/Ethereum Historical Data full_5pct: ok (40.6s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  70%|███████   | 191/272 [00:00<00:00, 1868.30it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2393.79it/s]
+[21/144] Crypto/Solana Historical Data zero_shot: ok (12.9s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6978.11it/s]
+[22/144] Crypto/Solana Historical Data full_5pct: ok (30.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4004.66it/s]
+[23/144] Crypto/XRP Historical Data zero_shot: ok (10.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 8368.67it/s]
+[24/144] Crypto/XRP Historical Data full_5pct: ok (47.4s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4209.55it/s]
+[25/144] EM/USD_AED Historical Data zero_shot: ok (9.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 8113.18it/s]
+[26/144] EM/USD_AED Historical Data full_5pct: ok (43.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  66%|██████▌   | 180/272 [00:00<00:00, 1775.50it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2561.45it/s]
+[27/144] EM/USD_BRL Historical Data zero_shot: ok (13.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7678.82it/s]
+[28/144] EM/USD_BRL Historical Data full_5pct: ok (34.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5100.78it/s]
+[29/144] EM/USD_CNH Historical Data zero_shot: ok (9.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5894.86it/s]
+[30/144] EM/USD_CNH Historical Data full_5pct: ok (48.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3294.69it/s]
+[31/144] EM/USD_IDR Historical Data zero_shot: ok (10.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7858.07it/s]
+[32/144] EM/USD_IDR Historical Data full_5pct: ok (35.6s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5114.43it/s]
+[33/144] EM/USD_INR Historical Data zero_shot: ok (9.4s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 11193.04it/s]
+[34/144] EM/USD_INR Historical Data full_5pct: ok (33.9s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5383.15it/s]
+[35/144] EM/USD_KRW Historical Data zero_shot: ok (12.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7175.84it/s]
+[36/144] EM/USD_KRW Historical Data full_5pct: ok (42.6s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3168.99it/s]
+[37/144] EM/USD_MYR Historical Data zero_shot: ok (13.3s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6729.65it/s]
+[38/144] EM/USD_MYR Historical Data full_5pct: ok (33.4s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3532.79it/s]
+[39/144] EM/USD_QAR Historical Data zero_shot: ok (9.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 12365.34it/s]
+[40/144] EM/USD_QAR Historical Data full_5pct: ok (57.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3284.90it/s]
+[41/144] EM/USD_SAR Historical Data zero_shot: ok (10.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7699.71it/s]
+[42/144] EM/USD_SAR Historical Data full_5pct: ok (61.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 73/272 [00:00<00:00, 729.85it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2467.16it/s]
+[43/144] EM/USD_SGD Historical Data zero_shot: ok (10.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 23389.59it/s]
+[44/144] EM/USD_SGD Historical Data full_5pct: ok (35.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4362.95it/s]
+[45/144] EM/USD_THB Historical Data zero_shot: ok (10.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 9749.78it/s]
+[46/144] EM/USD_THB Historical Data full_5pct: ok (34.9s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3526.92it/s]
+[47/144] EM/USD_VND Historical Data zero_shot: ok (10.4s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7323.66it/s]
+[48/144] EM/USD_VND Historical Data full_5pct: ok (40.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  25%|██▌       | 69/272 [00:00<00:00, 645.10it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 1381.57it/s]
+[49/144] EM/USD_ZAR Historical Data zero_shot: ok (13.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2856.73it/s]
+[50/144] EM/USD_ZAR Historical Data full_5pct: ok (36.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5248.96it/s]
+[51/144] ETF/EWM ETF Stock Price History zero_shot: ok (12.3s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 9293.12it/s]
+[52/144] ETF/EWM ETF Stock Price History full_5pct: ok (36.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 157/272 [00:00<00:00, 1568.15it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 1512.20it/s]
+[53/144] ETF/HUN ETF Stock Price History zero_shot: ok (9.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6213.17it/s]
+[54/144] ETF/HUN ETF Stock Price History full_5pct: ok (29.6s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5722.14it/s]
+[55/144] ETF/VEU ETF Stock Price History zero_shot: ok (9.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 8461.90it/s]
+[56/144] ETF/VEU ETF Stock Price History full_5pct: ok (36.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  66%|██████▌   | 180/272 [00:00<00:00, 1754.09it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2156.36it/s]
+[57/144] ETF/VWO ETF Stock Price History zero_shot: ok (11.3s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 9662.49it/s]
+[58/144] ETF/VWO ETF Stock Price History full_5pct: ok (32.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5832.00it/s]
+[59/144] Equities/BNY Kazakhstan Historical Data zero_shot: ok (9.7s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3717.66it/s]
+[60/144] Equities/BNY Kazakhstan Historical Data full_5pct: ok (33.6s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5248.84it/s]
+[61/144] Equities/DJI Historical Data zero_shot: ok (10.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 8582.60it/s]
+[62/144] Equities/DJI Historical Data full_5pct: ok (38.4s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3133.57it/s]
+[63/144] Equities/NASDAQ Historical Data zero_shot: ok (9.4s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 12214.28it/s]
+[64/144] Equities/NASDAQ Historical Data full_5pct: ok (37.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4710.44it/s]
+[65/144] Equities/S&P500 Historical Data zero_shot: ok (11.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7215.82it/s]
+[66/144] Equities/S&P500 Historical Data full_5pct: ok (36.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3846.04it/s]
+[67/144] Equities/SGX Price History zero_shot: ok (9.9s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7238.12it/s]
+[68/144] Equities/SGX Price History full_5pct: ok (36.7s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:   1%|▏         | 4/272 [00:00<00:06, 39.19it/s]Loading weights:  12%|█▏        | 33/272 [00:00<00:01, 185.22it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 1080.90it/s]
+[69/144] G7/DXY Historical Data zero_shot: ok (10.9s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 10875.19it/s]
+[70/144] G7/DXY Historical Data full_5pct: ok (37.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3473.46it/s]
+[71/144] G7/EUR_USD Historical Data zero_shot: ok (12.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 8696.50it/s]
+[72/144] G7/EUR_USD Historical Data full_5pct: ok (42.6s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5289.58it/s]
+[73/144] G7/GBP_USD Historical Data zero_shot: ok (9.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 9735.80it/s]
+[74/144] G7/GBP_USD Historical Data full_5pct: ok (40.7s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5684.67it/s]
+[75/144] G7/NZD_USD Historical Data zero_shot: ok (9.6s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 14161.68it/s]
+[76/144] G7/NZD_USD Historical Data full_5pct: ok (43.3s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  46%|████▌     | 124/272 [00:00<00:00, 1232.04it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2272.99it/s]
+[77/144] G7/USD_CAD Historical Data zero_shot: ok (12.7s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5774.91it/s]
+[78/144] G7/USD_CAD Historical Data full_5pct: ok (55.9s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4438.71it/s]
+[79/144] G7/USD_CHF Historical Data zero_shot: ok (15.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6273.51it/s]
+[80/144] G7/USD_CHF Historical Data full_5pct: ok (36.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3201.09it/s]
+[81/144] G7/USD_JPY Historical Data zero_shot: ok (9.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 10110.07it/s]
+[82/144] G7/USD_JPY Historical Data full_5pct: ok (37.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3409.62it/s]
+[83/144] MSCI/MSCI Argentina Historical Data zero_shot: ok (16.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5726.44it/s]
+[84/144] MSCI/MSCI Argentina Historical Data full_5pct: ok (36.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3419.67it/s]
+[85/144] MSCI/MSCI Brazil Price USD Historical Data zero_shot: ok (9.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 8694.78it/s]
+[86/144] MSCI/MSCI Brazil Price USD Historical Data full_5pct: ok (35.3s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  24%|██▎       | 64/272 [00:00<00:00, 551.23it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 1765.52it/s]
+[87/144] MSCI/MSCI China Net USD Historical Data zero_shot: ok (15.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5896.27it/s]
+[88/144] MSCI/MSCI China Net USD Historical Data full_5pct: ok (35.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  80%|████████  | 218/272 [00:00<00:00, 2179.76it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2650.09it/s]
+[89/144] MSCI/MSCI Colombia Historical Data zero_shot: ok (11.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7805.55it/s]
+[90/144] MSCI/MSCI Colombia Historical Data full_5pct: ok (37.4s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4627.03it/s]
+[91/144] MSCI/MSCI Denmark Historical Data zero_shot: ok (10.3s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 11034.01it/s]
+[92/144] MSCI/MSCI Denmark Historical Data full_5pct: ok (41.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  53%|█████▎    | 144/272 [00:00<00:00, 1436.55it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2226.18it/s]
+[93/144] MSCI/MSCI Egypt Historical Data zero_shot: ok (12.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7376.51it/s]
+[94/144] MSCI/MSCI Egypt Historical Data full_5pct: ok (40.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  91%|█████████ | 247/272 [00:00<00:00, 2469.88it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2683.29it/s]
+[95/144] MSCI/MSCI France Historical Data zero_shot: ok (22.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  68%|██████▊   | 185/272 [00:00<00:00, 1829.42it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2164.90it/s]
+[96/144] MSCI/MSCI France Historical Data full_5pct: ok (68.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3123.45it/s]
+[97/144] MSCI/MSCI Germany Historical Data zero_shot: ok (17.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  70%|██████▉   | 190/272 [00:00<00:00, 1889.23it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2496.10it/s]
+[98/144] MSCI/MSCI Germany Historical Data full_5pct: ok (53.3s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  63%|██████▎   | 172/272 [00:00<00:00, 1675.53it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2542.04it/s]
+[99/144] MSCI/MSCI India Historical Data zero_shot: ok (17.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2746.25it/s]
+[100/144] MSCI/MSCI India Historical Data full_5pct: ok (50.4s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2857.71it/s]
+[101/144] MSCI/MSCI Indonesia Historical Data zero_shot: ok (19.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3045.33it/s]
+[102/144] MSCI/MSCI Indonesia Historical Data full_5pct: ok (62.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  57%|█████▋    | 155/272 [00:00<00:00, 1522.80it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 1412.23it/s]
+[103/144] MSCI/MSCI Japan Net JPY Historical Data zero_shot: ok (17.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6721.52it/s]
+[104/144] MSCI/MSCI Japan Net JPY Historical Data full_5pct: ok (60.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  31%|███       | 84/272 [00:00<00:00, 802.45it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 1544.74it/s]
+[105/144] MSCI/MSCI Malaysia Historical Data zero_shot: ok (20.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6287.72it/s]
+[106/144] MSCI/MSCI Malaysia Historical Data full_5pct: ok (52.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  47%|████▋     | 127/272 [00:00<00:00, 1257.70it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 1909.39it/s]
+[107/144] MSCI/MSCI Philippines Historical Data zero_shot: ok (17.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6598.29it/s]
+[108/144] MSCI/MSCI Philippines Historical Data full_5pct: ok (41.3s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  64%|██████▎   | 173/272 [00:00<00:00, 1729.33it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 1557.54it/s]
+[109/144] MSCI/MSCI Singapore Historical Data zero_shot: ok (14.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6726.52it/s]
+[110/144] MSCI/MSCI Singapore Historical Data full_5pct: ok (43.9s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2994.58it/s]
+[111/144] MSCI/MSCI Sweden Historical Data zero_shot: ok (18.9s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6027.54it/s]
+[112/144] MSCI/MSCI Sweden Historical Data full_5pct: ok (22.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2837.03it/s]
+[113/144] MSCI/MSCI Thailand Historical Data zero_shot: ok (6.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 17113.44it/s]
+[114/144] MSCI/MSCI Thailand Historical Data full_5pct: ok (38.4s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2780.74it/s]
+[115/144] MSCI/MSCI USA Historical Data zero_shot: ok (13.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5482.88it/s]
+[116/144] MSCI/MSCI USA Historical Data full_5pct: ok (42.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  83%|████████▎ | 227/272 [00:00<00:00, 2245.59it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2206.81it/s]
+[117/144] MSCI/MSCI United Kingdom Historical Data zero_shot: ok (14.3s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6152.16it/s]
+[118/144] MSCI/MSCI United Kingdom Historical Data full_5pct: ok (45.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  59%|█████▉    | 161/272 [00:00<00:00, 1515.28it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 1754.32it/s]
+[119/144] REIT/FTSE RAFI US 100 Real Estate Historical Data zero_shot: ok (14.4s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6952.08it/s]
+[120/144] REIT/FTSE RAFI US 100 Real Estate Historical Data full_5pct: ok (40.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  90%|████████▉ | 244/272 [00:00<00:00, 2439.41it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2684.56it/s]
+[121/144] REIT/Hui Xian Real Estate Stock Price History zero_shot: ok (13.7s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5657.21it/s]
+[122/144] REIT/Hui Xian Real Estate Stock Price History full_5pct: ok (43.3s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2729.38it/s]
+[123/144] REIT/Wheeler Real Estate Invest Pref Stock Price History zero_shot: ok (15.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7378.89it/s]
+[124/144] REIT/Wheeler Real Estate Invest Pref Stock Price History full_5pct: ok (88.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  92%|█████████▏| 250/272 [00:00<00:00, 2499.78it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2688.41it/s]
+[125/144] REIT/Yuexiu Real Estate Stock Price History zero_shot: ok (12.8s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6116.90it/s]
+[126/144] REIT/Yuexiu Real Estate Stock Price History full_5pct: ok (54.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2990.47it/s]
+[127/144] Rates/Euro Bund Futures Historical Data zero_shot: ok (20.4s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  47%|████▋     | 129/272 [00:00<00:00, 1285.58it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2222.64it/s]
+[128/144] Rates/Euro Bund Futures Historical Data full_5pct: ok (47.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  50%|█████     | 137/272 [00:00<00:00, 1361.87it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2055.73it/s]
+[129/144] Rates/Japan Gov. Bond Futures Historical Data zero_shot: ok (16.5s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6374.96it/s]
+[130/144] Rates/Japan Gov. Bond Futures Historical Data full_5pct: ok (52.3s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  57%|█████▋    | 155/272 [00:00<00:00, 1549.58it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2558.97it/s]
+[131/144] Rates/Malaysia 5Y Bond Yield Historical Data zero_shot: ok (11.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6804.43it/s]
+[132/144] Rates/Malaysia 5Y Bond Yield Historical Data full_5pct: ok (62.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  55%|█████▍    | 149/272 [00:00<00:00, 1488.20it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2005.12it/s]
+[133/144] Rates/Singapore 2Y Bond Yield Historical Data zero_shot: ok (24.7s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 11129.82it/s]
+[134/144] Rates/Singapore 2Y Bond Yield Historical Data full_5pct: ok (70.9s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4420.33it/s]
+[135/144] Rates/UK Gilt Futures Historical Data zero_shot: ok (13.4s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 9232.57it/s]
+[136/144] Rates/UK Gilt Futures Historical Data full_5pct: ok (55.0s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2983.66it/s]
+[137/144] Rates/United States 10Y Bond Yield Historical Data zero_shot: ok (15.6s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 3761.32it/s]
+[138/144] Rates/United States 10Y Bond Yield Historical Data full_5pct: ok (51.2s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  60%|█████▉    | 163/272 [00:00<00:00, 1591.60it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2205.02it/s]
+[139/144] Rates/United States 1Y Bond Yield Historical Data zero_shot: ok (20.9s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7323.61it/s]
+[140/144] Rates/United States 1Y Bond Yield Historical Data full_5pct: ok (62.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 12394.76it/s]
+[141/144] Rates/United States 2Y Bond Yield Historical Data zero_shot: ok (19.7s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 6661.28it/s]
+[142/144] Rates/United States 2Y Bond Yield Historical Data full_5pct: ok (65.1s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2765.18it/s]
+[143/144] Rates/United States 5Y Bond Yield Historical Data zero_shot: ok (18.6s)
+TimesFM dtype: float32
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  89%|████████▉ | 242/272 [00:00<00:00, 2419.28it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2645.71it/s]
+[144/144] Rates/United States 5Y Bond Yield Historical Data full_5pct: ok (60.4s)
+TIMESFM PROBABILISTIC DONE

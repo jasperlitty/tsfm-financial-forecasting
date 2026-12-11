@@ -1,0 +1,11 @@
+,avg_MASE,beats_naive
+Naive,1.0,0
+ARIMA,1.0051665619520942,30
+Chronos,1.004485859439613,25
+Toto,1.008797322423578,20
+Sundial,1.0099234892725404,19
+TimesFM,1.0128977713384564,17
+Lag-Llama,1.0704537369122997,0
+"Oracle (best per window, cheating)",0.9744898395128814,73
+RL selector (cross-validated),1.001694780308901,6
+"RL agent (online, delayed reward)",1.0025490502769898,13
