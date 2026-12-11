@@ -31,6 +31,9 @@ All tests are walk-forward; `experiments/leakage_checks.py` checks train/test ga
 together, currency triangles and past-only covariates (report: `outputs/leakage_report.csv`).
 `experiments/verify_poster_claims.py` re-checks every number on the poster and write-up.
 
+This project used Anthropic's Claude (Claude Opus 5.5) as an AI assistant for writing and debugging code, checking
+analyses, making figures and the poster, and editing the write-up (Anthropic, 2026, https://www.anthropic.com/claude).
+
 ![Poster](docs/images/poster_preview.png)
 
 ## Data and setup
